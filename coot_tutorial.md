@@ -1,7 +1,7 @@
 * activate ccp4 commands: type in terminal -> ccp4
 * open coot: type in terminal -> vglrun coot
 * load data tutorial: extension -> Load tutorial model and data
-* set sphere raius in which 3D map is shown: edit -> map parameters -> map radius -> 16
+* set sphere radius in which 3D map is shown: edit -> map parameters -> map radius -> 16
 * change map colour: Edit -> map colour (I like orange)
 * change rendering: Display Manager → Properties → Solid/Transparent
 * Navigation:
