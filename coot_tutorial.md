@@ -17,4 +17,18 @@
    * Edit → Preferences…
    * Smooth Recentering → 10 steps {smaller numbers are quicker}
 * Go To Residue: CTRL-G 23A (goes to residue 23 in chain A)
+* You can toggle spin and rock the view with: C%TRL-R
+* Validate: 
+   * Ramachandran
+   * Density Fit
+   * Geometry
+* RC constrains
+* Fix: 89A, 41A
+* Icon: 
+   * Real space refine      
+   * Rigid body
+   * Rotamer
+   * Mutate
+   * Add residue
+
 
