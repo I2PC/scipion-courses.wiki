@@ -12,7 +12,7 @@
    * Middle-mouse Centre on atom
    * Scroll-wheel Forward Increase map contour level
    * Scroll-wheel Backward Decrease map contour level
-   * Set background color to white (good for papers): Edit → Background Colour → White
+* Set background color to white (good for papers): Edit → Background Colour → White
 * Improve speed
    * Edit → Preferences…
    * Smooth Recentering → 10 steps {smaller numbers are quicker}
