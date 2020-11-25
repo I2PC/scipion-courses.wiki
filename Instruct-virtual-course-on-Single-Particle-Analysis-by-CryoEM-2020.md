@@ -3,12 +3,13 @@
 * Presentation 
   * [PPT presentation (model building)](Instruct_course_Lisbon_ITQB_september_2019.pptx)
   * [Scipion model building tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf)
+  * [Haemoglobin Movie](spin_hba.mp4)
+  * [Poster (General model building workflow)](poster.pdf) 
+* Practical work
   * [Modeling practice 1](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-1)
   * [Modeling practice 2](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-2)
   * [Modeling practice 3](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-3)
   * [Modeling practice 4](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-4)
-  * [Haemoglobin Movie](spin_hba.mp4)
-  * [Poster (General model building workflow)](poster.pdf) 
 * Import Data 
 
   * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
