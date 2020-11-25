@@ -16,8 +16,8 @@
     * 3D map: [emd_3488.map](https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-3488), available directory Data
     * sequence:
       * alpha subunit: UniProt ID [P69905](https://www.uniprot.org/uniprot/P69905) (Homologous sequences: P01958, P01948, P81023, P83134)
-      * beta subunit: UniProt ID P68871 (Homologous sequences: P02062, P02057, G1U9Q8, P83133) [link](https://www.uniprot.org/uniprot/P68871)
-    * PDB reference: 1pbx (antartic fish: Pagothenia bernacchii) [link](http://www.ebi.ac.uk/pdbe/entry/pdb/1pbx)
+      * beta subunit: UniProt ID [P68871](https://www.uniprot.org/uniprot/P68871) (Homologous sequences: P02062, P02057, G1U9Q8, P83133)
+    * PDB reference: [1pbx](http://www.ebi.ac.uk/pdbe/entry/pdb/1pbx) (antartic fish: Pagothenia bernacchii)
 
 * [Coot Tutorial](coot_tutorial) 
     * [3D map](coot_tutorial.mtz)
