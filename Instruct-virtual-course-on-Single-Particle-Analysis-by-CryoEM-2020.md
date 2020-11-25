@@ -30,3 +30,50 @@
 * [Contacts AD type V (Zhou)](adv_zhou_contacts.pdf)
 
 ======
+======
+11:00
+1. Introduction to Model building (Marta), present model building 
+1. Problem to solve: Hemoglobin (Marta), present tutorial data and aim
+11:30
+---
+1. Kahoot 000
+SCIPION
+1. Import volume and sequence  data (Roberto)
+1. 3D Map preprocessing (sharpening, unit cell) (Roberto)
+13:00
+
+14:00
+1. Structure Prediction by Sequence Homology. Searching for Homologues (web site) (Roberto)
+1. import reference atom struct
+1, kahoot 100 
+15:00
+1. Moving from sequence to atomic structure scenario chimera modeller (Marta) 
+1. Merging 3D Maps and Atomic Structures: Rigid Fitting (Marta)
+1. kahoot 200
+16:00
+
+16:30
+1. extra tutorial coot (Roberto)
+1. Refinement: Flexible fitting (Roberto), coot, refmac
+in each step validate 
+(refmac if needed)
+1. real space refine (tomorrow?)
+1. Structure validation and comparison(Marta)(tomorrow?)
+18:30
+
+9:00
+1. Building the unit cell (Marta) use our very own beta
+1. The whole macromolecule (Marta)
+1, EMDB (Marta)
+11:00
+
+11:30
+1. contacts (Roberto)
+1. Subunidad beta (work by yourself) 
+1. survey?
+13:00
+
+-
+-
+-
+====
