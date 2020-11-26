@@ -5,7 +5,8 @@
   * [Scipion model building tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf)
 
 * Practical work sessions
-   1. [Map Preprocessing 1](map_preprocessing)
+   1. [Map Preprocessing](map_preprocessing)
+   1. [From sequence to Model]()
    1. [Rigid Fitting](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-2)
    1. [Flexible fitting - validation](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-3)
    1. [Chain merge & symmetrization](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-4)
@@ -35,16 +36,16 @@
 
 ======
 ======
-11:00
-1. Introduction to Model building (Marta), present model building 
-1. Problem to solve: Hemoglobin (Marta), present tutorial data and aim
-11:30
----
-1. Kahoot 000
+09:30
+* Introduction to Model building (Marta), present model building 
+* Problem to solve: Hemoglobin (Marta), present tutorial data and aim
+10:00
+* Kahoot 000 (Roberto)
+10:15
 SCIPION
-1. Import volume and sequence  data (Roberto)
-1. 3D Map preprocessing (sharpening, unit cell) (Roberto)
-13:00
+* Map Preprocessing (Roberto)
+10:45
+* From sequence to Model
 
 14:00
 1. Structure Prediction by Sequence Homology. Searching for Homologues (web site) (Roberto)
