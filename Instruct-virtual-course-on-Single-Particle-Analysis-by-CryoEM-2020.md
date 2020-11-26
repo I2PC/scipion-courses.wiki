@@ -22,7 +22,7 @@
 * [Coot Tutorial](coot_tutorial) 
     * [3D map](coot_tutorial.mtz)
     * [atomic model](coot_tutorial.pdb)
-* [ChimeraX Tutorial](chimerax_tutorial) 
+* [ChimeraX Tutorial](https://www.cgl.ucsf.edu/chimerax/docs/quickstart/index.htmll) 
 
 * [EMDB submission  link](https://deposit-pdbe.wwpdb.org/deposition/) 
     * [Haemoglobin in PDB: ID 5ni1](https://www.rcsb.org/structure/5NI1)
