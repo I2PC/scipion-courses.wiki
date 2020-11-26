@@ -29,7 +29,7 @@
 
 * [EMDB submission  link](https://deposit-pdbe.wwpdb.org/deposition/) 
     * [Haemoglobin in PDB: ID 5ni1](https://www.rcsb.org/structure/5NI1)
-        * [Haemoglobin PDB full validation report](5ni1_full_validation.pdf)
+        * [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf)
 
 * [Contacts AD type V (Zhou)](adv_zhou_contacts.pdf)
 
