@@ -4,7 +4,7 @@
   * [PPT presentation (model building)](Instruct_course_Lisbon_ITQB_september_2019.pptx)
   * [Scipion model building tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf)
 
-* Practical work sessions ([General workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_general_workflow.png))
+* Practical work sessions (![General workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_general_workflow.png))
    1. [Map Preprocessing](map_preprocessing)
    1. [From sequence to Model]()
    1. [Rigid Fitting](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-2)
