@@ -22,6 +22,8 @@
 * [Coot Tutorial](coot_tutorial) 
     * [3D map](coot_tutorial.mtz)
     * [atomic model](coot_tutorial.pdb)
+* [ChimeraX Tutorial](chimerax_tutorial) 
+
 * [EMDB submission  link](https://deposit-pdbe.wwpdb.org/deposition/) 
     * [Haemoglobin in PDB: ID 5ni1](https://www.rcsb.org/structure/5NI1)
         * [Haemoglobin PDB full validation report](5ni1_full_validation.pdf)
