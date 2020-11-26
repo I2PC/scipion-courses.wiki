@@ -42,32 +42,30 @@
 
 
 10:00
-* Kahoot 000 (Roberto)
+* Kahoot 000 (Roberto) (15m)
 
 
 10:15
-* Map Preprocessing (Roberto)
+* Map Preprocessing (Roberto) (30m)
 
 10:45
-* From sequence to Model (Roberto)
+* From sequence to Model (Roberto) (25m)
 
-11:15
-* Rigid Fitting (Marta)
+11:10
+* Rigid Fitting (Marta) (20m)
 
 11:30
-* Flexible fitting manual vs automatic
-* coot tutorial (Roberto)
-* Flexible Fit manual (coot)  (Roberto)
+* Flexible fitting manual vs automatic (Roberto)
+* coot tutorial (Roberto) (20m)
+* Flexible Fit manual (coot)  (Roberto) (20m)
+* Flexible Fit manual (automatic)  (Marta) (15m)
 12:20
 LUNCH
 
 13:30
-* Flexible Fit manual (automatic)  (Marta)
-* Validation (Marta)
-* Review Kahoot
+
+* Validation (Marta)(15m)
+* Comparison (15m)
+* Review Kahoot (TOBEDONE)
 14:30
 
--
--
--
-====
