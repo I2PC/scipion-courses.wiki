@@ -4,13 +4,14 @@
   * [PPT presentation (model building)](Instruct_course_Lisbon_ITQB_september_2019.pptx)
   * [Scipion model building tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf)
 
-* Practical work
+* Practical work sessions
    1. [Map Preprocessing 1](map_preprocessing)
    1. [Rigid Fitting](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-2)
    1. [Flexible fitting - validation](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-3)
    1. [Chain merge & symmetrization](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-4)
    1. [Analysis: contacts and comparison]
-* Import Data 
+
+* Data resources and IDs
 
   * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
   * Human haemoglobin 
@@ -23,6 +24,7 @@
 * [Coot Tutorial](coot_tutorial) 
     * [3D map](coot_tutorial.mtz)
     * [atomic model](coot_tutorial.pdb)
+
 * [ChimeraX Tutorial](https://www.cgl.ucsf.edu/chimerax/docs/quickstart/index.htmll) 
 
 * [EMDB submission  link](https://deposit-pdbe.wwpdb.org/deposition/) 
