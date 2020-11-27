@@ -7,7 +7,7 @@
 * Practical work sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
    1. [Map Preprocessing](map_preprocessing)
    1. [From sequence to Model](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
-   1. [Rigid Fitting](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-2)
+   1. [Rigid Fitting](Rigid_fitting)
    1. [Flexible fitting - validation](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-3)
    1. [Chain merge & symmetrization](https://github.com/I2PC/scipion-courses/wiki/Modeling-practice-4)
    1. [Analysis: contacts and comparison]
