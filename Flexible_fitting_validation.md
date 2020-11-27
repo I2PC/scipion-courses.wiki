@@ -12,6 +12,16 @@ Modeling workflow to refine and validate the initial model of the alpha subunit 
 ![Coot refinement protocol (step 9.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot.png)
 
 ***
+Relevant information:
+* To display a specific map and select its density level (Fig. 39 in p.54 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+* To select a specific map for refinement (Fig. 39 in p.54 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+* To assess the fitting of the atomic structure regarding a specific map (Fig. 39 in p.54 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+* To remove the MET first residue of the atomic structure (Fig. 40 in p. 55 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+* To edit the coot.ini file to perform a semi-automatic refinement (Fig. 41 in p. 56 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+* To observe the rearrangement of the TYR residue 141 in the atomic structure (Fig. 42 in p. 57 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+* To save the refined atomic structure in Scipion: Press key **w**
+
+***
 
 2. Step **10a**: Automatic flexible fitting or refinement with Phenix Real space refine protocol (details in p. 60-65 and Appendix 23 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
