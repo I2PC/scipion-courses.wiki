@@ -1,1 +1,1 @@
-![General modeling workflow highligthing map preprocessing steps]()
+![General modeling workflow highligthing map preprocessing steps]((https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_general_workflow_map.png))
