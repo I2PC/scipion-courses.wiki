@@ -19,22 +19,8 @@ Modeling workflow to fit the first model of the alpha subunit of the human haemo
 
 ***
 
+Complete the fitting and save it in Scipion with the next command lines:
+*  fitmap #3 inMap #2
+*  scipionwrite #3 prefix Hgb_alpha_
 
-***
-Once ChimeraX GUI is opened:
-> Go to **Tools** -> **Sequence** -> **Modeller Comparative**
-***
 
-At this point wait for a while until the retrieved models appear.
-***
-Once you have the retrieved models, select one of them, for instance #3.2. Complete the model with the HEME group from the atomic structure used as template, and save it in Scipion with the next command lines:
-*  rename #3.2 id #4
-*  save /tmp/chainA.cif format mmcif models #4 
-*  open /tmp/chainA.cif
-*  select #2/A:144
-*  save /tmp/HEME.cif format mmcif models #2 selectedOnly true
-*  open /tmp/HEME.cif
-*  scipioncombine #4,5
-*  scipionwrite #6 prefix Hgb_alpha_
-
-***
