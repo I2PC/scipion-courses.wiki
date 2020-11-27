@@ -9,14 +9,25 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 1. Step **1b**: Import human haemoglobin alpha subunit sequence (details in p. 14-15 and Appendix 14 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
 
-![Import 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png)
+![Import human haemoglobin alpha subunit sequence (step 1.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_sequence.png)
 
-2. Step **3a**: Map sharpening using deepEMhancer method (details in p. 23-25 and Appendix 11 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+***
 
-![Map sharpening (step 3.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_deepEMhancer.png)
+2. Step **5a**: Import atomic structure to be used as model template (details in p. 32-33 and Appendix 13 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
-3. Steps **3b** and **4a**: Extraction of the map asymmetric unit (details in p. 26-28 and Appendix 12 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+![Import atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
 
-![Extract asymmetric unit (step 3.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_3b.png)
+***
+3. Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in p. 34-36 and Appendix 19 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
-![Extract asymmetric unit (step 4.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_4a.png)
+![Import additional sequences (steps 5.b, 5.c, 5.d and 5.e)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_otherseqs.png)
+
+***
+
+4. Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in p. 36-38 and Appendix 19 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+![Model_from_template protocol (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modelfromtemplate.png)
+
+***
+
+5. Modeller menu to 
