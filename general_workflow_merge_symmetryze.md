@@ -1,0 +1,1 @@
+![General modeling workflow detailing the merging of chains and the reconstruction of the whole molecule by symmetry](https://github.com/I2PC/scipion-courses/tree/master/imagesCurso_Instruct_general_workflow_merge.png)
