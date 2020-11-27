@@ -48,4 +48,4 @@ Relevant information:
 ***
 
 **Comparison of validation scores**
-Compare the validation scores obtained in steps **9c**, **9d**, **10e**, **10f**, **10g** and **10h** with those score values obtained for the published human Hgb alpha subunit (PDB ID 5ni1). If you want to compute those values, follow this [workflow] (https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_general_workflow_comparison.png) (steps **18a**, **21a**, **22a**, **22b**, **23a** and **23b**.
+Compare the validation scores obtained in steps **9c**, **9d**, **10e**, **10f**, **10g** and **10h** with those score values obtained for the published human Hgb alpha subunit (PDB ID 5ni1). If you want to compute those values, follow this [workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_general_workflow_comparison.png) (steps **18a**, **21a**, **22a**, **22b**, **23a** and **23b**).
