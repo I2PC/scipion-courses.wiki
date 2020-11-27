@@ -30,4 +30,12 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 
 ***
 
-5. Modeller menu to 
+5. Modeller menu to retrieve human Hgb alpha subunit models based on sequence homology (details in p. 38-40 and Appendix 19 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+![Modeller menu (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modeller.png)
+
+***
+
+6. Step **6b**: Recovering of previous ChimeraX session (details in p. 42-43 and Appendix 6 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+![Recover session (step 6.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_recoversession.png)
