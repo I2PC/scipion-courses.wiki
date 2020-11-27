@@ -6,16 +6,16 @@ Modeling workflow to fit the first model of the alpha subunit of the human haemo
 ***
 
 
-1. Step **7a**: Import human haemoglobin alpha subunit sequence (details in p. 14-15 and Appendix 14 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+1. Step **7a**: Fitting with Phenix dock in map protocol  (details in p. 44-46 and Appendix 25 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
 
-![Import human haemoglobin alpha subunit sequence (step 1.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_sequence.png)
+![Phenix dock in map (step 7.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_dockinmap.png)
 
 ***
 
-2. Step **8a**: Import atomic structure to be used as model template (details in p. 32-33 and Appendix 13 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+2. Step **8a**: Completing fitting (if needed) with ChimeraX rigid fit protocol (details in p. 46-50 and Appendix 7 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
-![Import atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
+![ChimeraX rigid fit (step 8.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_chimerarigidfit.png)
 
 ***
 
