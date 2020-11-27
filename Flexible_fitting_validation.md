@@ -53,4 +53,5 @@ Compare the validation scores obtained in steps **9c**, **9d**, **10e**, **10f**
 Try to complete the next validation table with the scores obtained in steps **9c**, **9d**, **10e**, **10f**, **10g** and **10h**. Is your model of the human Hgb alpha subunit better or worse than the published one?
 
 
+
 ![Validation table](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_table.png)
