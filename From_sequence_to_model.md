@@ -38,6 +38,19 @@ Once ChimeraX GUI is opened:
 ![Modeller menu (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modeller.png)
 
 ***
+At this point wait for a while until the retrieved models appear.
+***
+Once you have the retrieved models, select one of them, for instance #3.2. Complete the model with the HEME group from the atomic structure used as template, and save it in Scipion with the next command lines:
+> rename #3.2 id #4
+> save /tmp/chainA.cif format mmcif models #4 
+> open /tmp/chainA.cif
+> select #2/A:144
+> save /tmp/HEME.cif format mmcif models #2 selectedOnly true
+> open /tmp/HEME.cif
+> scipioncombine #4,5
+> scipionwrite #6 prefix Hgb_alpha_
+
+***
 
 6. Step **6c**: Recovering of previous ChimeraX session (details in p. 42-43 and Appendix 6 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
