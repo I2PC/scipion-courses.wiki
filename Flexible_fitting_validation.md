@@ -1,0 +1,36 @@
+Modeling workflow to refine and validate the initial model of the alpha subunit of the human haemoglobin according to the map asymmetric unit (lower part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
+
+
+![Flexible fitting and validation section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_alpha_lower.png)
+
+***
+
+
+1. Step **9a**: Interactive flexible fitting or refinement with CCP4 Coot protocol  (details in p. 51-60 and Appendix 8 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+
+![Coot refinement protocol (step 9.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot.png)
+
+***
+
+2. Step **10a**: Automatic flexible fitting or refinement with Phenix Real space refine protocol (details in p. 60-65 and Appendix 23 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+![Phenix Real space refinement (step 10.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_phenixRSR.png)
+
+***
+
+3. Step **10b**: Automatic flexible fitting or refinement with CCP4 Refmac protocol (details in p. 65-68 and Appendix 9 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+![Refmac refinement (step 10.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_refmac.png)
+
+***
+
+4. Step **9c**: Validation of the refined atomic structure with Phenix Validation cryoEM protocol (details in p. 74-75 and Appendix 22 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+![Validation cryo-EM (step 9.c)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_cryoem.png)
+
+***
+
+4. Step **9d**: Validation of the refined atomic structure regarding to the map asymmetric unit with Phenix EMRinger protocol (details in p. 70-72 and Appendix 20 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+
+![EM-Ringer Validation (step 9.d)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_emringer.png)
