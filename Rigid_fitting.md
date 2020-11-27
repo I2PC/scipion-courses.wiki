@@ -19,7 +19,7 @@ Modeling workflow to fit the first model of the alpha subunit of the human haemo
 
 ***
 
-Complete the fitting and save it in Scipion with the next command lines:
+Complete the fitting and save the fitted atomic structure in Scipion with the next command lines:
 *  fitmap #3 inMap #2
 *  scipionwrite #3 prefix Hgb_alpha_
 
