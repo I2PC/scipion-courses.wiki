@@ -1,4 +1,4 @@
-Modeling workflow to perform the map preprocessing:
+Modeling workflow to perform the map preprocessing ([location in the general workflow](general_workflow_map_preprocessing)):
 
 
 ![Import 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_vol.png)
