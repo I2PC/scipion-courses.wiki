@@ -1,7 +1,7 @@
 Modeling workflow to get the first model of the alpha subunit of the human haemoglobin using a sequence homologous template (upper part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
 
 
-![Import 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_vol.png)
+![From sequence to model section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_alpha_sub_upper.png)
 
 
 1. Step **1a**: Import human haemoglobin map (details in p. 12-13 and Appendix 16 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
