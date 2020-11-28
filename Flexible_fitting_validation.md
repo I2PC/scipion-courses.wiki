@@ -58,7 +58,7 @@ Try to complete the next validation table with the scores obtained in steps **9c
 
 ***
 ***
-Once we have the refined atomic structure of the human Hgb alpha-subunit, the beta-subunit should have been modeled in a similar way. Follow the next workflow steps and repeat the process to generate the structure of the human Hgb beta-subunit, highligthed in the general [workflow](general_workflow_beta_subunit). Do not forget to validate your structure (validation steps are omitted in this schema).
+Once we have the refined atomic structure of the human Hgb alpha-subunit, the beta-subunit should have been modeled in a similar way. Follow the next workflow steps and repeat the process to generate the structure of the human Hgb beta-subunit, highligthed in the general [workflow](general_workflow_beta_subunit). Take into account recommendations of p. 41-42 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf) and do not forget to validate your structure (validation steps are omitted in this schema).
 
 ![Modeling_beta_subunit](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_beta_subunit_detail.png)
 
