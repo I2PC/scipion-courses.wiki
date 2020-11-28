@@ -15,13 +15,13 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 2. Step **12a**: Manual flexible fitting with CCP4 Coot, if needed, in the overlapping area between chains A and B
 
 
-![CCP4 Coot flexible fitting (step 12.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot-12a.png)
+![CCP4 Coot flexible fitting (step 12.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot_12a.png)
 
 ***
 3. Step **13a**: Automatic flexible fitting with Phenix Real space refine, if needed, in the overlapping area between chains A and B
 
 
-![Phenix Real space refine (step 13.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_PRSR-13a.png)
+![Phenix Real space refine (step 13.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_PRSR_13a.png)
 
 ***
 
@@ -35,13 +35,13 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 5. Step **15a**: Manual flexible fitting with CCP4 Coot, if needed, in the overlapping area between asymmetric units
 
 
-![CCP4 Coot flexible fitting (step 15.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot-15a.png)
+![CCP4 Coot flexible fitting (step 15.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot_15a.png)
 
 ***
 6. Step **16a**: Automatic flexible fitting with Phenix Real space refine, if needed, in the overlapping area between asymmetric units
 
 
-![Phenix Real space refine (step 16.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_PRSR-16a.png)
+![Phenix Real space refine (step 16.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_PRSR_16a.png)
 
 ***
 Once we have the asymmetric unit or the whole macromolecule modeled, we can submit our map and model to databases:
