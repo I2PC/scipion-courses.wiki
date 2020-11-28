@@ -1,0 +1,1 @@
+![](https://github.com/I2PC/scipion-courses/blob/master/presentations/Instruct_virtual_course_on_Single_Particle_Analysis_by_CryoEM_2020.pptx)
