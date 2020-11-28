@@ -1,0 +1,1 @@
+![General modeling workflow highlightting the beta-subunit modeling steps](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_general_workflow_b_subunit.png)
