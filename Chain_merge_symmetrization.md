@@ -11,6 +11,12 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 
 ![Merging of chains A and B (step 11.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_merge.png)
 
+
+If you want to have HBA-refined and HBB_refined (red arrows 2 and 3, respectively) go to Fig. 62 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf).
+
+Once you have opened the ChimeraX GUI, merge the chains A and B and save the final asymmetric unit writing in the command line:
+* scipioncombine #3,4
+* scipionwrite #5 prefix asymmetric_unit_model_
 ***
 2. Step **12a**: Manual flexible fitting with CCP4 Coot, if needed, in the overlapping area between chains A and B
 
@@ -30,6 +36,17 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 
 ![Whole human Hgb molecule (step 14.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_symmetrize.png)
 
+
+Once you have opened the ChimeraX GUI, apply symmetry, rename chains and save the whole structure as a unique model writing in the command line:
+* sym #3 C2 copies true
+* save /tmp/chains_C_D.cif format mmcif models #4.2
+* open /tmp/chains_C_D.cif
+* setattr #5/A c chains_id C
+* setattr #5/A r chains_id C
+* setattr #5/B c chains_id D
+* setattr #5/B r chains_id D
+* scipioncombine #3,5
+* scipionwrite #6 prefix whole_model_
 ***
 
 5. Step **15a**: Manual flexible fitting with CCP4 Coot, if needed, in the overlapping area between asymmetric units
