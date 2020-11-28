@@ -12,7 +12,7 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 ![Merging of chains A and B (step 11.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_merge.png)
 
 
-If you want to have HBA-refined and HBB_refined (red arrows 2 and 3, respectively) go to Fig. 62 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf).
+If you want to have HBA-refined and HBB_refined (red arrows 2 and 3, respectively) go for instructions to Fig. 62 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf).
 
 Once you have opened the ChimeraX GUI, merge the chains A and B and save the final asymmetric unit writing in the command line:
 * scipioncombine #3,4
