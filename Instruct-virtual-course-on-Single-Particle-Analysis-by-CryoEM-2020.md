@@ -1,7 +1,7 @@
 ### Model Building Course Material
 
 * Presentation 
-  * [PPT presentation (model building)](Instruct_course_Lisbon_ITQB_september_2019.pptx)
+  * [PPT presentation (model building)](Instruct_virtual_course_on_Single_Particle_Analysis_by_cryoEM_2020.pptx)
   * [Scipion model building tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf)
 
 * Practical working sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
