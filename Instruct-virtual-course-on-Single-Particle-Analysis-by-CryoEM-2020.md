@@ -3,6 +3,14 @@
 * Theory
    Although not necessary for performing the practice, you may find useful the following theoretical explanations about the operations being performed:
    1. [Basic image processing operations](https://www.youtube.com/watch?v=cdIuLguRi8Q&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=31)
+   1. [Micrograph acquisition and related ideas](https://www.youtube.com/watch?v=F3Uslh3v9J8&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=32)
+   1. [Particle selection and pruning](https://www.youtube.com/watch?v=yVFvN2T_soQ&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=33)
+   1. [Initial volume](https://www.youtube.com/watch?v=jzEXzW3VB1w&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=34)
+   1. [Random Conical Tilt](https://www.youtube.com/watch?v=Nl934DTe8Xk&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=35)
+   1. [3D Reconstruction](https://www.youtube.com/watch?v=taCREkFAPoE&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=36)
+   1. [Validation](https://www.youtube.com/watch?v=gglZdNEskJs&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=37)
+   1. [3D Heterogeneity](https://www.youtube.com/watch?v=MOMpQidqYco&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=38)
+   1. [Resolution](https://www.youtube.com/watch?v=Bs4Ygpo9kLU&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=39)
 
 * Practice
 
