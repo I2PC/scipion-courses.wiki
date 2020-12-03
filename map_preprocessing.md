@@ -12,13 +12,6 @@ Modeling workflow to perform the map preprocessing ([location in the general wor
 ![Import 3D map human haemoglobin (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png)
 
 ***
-Step Extra to be properly imported:  assign_orig. ¿question does Ruben protocol keep the origin in place?
-
-![Change Coordinate origin of 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_assign_orig.png)
-
-)
-
-***
 
 2. Step **3a**: Map sharpening using deepEMhancer method (details in p. 23-25 and Appendix 11 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
