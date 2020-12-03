@@ -9,7 +9,14 @@ Modeling workflow to perform the map preprocessing ([location in the general wor
 1. Step **1a**: Import human haemoglobin map (details in p. 12-13 and Appendix 16 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
 
 
-![Import 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png)
+![Import 3D map human haemoglobin (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png)
+
+***
+Extra to be properly imported:  assign_orig
+
+![Change Coordinate origin of 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_assign_orig.png
+
+)
 
 ***
 
