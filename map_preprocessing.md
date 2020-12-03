@@ -12,9 +12,9 @@ Modeling workflow to perform the map preprocessing ([location in the general wor
 ![Import 3D map human haemoglobin (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png)
 
 ***
-Extra to be properly imported:  assign_orig
+Step Extra to be properly imported:  assign_orig. ¿question does Ruben protocol keep the origin in place?
 
-![Change Coordinate origin of 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_assign_orig.png
+![Change Coordinate origin of 3D map human Hemoglobine (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_assign_orig.png)
 
 )
 
