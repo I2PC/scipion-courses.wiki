@@ -1,3 +1,11 @@
+### Image Processing for Single Particle Analysis
+
+* Theory
+   Although not necessary for performing the practice, you may find useful the following theoretical explanations about the operations being performed:
+   1. [Basic image processing operations](https://www.youtube.com/watch?v=cdIuLguRi8Q&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=31)
+
+* Practice
+
 ### Model Building Course Material
 
 * Presentation 
