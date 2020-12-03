@@ -50,6 +50,15 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 *  scipioncombine #4,5
 *  scipionwrite #6 prefix Hgb_alpha_
 
+ALTERNATIVE
+* rename #3.2 id #4
+* select #4
+* select add #2/A:144
+* delete ~ sel
+* scipioncombine #2,4 modelid 10
+* scipionwrite #10 prefix Hgb_alpha_
+
+
 ***
 
 6. Step **6c**: Recovering of previous ChimeraX session (details in p. 42-43 and Appendix 6 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
