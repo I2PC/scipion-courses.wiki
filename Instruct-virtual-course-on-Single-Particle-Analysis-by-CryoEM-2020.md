@@ -1,6 +1,8 @@
 ### Image Processing for Single Particle Analysis
 
 * **Theory**. Although not necessary for performing the practice, you may find useful the following theoretical explanations about the operations being performed:
+      [Slides](http://i2pc.es/coss/Docencia/ImageProcessing/imageProcessingInEM.pdf)
+
    1. [Basic image processing operations](https://www.youtube.com/watch?v=cdIuLguRi8Q&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=31)
    1. [Micrograph acquisition and related ideas](https://www.youtube.com/watch?v=F3Uslh3v9J8&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=32)
    1. [Particle selection and pruning](https://www.youtube.com/watch?v=yVFvN2T_soQ&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=33)
