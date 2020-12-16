@@ -20,6 +20,10 @@
    1. [Particle classification and structure refinement](https://www.youtube.com/watch?v=ial95OZJXU0&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=29)
    1. [Map enhancement](https://www.youtube.com/watch?v=d2Lm2H0T7cc&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=30)
 
+[Tutorial PDF]( https://github.com/scipion-em/docs/raw/release-3.0.0/docs/pdfs/tutotial_scipion3_apoferritin.pdf)
+
+[All slides PDF](http://i2pc.es/coss/Docencia/ImageProcessing/imageProcessingInEM.pdf)
+
 ### Model Building Course Material
 
 * Presentation 
