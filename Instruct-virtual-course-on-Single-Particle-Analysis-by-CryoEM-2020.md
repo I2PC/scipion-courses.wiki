@@ -22,7 +22,7 @@
 
 [Tutorial PDF]( https://github.com/scipion-em/docs/raw/release-3.0.0/docs/pdfs/tutotial_scipion3_apoferritin.pdf)
 
-[All slides PDF](http://i2pc.es/coss/Docencia/ImageProcessing/imageProcessingInEM.pdf)
+You may download the solved project from [here](http://scipion.cnb.csic.es/downloads/documentation/Example_10248_Scipion3.tgz)
 
 ### Model Building Course Material
 
