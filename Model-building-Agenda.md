@@ -29,6 +29,6 @@ LUNCH
 
 * Validation (Marta)(15m)
 * Comparison (Marta) (15m)
-* Review Kahoot (TOBEDONE)
+* Review Kahoot (15m)
 14:30
 
