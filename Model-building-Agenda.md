@@ -21,7 +21,7 @@
 * Flexible fitting manual vs automatic (Roberto)
 * coot tutorial (Roberto) (20m)
 * Flexible Fit manual (coot)  (Roberto) (20m)
-* Flexible Fit manual (automatic)  (Marta) (15m)
+* Flexible Fit  (automatic)  (Marta) (15m)
 12:20
 LUNCH
 
