@@ -6,7 +6,7 @@
 
 * Presentation 
   * [PPT presentation (model building)](https://github.com/I2PC/scipion-courses/blob/master/presentations/Instruct_virtual_course_on_Single_Particle_Analysis_by_CryoEM_2020.zip)
-  * [Scipion model building tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf)
+  * [Scipion model building tutorial](https://github.com/scipion-em/docs/raw/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf)
 
 * Practical working sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
    1. [Map Preprocessing](map_preprocessing)
