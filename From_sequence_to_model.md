@@ -18,7 +18,7 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 ![Import atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
 
 ***
-3. Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in p. 34-36 and Appendix 19 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+3. Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in p. 36-37 and Appendix 19 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 ![Import additional sequences (steps 5.b, 5.c, 5.d and 5.e)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_otherseqs.png)
 
