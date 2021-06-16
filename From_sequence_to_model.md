@@ -6,25 +6,25 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 ***
 
 
-1. Step **1b**: Import human haemoglobin alpha subunit sequence (details in p. 14-15 and Appendix 14 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+1. Step **1b**: Import human haemoglobin alpha subunit sequence (details in p. 14-15 and Appendix 14 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 
 ![Import human haemoglobin alpha subunit sequence (step 1.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_sequence.png)
 
 ***
 
-2. Step **5a**: Import atomic structure to be used as model template (details in p. 32-33 and Appendix 13 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+2. Step **5a**: Import atomic structure to be used as model template (details in p. 32-33 and Appendix 13 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 ![Import atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
 
 ***
-3. Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in p. 34-36 and Appendix 19 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+3. Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in p. 34-36 and Appendix 19 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 ![Import additional sequences (steps 5.b, 5.c, 5.d and 5.e)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_otherseqs.png)
 
 ***
 
-4. Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in p. 36-38 and Appendix 19 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+4. Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in p. 36-38 and Appendix 19 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 ![Model_from_template protocol (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modelfromtemplate.png)
 
@@ -33,7 +33,7 @@ Once ChimeraX GUI is opened:
 > Go to **Tools** -> **Sequence** -> **Modeller Comparative**
 ***
 
-5. Modeller menu to retrieve human Hgb alpha subunit models based on sequence homology (details in p. 38-40 and Appendix 19 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+5. Modeller menu to retrieve human Hgb alpha subunit models based on sequence homology (details in p. 38-40 and Appendix 19 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 ![Modeller menu (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modeller.png)
 
@@ -61,6 +61,6 @@ ALTERNATIVE
 
 ***
 
-6. Step **6c**: Recovering of previous ChimeraX session (details in p. 42-43 and Appendix 6 of the [modeling tutorial](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf))
+6. Step **6c**: Recovering of previous ChimeraX session (details in p. 42-43 and Appendix 6 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 ![Recover session (step 6.c)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_recoversession.png)
