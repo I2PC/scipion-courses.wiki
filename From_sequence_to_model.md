@@ -13,7 +13,7 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 
 ***
 
-2. Step **5a**: Import atomic structure to be used as model template (details in p. 32-33 and Appendix 13 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+2. Step **5a**: Import atomic structure to be used as model template (details in p. 33-35 and Appendix 13 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 ![Import atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
 
