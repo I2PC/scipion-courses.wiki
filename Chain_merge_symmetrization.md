@@ -6,7 +6,7 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 ***
 
 
-1. Step **11a**: Merging of chains A and B of human Hgb alpha and beta subunits, respectively, with ChimeraX operate protocol  (details in p. 83-87 and Appendix 5 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+1. Step **11a**: Merging of chains A and B of human Hgb alpha and beta subunits, respectively, with ChimeraX operate protocol  (details in p. 89-93 and Appendix 5 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 
 ![Merging of chains A and B (step 11.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_merge.png)
@@ -31,7 +31,7 @@ Once you have opened the ChimeraX GUI, merge the chains A and B and save the fin
 
 ***
 
-4. Step **14a**: Building of the whole human Hgb molecule by applying symmetry to the asymmetric unit with ChimeraX operate protocol  (details in p. 87-90 and Appendix 5 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+4. Step **14a**: Building of the whole human Hgb molecule by applying symmetry to the asymmetric unit with ChimeraX operate protocol  (details in p. 93-95 and Appendix 5 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 
 ![Whole human Hgb molecule (step 14.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_symmetrize.png)
@@ -64,14 +64,14 @@ Once you have opened the ChimeraX GUI, apply symmetry, rename chains and save th
 Once we have the asymmetric unit or the whole macromolecule modeled, we can submit our map and model to databases:
 
 
-7. Step **17a**: Preparation of files to send them to databases (all of them are saved in the appropriate format in a specific folder). (Details in p. 94-96 and Appendix 27 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+7. Step **17a**: Preparation of files to send them to databases (all of them are saved in the appropriate format in a specific folder). (Details in p. 99-103 and Appendix 28 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 
 ![Submission to data bases (step 17.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_submit.png)
 
 ***
 
-8. Step **17b**: Identification of unmodeled parts of the map using the map subtraction protocol (Details in p. 90-93 and Appendix 4 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+8. Step **17b**: Identification of unmodeled parts of the map using the map subtraction protocol (Details in p. 96-99 and Appendix 4 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
 
 ![Map subtraction (step 17.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_subtract.png)
