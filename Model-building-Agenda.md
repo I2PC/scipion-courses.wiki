@@ -7,7 +7,7 @@
 * Kahoot 000 (Roberto) (15m)
 
 10:15
-* Map Preprocessing (Marta) (30m)
+* Map Preprocessing (Roberto) (30m)
 
 10:45
 * From sequence to Model (Marta) (25m)
