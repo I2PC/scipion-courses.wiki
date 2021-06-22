@@ -24,6 +24,8 @@
    * Geometry
 * RC constrains
 * Fix: 89A, 41A
+* calculate -> model (icon with text)
+* set all constrins
 * Icon: 
    * Real space refine      
    * Rigid body
