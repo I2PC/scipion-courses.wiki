@@ -27,7 +27,8 @@ LUNCH
 
 * Validation (Marta)(15m)
 * Comparison (Marta) (15m)
-* Upload to data to EMDB (Roberto)()
+   * Check my atomic structure with the one at EMDB
+* Upload data to EMDB (Roberto)()
 * Review Kahoot (Roberto)(15m)
 14:30
 
