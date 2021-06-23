@@ -25,12 +25,18 @@
 * RC constrains
 * Fix: 89A, 41A
 * calculate -> model (icon with text)
-* set all constrins
+* set all constrains
 * Icon: 
    * Real space refine      
    * Rigid body
    * Rotamer
    * Mutate
    * Add residue
+* validate: ramachandran, rotamer, density probe
+======
+Assignment
+* load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
+* open validate,  ramachandran, rotamer, density probe
+* fix problem (real space refine zone, rotamers, mutate/delete)
 
 
