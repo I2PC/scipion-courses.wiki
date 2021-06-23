@@ -3,7 +3,7 @@
 * load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
 * set sphere radius in which 3D map is shown: edit -> map parameters -> map radius -> 16
 * change steps: general - smooth recentering- 10
-* change rendering: Display Manager → Properties → Solid/Transparent
+* verbose icos: general - refinement tool bar - icos and text
 * Navigation:
    * Left-mouse Drag Rotate view
    * Ctrl Left-Mouse Drag Translates view
