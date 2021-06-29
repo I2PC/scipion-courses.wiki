@@ -41,12 +41,12 @@ Once you have opened the ChimeraX GUI, apply symmetry, rename chains and save th
 * sym #3 C2 copies true
 * save /tmp/chains_C_D.cif format mmcif models #4.2
 * open /tmp/chains_C_D.cif
-* Old chimerax versions
+* Old ChimeraX versions
   * setattr #5/A c chains_id C
   * setattr #5/A r chains_id C
   * setattr #5/B c chains_id D
   * setattr #5/B r chains_id D
-* New version chimerax
+* New version ChimeraX
   * setattr #5/A  chain chain_id  C
   * setattr #5/B  chain chain_id  D
 * scipioncombine #3,5
