@@ -33,6 +33,7 @@
    * Mutate
    * Add residue
 * validate: ramachandran, rotamer, density probe
+* calculate -> map sharpening
 ======
 Assignment
 * load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
