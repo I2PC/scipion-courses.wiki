@@ -21,6 +21,7 @@
    1. [Map enhancement](https://www.youtube.com/watch?v=d2Lm2H0T7cc&list=PLQjWIcrmtc4JjyC-_BM99_XW-VsDa4_i3&index=30)
 
 [Tutorial PDF]( https://github.com/scipion-em/docs/raw/release-3.0.0/docs/pdfs/tutotial_scipion3_apoferritin.pdf)
+
 [Paper with an example workflow](https://www.jove.com/es/t/62261/cryo-em-and-single-particle-analysis-with-scipion)
 
 You may download the solved project from [here](http://scipion.cnb.csic.es/downloads/documentation/Example_10248_Scipion3.tgz)
