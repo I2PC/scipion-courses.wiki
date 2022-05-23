@@ -2,7 +2,9 @@
 
 * Presentation 
   * [PPT presentation (model building)](https://github.com/I2PC/scipion-courses/blob/master/presentations/2nd_Edition_Instruct_virtual_course_on_Single_Particle_Analysis_by_CryoEM_2021.zip)
-  * [Scipion model building tutorial](https://github.com/scipion-em/docs/raw/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf)
+  * Scipion model building tutorials:
+    1. [Model building by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
+    2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
 
 * Practical working sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
    1. [Review (Kahoot)](http://kahoot.com)
