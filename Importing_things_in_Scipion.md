@@ -4,3 +4,7 @@
 ![Import 3D map human haemoglobin (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png)
 
 ***
+1. **Import a sequence**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html)
+
+
+![Import 3D map human haemoglobin (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_sequence.png)
