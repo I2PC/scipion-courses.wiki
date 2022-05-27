@@ -10,7 +10,7 @@
   * June 22nd
    1. [Importing things in Scipion](Importing_things_in_Scipion)
    1. [Map Preprocessing](map_preprocessing)
-   1. [Prediction of atomic structures with AlphaFold2 + Processing](Prediction_of_atomic_structures_with AlphaFold2_and_Processing)
+   1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
    1. [Model prediction by sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
    1. [Rigid Fitting](Rigid_fitting)
    1. [Flexible fitting - validation](Flexible_fitting_validation)
