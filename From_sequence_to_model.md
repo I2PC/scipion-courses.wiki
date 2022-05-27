@@ -33,7 +33,7 @@ Once ChimeraX GUI is opened:
 > Go to **Tools** -> **Sequence** -> **Modeller Comparative**
 ***
 
-5. Modeller menu to retrieve human Hgb alpha subunit models based on sequence homology (details in p. 39-41 and Appendix 19 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+5. Modeller menu to retrieve human Hgb alpha subunit models based on sequence homology (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
 
 ![Modeller menu (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modeller.png)
 
@@ -61,6 +61,6 @@ ALTERNATIVE
 
 ***
 
-6. Step **6c**: Recovering of previous ChimeraX session (details in p. 43-44 and Appendix 6 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+6. Step **6c**: Recovering of previous ChimeraX session (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a030-chimeraRestoreSession.html))
 
 ![Recover session (step 6.c)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_recoversession.png)
