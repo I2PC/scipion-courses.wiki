@@ -1,6 +1,6 @@
 ### Schedule and contents
 
-*June 22th:
+*June 22nd:
 
   *  9:30: Welcome and presentation of the course, dynamics and mentors.
   * 10:00: Introduction to model building in the context of cryo-EM and Scipion
@@ -13,7 +13,7 @@
   * 13:00: Searching models by homology
   * 13:30: Afternoon task proposal
 
-*June 23th:
+*June 23rd:
 
   *  9:30: Review of contents and follow up of the afternoon task proposal.
   * 10:00: Kahoot
