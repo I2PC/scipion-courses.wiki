@@ -7,14 +7,14 @@ Modeling workflow to fit the first model of the alpha subunit of the human haemo
 ***
 
 
-1. Step **7a**: Fitting with Phenix dock in map protocol  (details in p. 44-47 and Appendix 25 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+1. Step **7a**: Fitting with Phenix dock in map protocol  (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/080-rigidFit.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a160-dockInMapProtocol.html))
 
 
 ![Phenix dock in map (step 7.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_dockinmap.png)
 
 ***
 
-2. Step **8a**: Completing fitting (if needed) with ChimeraX rigid fit protocol (details in p. 47-51 and Appendix 7 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+2. Step **8a**: Completing fitting (if needed) with ChimeraX rigid fit protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/080-rigidFit.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a040-chimeraRigidFit.html))
 
 ![ChimeraX rigid fit (step 8.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_chimerarigidfit.png)
 
@@ -25,3 +25,5 @@ Complete the fitting and save the fitted atomic structure in Scipion with the ne
 *  scipionwrite #3 prefix Hgb_alpha_
 
 
+
+* **Rigid fitting of predicted AlphaFold2 models**
