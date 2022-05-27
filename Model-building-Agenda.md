@@ -1,36 +1,38 @@
 
-09:30
-* Introduction to Model building (Marta), present model building 
-* Problem to solve: Hemoglobin (Marta), present tutorial data and aim
+Schedule and contents:
 
-10:00
-* Kahoot 000 (Roberto) (15m)
+*June 22th:
 
-10:15
-* Map Preprocessing (Roberto) (30m)
+9:30: Welcome and presentation of the course, dynamics and mentors.
+10:00: Introduction to model building in the context of cryo-EM and Scipion
+10:30: Introduction to Scipion (import data)and AWS
+11:30: Map preprocessing
+12:00: Break
+12:15: Introduction to AlphaFold2 (Searching for prediction models)
+13:00: Searching models by homology
+13:30: Afternoon task proposal
 
-10:45
-* From sequence to Model (Marta) (25m)
+*June 23th:
 
-11:10
-* Rigid Fitting (Marta) (20m)
+9:30: Review of contents and follow up of the afternoon task proposal.
+10:00: Kahoot
+10:15: Rigid fitting of initial models
+11:00: Flexible fitting
+12:00: Break
+12:15: Flexible fitting (continuation)
+ 14:00: Afternoon task proposal
 
-11:30
-* Flexible fitting manual vs automatic (Roberto) 
-   * coot tutorial (Roberto) (20m)
-   * Flexible Fit manual (coot)  (Roberto) (20m)
-   * Flexible Fit  (automatic)  (Roberto) (15m)
-12:20
-LUNCH
+*June 24th:
 
-13:30
-
-* Validation (Marta)(15m)
-* Comparison (Marta) (15m)
-   * Check my atomic structure with the one at EMDB
-* Add beta sub-unit and symmetrize
-* Upload data to EMDB (Roberto)()
-* Review Kahoot (Roberto)(15m)
-
-14:30
+9:30: Review of contents and follow up of the afternoon task proposal.
+9:45: Presentation of the course questionnaire
+10:00: Kahoot
+10:15: Assessment and validation of models
+11: 00: Building the model of the protein complex
+11:15: Break
+11:30: Structure analysis: Chain contacts
+12:00: Structure analysis: Structure comparison
+12:30: Submission of structures
+13:00: Summary
+13:30: INSTRUCT short message and farewell
 
