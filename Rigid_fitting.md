@@ -24,6 +24,9 @@ Complete the fitting and save the fitted atomic structure in Scipion with the ne
 *  fitmap #3 inMap #2
 *  scipionwrite #3 prefix Hgb_alpha_
 
+***
+
+***
 
 
 * **Rigid fitting of predicted AlphaFold2 models**
