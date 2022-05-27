@@ -23,7 +23,7 @@
 
 * Data resources and IDs
 
-  * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
+  * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
   * Human haemoglobin 
     * 3D map: [emd_3488.map](https://www.ebi.ac.uk/emdb/EMD-3488), available directory Data
     * sequence:
