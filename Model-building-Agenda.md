@@ -4,7 +4,7 @@
 
   *  9:30: Welcome and presentation of the course, dynamics and mentors.
   * 10:00: Introduction to model building in the context of cryo-EM and Scipion
-  * 10:30: Introduction to Scipion (import data)and AWS
+  * 10:30: Introduction to Scipion (import data) and AWS
   * 11:30: Map preprocessing
   *
   * 12:00: Break
