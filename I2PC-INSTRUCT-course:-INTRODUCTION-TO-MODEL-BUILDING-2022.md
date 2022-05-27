@@ -7,6 +7,7 @@
     2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
 
 * Practical working sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
+   1. [Importing things in Scipion](imports)
    1. [Review (Kahoot)](http://kahoot.com)
    1. [Map Preprocessing](map_preprocessing)
    1. [From sequence to Model](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
