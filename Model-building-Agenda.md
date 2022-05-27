@@ -6,9 +6,9 @@
   * 10:00: Introduction to model building in the context of cryo-EM and Scipion
   * 10:30: Introduction to Scipion (import data)and AWS
   * 11:30: Map preprocessing
- 
+  *
   * 12:00: Break
-
+  *
   * 12:15: Introduction to AlphaFold2 (Searching for prediction models)
   * 13:00: Searching models by homology
   * 13:30: Afternoon task proposal
@@ -19,9 +19,9 @@
   * 10:00: Kahoot
   * 10:15: Rigid fitting of initial models
   * 11:00: Flexible fitting
-
+  *
   * 12:00: Break
-
+  *
   * 12:15: Flexible fitting (continuation)
   * 14:00: Afternoon task proposal
 
@@ -32,9 +32,9 @@
   * 10:00: Kahoot
   * 10:15: Assessment and validation of models
   * 11: 00: Building the model of the protein complex
-
+  *
   * 11:15: Break
-
+  *
   * 11:30: Structure analysis: Chain contacts
   * 12:00: Structure analysis: Structure comparison
   * 12:30: Submission of structures
