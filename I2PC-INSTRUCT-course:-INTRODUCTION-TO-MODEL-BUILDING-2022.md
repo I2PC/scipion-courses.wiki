@@ -1,7 +1,10 @@
 ### Model Building Course Material
 
 * Presentation 
-  * [PPT presentation (model building)](https://github.com/I2PC/scipion-courses/blob/master/presentations/2nd_Edition_Instruct_virtual_course_on_Single_Particle_Analysis_by_CryoEM_2021.zip)
+  * [Introduction to Model Building presentation (model building)](https://github.com/I2PC/scipion-courses/blob/master/presentations/2nd_Edition_Instruct_virtual_course_on_Single_Particle_Analysis_by_CryoEM_2021.zip)
+  * [Introduction to AlphaFold2 (alphafold)]()
+  * [Human haemoglobin presentation (haemoglobin)]()
+  * [Human ion channel-like protein TACAN (TACAN)]()
   * Scipion model building tutorials:
     1. [Model building by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
     2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
@@ -22,11 +25,16 @@
 
   * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
   * Human haemoglobin 
-    * 3D map: [emd_3488.map](https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-3488), available directory Data
+    * 3D map: [emd_3488.map](https://www.ebi.ac.uk/emdb/EMD-3488), available directory Data
     * sequence:
       * alpha subunit: UniProt ID [P69905](https://www.uniprot.org/uniprot/P69905) (Homologous sequences: P01958, P01948, P81023, P83134)
       * beta subunit: UniProt ID [P68871](https://www.uniprot.org/uniprot/P68871) (Homologous sequences: P02062, P02057, G1U9Q8, P83133)
     * PDB reference: [1pbx](http://www.ebi.ac.uk/pdbe/entry/pdb/1pbx) (antartic fish: Pagothenia bernacchii)
+
+  * Human ion channel-like protein TACAN
+   * 3D map: [emd-31482.map](https://www.ebi.ac.uk/emdb/EMD-31482), available directory Data
+   * sequence:
+     * UniProt ID [Q9BXJ8](https://www.uniprot.org/uniprot/Q9BXJ8)
 
 * [Coot Tutorial](coot_tutorial) 
     * [3D map](coot_tutorial.mtz)
