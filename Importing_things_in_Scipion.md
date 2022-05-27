@@ -19,4 +19,4 @@
 1. **Import an atomic structure**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a080-importAtomicStructure.html)
 
 
-![Import haemoglobin alpha subunit](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
+![Import 1pbx atomic structure](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
