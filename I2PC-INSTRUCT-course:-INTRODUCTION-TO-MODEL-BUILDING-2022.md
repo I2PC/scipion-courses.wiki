@@ -32,9 +32,9 @@
     * PDB reference: [1pbx](http://www.ebi.ac.uk/pdbe/entry/pdb/1pbx) (antartic fish: Pagothenia bernacchii)
 
   * Human ion channel-like protein TACAN
-   * 3D map: [emd-31482.map](https://www.ebi.ac.uk/emdb/EMD-31482), available directory Data
-   * sequence:
-     * UniProt ID [Q9BXJ8](https://www.uniprot.org/uniprot/Q9BXJ8)
+    * 3D map: [emd-31482.map](https://www.ebi.ac.uk/emdb/EMD-31482), available directory Data
+    * sequence:
+      * UniProt ID [Q9BXJ8](https://www.uniprot.org/uniprot/Q9BXJ8)
 
 * [Coot Tutorial](coot_tutorial) 
     * [3D map](coot_tutorial.mtz)
