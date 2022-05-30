@@ -65,13 +65,9 @@ Once you have opened the ChimeraX GUI, apply symmetry, rename chains and save th
 ![Phenix Real space refine (step 16.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_PRSR_16a.png)
 
 ***
-Once we have the asymmetric unit or the whole macromolecule modeled, we can [submit our map and model to databases](https://github.com/I2PC/scipion-courses/wiki/submission):
+Once we have the asymmetric unit or the whole macromolecule modeled, we can [submit our map and model to databases](https://github.com/I2PC/scipion-courses/wiki/submission).
 
 
 ***
 
-8. Step **17b**: Identification of unmodeled parts of the map using the map subtraction protocol (Details in p. 96-99 and Appendix 4 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-
-
-![Map subtraction (step 17.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_subtract.png)
 
