@@ -7,8 +7,8 @@
     1. [Model building by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
     2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
   * Specimens:
-  * [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
-  * [Human ion channel-like protein TACAN (TACAN)]()
+    1. [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
+    2. [Human ion channel-like protein TACAN (TACAN)]()
 
 * Practical working sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
   * June 22nd
