@@ -27,7 +27,6 @@
    1. [Summary (Kahoot)](http://kahoot.com)
    1. [Chain merge & symmetrization](Chain_merge_symmetrization)
    1. [Analysis: contacts](Analysis_contacts)
-   1. [Analysis: unmodeled parts of the map](Analysis_map_subtract)
    1. [Comparison validation scores PDB structure](Comparison_validation_scores)
    1. [Submission](submission)
    1. [Summary]()
