@@ -65,7 +65,7 @@ Once you have opened the ChimeraX GUI, apply symmetry, rename chains and save th
 ![Phenix Real space refine (step 16.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_PRSR_16a.png)
 
 ***
-Once we have the asymmetric unit or the whole macromolecule modeled, we can submit our map and model to databases:
+Once we have the asymmetric unit or the whole macromolecule modeled, we can [submit our map and model to databases](https://github.com/I2PC/scipion-courses/wiki/submission):
 
 
 ***
