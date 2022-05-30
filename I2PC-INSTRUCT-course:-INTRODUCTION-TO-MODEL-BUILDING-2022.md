@@ -20,6 +20,7 @@
    1. [Review (Kahoot)](http://kahoot.com)
    1. [Rigid Fitting of Initial Models](Rigid_fitting)
    1. [Flexible fitting](Flexible_fitting)
+   1. [Validation](Validation)
    1. [Flexible fitting - validation](Flexible_fitting_validation)
    1. [Chain merge & symmetrization](Chain_merge_symmetrization)
    1. [Analysis: contacts](Analysis_contacts)
