@@ -41,9 +41,5 @@ Relevant information:
 
 ***
 
-4. Step **9c**: Validation of the refined atomic structure with Phenix Validation cryoEM protocol (details in p. 80-82 and Appendix 22 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
 
-![Validation cryo-EM (step 9.c)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_cryoem.png)
-
-***
 
