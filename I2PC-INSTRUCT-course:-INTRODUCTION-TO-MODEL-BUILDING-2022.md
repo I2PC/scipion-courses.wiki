@@ -3,12 +3,12 @@
 * Presentation 
   * [Introduction to Model Building presentation (model building)](https://github.com/I2PC/scipion-courses/blob/master/presentations/2nd_Edition_Instruct_virtual_course_on_Single_Particle_Analysis_by_CryoEM_2021.zip)
   * [Introduction to AlphaFold2 (alphafold)]()
-  * Specimens:
-  * [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
-  * [Human ion channel-like protein TACAN (TACAN)]()
   * Scipion model building tutorials:
     1. [Model building by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
     2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
+  * Specimens:
+  * [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
+  * [Human ion channel-like protein TACAN (TACAN)]()
 
 * Practical working sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
   * June 22nd
