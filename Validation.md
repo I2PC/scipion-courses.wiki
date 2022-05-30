@@ -3,52 +3,15 @@ Modeling workflow to validate the model of the alpha subunit of the human haemog
 
 ![Validation section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_general.png)
 
-***
+*** 
 
-Modeling workflow to refine and validate the initial model of the alpha subunit of the human haemoglobin according to the map asymmetric unit (lower part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
-
-
-![Flexible fitting and validation section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_alpha_lower)
-
-***
-
-
-1. Step **9a**: Interactive flexible fitting or refinement with CCP4 Coot protocol  (details in p. 52-61 and Appendix 8 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-
-
-![Coot refinement protocol (step 9.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot.png)
-
-***
-Relevant information:
-* To display a specific map and select its density level (Fig. 39 in p.55 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To select a specific map for refinement (Fig. 39 in p.55 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To assess the fitting of the atomic structure regarding a specific map (Fig. 39 in p.55 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To remove the MET first residue of the atomic structure (Fig. 40 in p. 56 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To edit the coot.ini file to perform a semi-automatic refinement (Fig. 41 in p. 57 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To observe the rearrangement of the TYR residue 141 in the atomic structure (Fig. 42 in p. 58 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To save the refined atomic structure in Scipion: Press key **w**
-
-***
-
-2. Step **10a**: Automatic flexible fitting or refinement with Phenix Real space refine protocol (details in p. 61-65 and Appendix 23 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-
-![Phenix Real space refinement (step 10.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_phenixRSR.png)
-
-***
-
-3. Step **10b**: Automatic flexible fitting or refinement with CCP4 Refmac protocol (details in p. 71-74 and Appendix 9 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-
-![Refmac refinement (step 10.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_refmac.png)
-
-***
-
-4. Step **9c**: Validation of the refined atomic structure with Phenix Validation cryoEM protocol (details in p. 80-82 and Appendix 22 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+4. Step **9c**: Validation of the refined atomic structure with Phenix Validation cryoEM protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/100-validation.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a131-valCryoEMProtocol.html))
 
 ![Validation cryo-EM (step 9.c)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_cryoem.png)
 
 ***
 
-5. Step **9d**: Validation of the refined atomic structure regarding to the map asymmetric unit with Phenix EMRinger protocol (details in p. 76-78 and Appendix 20 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+5. Step **9d**: Validation of the refined atomic structure regarding to the map asymmetric unit with Phenix EMRinger protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/100-validation.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a120-emRingerProtocol.html))
 
 ![EM-Ringer Validation (step 9.d)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_emringer.png)
 
