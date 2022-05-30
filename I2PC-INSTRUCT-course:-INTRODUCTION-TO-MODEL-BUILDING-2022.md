@@ -15,16 +15,21 @@
    1. [Map Preprocessing](map_preprocessing)
    1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
    1. [Model prediction by sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
-   1. [Afternoon task proposal](Afternoon_task_proposal)
+   1. [Afternoon task proposal 1](Afternoon_task_proposal)
   * June 23rd
    1. [Review (Kahoot)](http://kahoot.com)
    1. [Rigid Fitting of Initial Models](Rigid_fitting)
    1. [Flexible fitting](Flexible_fitting)
    1. [Validation](Validation)
-   1. [Flexible fitting - validation](Flexible_fitting_validation)
+   1. [Afternoon task proposal 2](Afternoon_task_proposal)
+ * June 24th 
+   1. [Review]() 
+   1. [Summary (Kahoot)](http://kahoot.com)
    1. [Chain merge & symmetrization](Chain_merge_symmetrization)
    1. [Analysis: contacts](Analysis_contacts)
-   1. [Review (Kahoot)](http://kahoot.com)
+   1. [Comparison validation scores PDB structure](Comparison_validation_scores)
+   1. [Submission](submission)
+   1. [Summary]()
 
 * Data resources and IDs
 
