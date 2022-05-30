@@ -12,26 +12,26 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 ![Merging of chains A and B (step 11.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_merge.png)
 
 
-If you want to have HBA-refined and HBB_refined (red arrows 2 and 3, respectively) go for instructions to Fig. 62 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf).
+If you want to have HBA-refined and HBB_refined (red arrows 2 and 3, respectively) go for instructions to **Fig. 13.2** of the [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/110-unitcell.html).
 
 Once you have opened the ChimeraX GUI, merge the chains A and B and save the final asymmetric unit writing in the command line:
 * scipioncombine #3,4
 * scipionwrite #5 prefix asymmetric_unit_model_
 ***
-2. Step **12a**: Manual flexible fitting with CCP4 Coot, if needed, in the overlapping area between chains A and B
+2. Step **12a**: Manual [flexible fitting](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) with CCP4 Coot, if needed, in the overlapping area between chains A and B
 
 
 ![CCP4 Coot flexible fitting (step 12.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot_12a.png)
 
 ***
-3. Step **13a**: Automatic flexible fitting with Phenix Real space refine, if needed, in the overlapping area between chains A and B
+3. Step **13a**: Automatic [flexible fitting](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) with Phenix Real space refine, if needed, in the overlapping area between chains A and B
 
 
 ![Phenix Real space refine (step 13.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_PRSR_13a.png)
 
 ***
 
-4. Step **14a**: Building of the whole human Hgb molecule by applying symmetry to the asymmetric unit with ChimeraX operate protocol  (details in p. 93-95 and Appendix 5 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+4. Step **14a**: Building of the whole human Hgb molecule by applying symmetry to the asymmetric unit with ChimeraX operate protocol  (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/120-macromolecule.html))
 
 
 ![Whole human Hgb molecule (step 14.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_symmetrize.png)
@@ -67,11 +67,6 @@ Once you have opened the ChimeraX GUI, apply symmetry, rename chains and save th
 ***
 Once we have the asymmetric unit or the whole macromolecule modeled, we can submit our map and model to databases:
 
-
-7. Step **17a**: Preparation of files to send them to databases (all of them are saved in the appropriate format in a specific folder). (Details in p. 99-103 and Appendix 28 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-
-
-![Submission to data bases (step 17.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_submit.png)
 
 ***
 
