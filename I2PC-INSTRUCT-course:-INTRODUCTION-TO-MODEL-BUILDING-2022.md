@@ -22,7 +22,7 @@
    1. [Flexible fitting](Flexible_fitting)
    1. [Validation](Validation)
    1. [Afternoon task proposal 2](Afternoon_task_proposal)
- * June 24th 
+  * June 24th 
    1. [Review]() 
    1. [Summary (Kahoot)](http://kahoot.com)
    1. [Chain merge & symmetrization](Chain_merge_symmetrization)
