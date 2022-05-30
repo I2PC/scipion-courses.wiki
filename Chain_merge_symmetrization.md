@@ -6,7 +6,7 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 ***
 
 
-1. Step **11a**: Merging of chains A and B of human Hgb alpha and beta subunits, respectively, with ChimeraX operate protocol  (details in p. 89-93 and Appendix 5 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+1. Step **11a**: Merging of chains A and B of human Hgb alpha and beta subunits, respectively, with ChimeraX operate protocol  (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/110-unitcell.html))
 
 
 ![Merging of chains A and B (step 11.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_merge.png)
