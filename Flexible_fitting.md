@@ -12,7 +12,7 @@
 ***
 
 
-1. Step **9a**: Interactive flexible fitting or refinement with CCP4 Coot protocol  (details in p. 52-61 and Appendix 8 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+1. Step **9a**: Interactive flexible fitting or refinement with CCP4 Coot protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a050-ccp4CootRefinement.html))
 
 
 ![Coot refinement protocol (step 9.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_coot.png)
