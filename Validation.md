@@ -1,3 +1,10 @@
+Modeling workflow to validate the model of the alpha subunit of the human haemoglobin according to the map asymmetric unit (lower part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
+
+
+![Validation section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_general.png)
+
+***
+
 Modeling workflow to refine and validate the initial model of the alpha subunit of the human haemoglobin according to the map asymmetric unit (lower part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
 
 
