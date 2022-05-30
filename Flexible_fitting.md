@@ -19,12 +19,12 @@
 
 ***
 Relevant information:
-* To display a specific map and select its density level (Fig. 39 in p.55 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To select a specific map for refinement (Fig. 39 in p.55 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To assess the fitting of the atomic structure regarding a specific map (Fig. 39 in p.55 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To remove the MET first residue of the atomic structure (Fig. 40 in p. 56 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To edit the coot.ini file to perform a semi-automatic refinement (Fig. 41 in p. 57 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
-* To observe the rearrangement of the TYR residue 141 in the atomic structure (Fig. 42 in p. 58 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+* To display a specific map and select its density level (**Fig. 11.3 (A)** of the [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html))
+* To select a specific map for refinement (**Fig. 11.3 (B, C)** of the [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html))
+* To assess the fitting of the atomic structure regarding a specific map (**Fig. 11.3 (D)** of the [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html))
+* To remove the MET first residue of the atomic structure (**Fig. 11.4** of the [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html))
+* To edit the coot.ini file to perform a semi-automatic refinement (**Fig. 11.5** of the [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html))
+* To observe the rearrangement of the TYR residue 141 in the atomic structure (**Fig. 11.6** of the [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html))
 * To save the refined atomic structure in Scipion: Press key **w**
 
 ***
