@@ -8,13 +8,13 @@ Steps **18a**, **19a**, **19b**, **20a** and **20b** of the modeling [workflow](
 ![General modeling workflow highlighting Comparison and Analysis](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_comparison.png)
 
 ***
-1. Step **20a**: Obtaining contacts between any couple of proteins of the human Hgb macromolecule with ChimeraX contacts protocol (details in **Fig. 15.6** of [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/121-submissionResults.html), protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a012-chimeraContacts.html)).
+1. Step **20a**: Obtaining contacts between any couple of proteins of the human Hgb macromolecule with ChimeraX contacts protocol (details in **Fig. 15.6 (2)** of [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/121-submissionResults.html), protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a012-chimeraContacts.html)).
 
 
 ![Contacts of the whole macromolecule (step 20.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contact_1.png)
 
 ***
-1. Step **20b**: Obtaining contacts between any couple of proteins inside the human Hgb asymmetric unit and between a protein of the asymmetric unit and other protein from a neighbor asymmetric unit with ChimeraX contacts protocol  (details in p. 109-110 and Appendix 3 of the [modeling tutorial](https://raw.githubusercontent.com/scipion-em/docs/release-3.0.0/docs/pdfs/tutorial_model_building_basic.pdf))
+1. Step **20b**: Obtaining contacts between any couple of proteins inside the human Hgb asymmetric unit and between a protein of the asymmetric unit and other protein from a neighbor asymmetric unit with ChimeraX contacts protocol (details in **Fig. 15.6 (3)** of [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/121-submissionResults.html), protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a012-chimeraContacts.html))
 
 ![Contacts of the whole macromolecule (step 20.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contact_2.png)
 
