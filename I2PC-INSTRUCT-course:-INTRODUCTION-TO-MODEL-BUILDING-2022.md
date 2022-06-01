@@ -34,6 +34,8 @@
    1. [Submission](submission)
    1. [Summary]()
 
+***
+
 * Data resources and IDs
 
   * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
