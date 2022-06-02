@@ -14,6 +14,7 @@
 
 ## Agenda
   * June 22nd
+   1. [Intro to AWS](Intro_to_AWS)
    1. [Importing things in Scipion](Importing_things_in_Scipion)
    1. [Map Preprocessing](map_preprocessing)
    1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
