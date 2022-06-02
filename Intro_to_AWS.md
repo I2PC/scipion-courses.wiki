@@ -8,3 +8,5 @@
 
 [[https://github.com/I2PC/scipion-courses/blob/master/images/novnc.png|width=600px]]
 [[https://github.com/I2PC/scipion-courses/blob/master/images/noVNC-desktop.png|width=600px]]
+
+### Open poll, provide IP/passwd using chat
