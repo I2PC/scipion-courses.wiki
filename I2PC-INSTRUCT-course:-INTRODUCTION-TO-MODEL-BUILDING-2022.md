@@ -16,7 +16,7 @@
   * June 22nd
    1. [
 How to access to the remote desktop](Intro_to_AWS)
-   1. [Importing things in Scipion](Importing_things_in_Scipion)
+   1. [Importing data in Scipion](Importing_things_in_Scipion)
    1. [Map Preprocessing](map_preprocessing)
    1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
    1. [Model prediction by sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
