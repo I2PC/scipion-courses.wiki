@@ -10,3 +10,13 @@
 [[https://github.com/I2PC/scipion-courses/blob/master/images/noVNC-desktop.png|width=600px]]
 
 ### Live example, Open poll, provide IP/passwd using chat
+
+***
+
+***
+# Scipion intro
+live demo:
+
+* create new project
+* show  three main areas
+* import  data for TACAN: EMD-31441, PDB 7F3U, Uniprot Q9BXJ8.
