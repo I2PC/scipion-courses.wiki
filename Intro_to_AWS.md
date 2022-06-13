@@ -19,4 +19,4 @@ live demo:
 
 * create new project
 * show  three main areas
-* import  data for TACAN: EMD-31441, PDB 7F3U, Uniprot Q9BXJ8.
+* import  data for TACAN: EMD-31441 (/home/scipion/data/TACAN/EMD-31441), PDB 7F3U, Uniprot A0A024R4K9.
