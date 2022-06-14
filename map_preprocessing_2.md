@@ -13,7 +13,7 @@ Modeling workflow to perform the map preprocessing ([location in the general wor
 
 ***
 
-2. Step **2a**: Mask creation method (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](file:///home/marta/software/docs/_build/html/docs/user/tutorials/modelBuilding/Homology/a061-create3DMask.html))
+2. Step **2a**: Mask creation method (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a061-create3DMask.html))
 
 ![Mask creation (step 2.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_mask.png)
 
