@@ -33,8 +33,8 @@ Modeling workflow to perform the map preprocessing ([location in the general wor
 
 5. Steps **2d** and **4a**: Extraction of the map asymmetric unit (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a070-extractUnitCell.html))
 
-![Extract asymmetric unit (step 3.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_3b.png)
+![Extract asymmetric unit (step 2.d)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_extract_asym_1.png)
 
 ***
 
-![Extract asymmetric unit (step 4.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_4a.png)
+![Extract asymmetric unit (step 4.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_extract_asym_2.png)
