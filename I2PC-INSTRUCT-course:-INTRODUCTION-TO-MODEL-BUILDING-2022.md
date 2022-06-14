@@ -1,7 +1,7 @@
 ### Model Building Course Material
 
 * Presentation 
-  * [Introduction to Model Building presentation (model building)](https://github.com/I2PC/scipion-courses/blob/master/presentations/2nd_Edition_Instruct_virtual_course_on_Single_Particle_Analysis_by_CryoEM_2021.zip)
+  * [Introduction to Model Building presentation (model building)](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
   * [Introduction to AlphaFold2 (alphafold)]()
   * Scipion model building tutorials:
     1. [Model building by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
