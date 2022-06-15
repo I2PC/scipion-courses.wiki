@@ -22,7 +22,7 @@
   *
   * 12:00: Break
   *
-  * 12:15: Flexible fitting (continuation)
+  * 12:15: Flexible fitting (continuation) and validation
   * 14:00: Afternoon task proposal
 
 *June 24th:
@@ -30,8 +30,7 @@
   *  9:30: Review of contents and follow up of the afternoon task proposal.
   *  9:45: Presentation of the course questionnaire
   * 10:00: Kahoot
-  * 10:15: Assessment and validation of models
-  * 11: 00: Building the model of the protein complex
+  * 10:15: Building the model of the protein complex
   *
   * 11:15: Break
   *
