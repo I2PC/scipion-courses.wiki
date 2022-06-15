@@ -39,7 +39,7 @@ Complete the fitting and save the fitted atomic structure in *Scipion* with the 
 *Scipion* Summary:
 ![Summary (summary validation cryoem)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_workflow_5ni1_33_summary.png)
 
-Compare these validation values with those observed in the [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf). Are them the same?
+Compare these validation values with those observed in the [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf). Are they identical?
 ***
 
 5. Step **34**: Validation of the refined atomic structure regarding to the map EMD-3844 with Phenix EMRinger protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/100-validation.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a120-emRingerProtocol.html))
