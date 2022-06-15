@@ -3,6 +3,14 @@ Modeling workflow to detail the structure of the whole molecule of the human Hgb
 ![Validation section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_Hgb_complete.png)
 
 *** 
+Run the validation protocols dtailed in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/100-validation.html):
+
+   
+chimera-operate
+fit #3 inMap #2
+scipionwrite #3 prefix 5ni1_fitted_
+
+***
 
 4. Step **9c**: Validation of the refined atomic structure with Phenix Validation cryoEM protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/100-validation.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a131-valCryoEMProtocol.html))
 
