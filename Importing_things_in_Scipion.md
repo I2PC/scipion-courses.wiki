@@ -1,3 +1,10 @@
+Auxiliary information
+
+| Specimen     | PDB  | UniProt    | EMDB   |
+| ------------ |:-----| :----------| ------:| 
+| TACAN        | 7F3U | A0A024R4K9 | 31441  |
+| HEMOBLOGIN   | 1PBX | P69905     | 3488   |
+
 1. **Import a map**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html)
 
 
