@@ -4,7 +4,6 @@ Modeling workflow to detail the structure of the whole molecule of the human Hgb
 
 *** 
 Run the validation protocols detailed in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/100-validation.html): [Phenix Validation cryoEM](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a131-valCryoEMProtocol.html) and [Phenix EMRinger](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a120-emRingerProtocol.html). Then, compare your validation results with those obtained with the pair map and structure downloaded from databases using the following workflow:
-(https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_workflow_5ni1.png):
 
 ![Workflow (workflow_5ni1)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_workflow_5ni1.png)   
 
