@@ -26,9 +26,9 @@ Run the validation protocols detailed in [modeling tutorial](https://scipion-em.
 ![Fitting model in map (step 32)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_workflow_5ni1_32.png) 
 
 
-**ChimeraX** commands to fit and save the fitted structure in *Scipion*:
-fit #3 inMap #2
-scipionwrite #3 prefix 5ni1_fitted_
+Complete the fitting and save the fitted atomic structure in *Scipion* with the next command lines:
+*  fitmap #3 inMap #2
+*  scipionwrite #3 prefix 5ni1_fitted_
 
 ***
 
