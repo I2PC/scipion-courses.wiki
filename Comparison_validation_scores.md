@@ -1,4 +1,4 @@
-Modeling workflow to detail the structure of the whole molecule of the human Hgb that we have obtained [previously] (Chain_merge_symmetrization) by applying symmetry.
+Modeling workflow to detail the structure of the whole molecule of the human Hgb that we have obtained [previously](https://github.com/I2PC/scipion-courses/wiki/Chain_merge_symmetrization) by applying symmetry.
 
 ![Validation section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_Hgb_complete.png)
 
