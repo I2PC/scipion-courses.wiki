@@ -10,9 +10,11 @@
     1. [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
     2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
 
-   
+   ![Summary of working session](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)   
 
-* Practical working sessions ([General modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow))
+* Practical working sessions: 
+  1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
+  2. [AlphaFold modeling workflow](https://github.com/I2PC/scipion-courses/wiki)
 
 ## Agenda
   * June 22nd
