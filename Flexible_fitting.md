@@ -1,7 +1,3 @@
-* **Flexible Fitting for AlphaFold2 predicted models**
-
-***
-
 * **Flexible Fitting in general**
 
  Modeling workflow to refine the initial model of the alpha subunit of the human haemoglobin according to the map asymmetric unit (lower part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
