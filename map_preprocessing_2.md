@@ -1,5 +1,8 @@
   ![Summary of homology modeling workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_1.png) 
 
+* Specimen:
+  * [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/020-problem2solve.html)
+
 **0.- Map preprocessing**
 
 Modeling workflow to perform the map preprocessing ([location in the general workflow](general_workflow_map_preprocessing)):
