@@ -1,4 +1,5 @@
 * **Rigid fitting of homology models**
+
 Modeling workflow to fit the first model of the alpha subunit of the human haemoglobin to the map asymmetric unit (middle part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
 
 
@@ -26,7 +27,4 @@ Complete the fitting and save the fitted atomic structure in Scipion with the ne
 
 ***
 
-***
 
-
-* **Rigid fitting of predicted AlphaFold2 models**
