@@ -8,18 +8,17 @@
     2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
   * Specimens:
     1. [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
-    2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
-
-   ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)   
+    2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) 
 
 * Practical working sessions: 
   1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
   2. [AlphaFold modeling workflow](https://github.com/I2PC/scipion-courses/wiki)
 
 ## Agenda
+
+   ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
   * June 22nd
-   1. [
-How to access to the remote desktop](Intro_to_AWS)
+   1. [How to access to the remote desktop](Intro_to_AWS)
    1. [Importing data in Scipion](Importing_things_in_Scipion)
    1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
    1. [Map Preprocessing](map_preprocessing_2)
