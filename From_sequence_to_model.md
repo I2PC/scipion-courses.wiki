@@ -6,9 +6,8 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 ![From sequence to model section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_alpha_sub_upper.png)
 
 ***
-  ![We need look for a template to provide the structure to borrow and build a MSA to stablish the best sequence correlation between template and target: ](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2.png) 
-
-**0.- Map preprocessing**
+   We need look for a template to provide the structure to borrow and build a MSA to stablish the best sequence correlation between template and target: 
+  ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2.png) 
 
 1. Step **1b**: Import human haemoglobin alpha subunit sequence (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html))
 
