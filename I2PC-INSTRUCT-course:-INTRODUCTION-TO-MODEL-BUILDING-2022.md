@@ -12,7 +12,7 @@
 
 * Practical working sessions: 
   1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
-  2. [AlphaFold modeling workflow](alphafold workflow)
+  2. [AlphaFold modeling workflow](alphafold_workflow)
 
 ## Agenda
 
