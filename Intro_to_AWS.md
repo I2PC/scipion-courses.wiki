@@ -19,5 +19,7 @@ live demo:
 
 * create new project
 * show  three main areas
-* import  data for TACAN: EMD-31441 (/home/scipion/data/TACAN/EMD-31441), PDB 7F3U, Uniprot A0A024R4K9.
+
+
+* import  data for Hemoglobin: EMD-3488 (/home/scipion/data/TACAN/EMD-31441), PDB 1PBX, Uniprot P69905. Finally open sequence and 3D map in chimera and use scipionwrite.
   Help: [Importing data in Scipion](Importing_things_in_Scipion)
