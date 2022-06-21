@@ -29,6 +29,10 @@
 
      ![Join room](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_3.png)
 
+   * Fifth: Now you are in a breakout room (number 1). **Close the tap of the breakout room to leave it**
+
+     ![Join room](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_4.png)
+
 ***
 # Scipion intro
 live demo:
