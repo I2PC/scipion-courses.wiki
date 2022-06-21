@@ -21,7 +21,13 @@
 
 * Second: **Ask for help** in the Public Chat
 
-![Close window](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_2.png)
+![Ask for help](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_2.png)
+
+* Third: **One of the mentors** will answer in the Public Chat to join in a breakout room (number will be indicated)
+
+* Fourth: **Join to the room indicated** clicking **Join room**
+
+![Join room](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_3.png)
 
 ***
 # Scipion intro
