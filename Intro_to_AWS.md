@@ -17,7 +17,7 @@
 
 * First: **Close** the creation rooms window
 
-![Close window](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_1.png
+![Close window](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_1.png)
 
 ***
 # Scipion intro
