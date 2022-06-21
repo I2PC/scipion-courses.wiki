@@ -21,7 +21,7 @@
 ![Import structure](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_structure.png)
 
 ***
-
+3. **Import a map**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/040-dockModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html)
 ![Import map](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_volume.png)
 
 
