@@ -19,6 +19,9 @@
 
 ![Close window](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_1.png)
 
+* Second: **Ask for help** in the Public Chat
+![Close window](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_2.png)
+
 ***
 # Scipion intro
 live demo:
