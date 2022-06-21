@@ -24,13 +24,6 @@
 
 ![Import map](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_volume.png)
 
-***
-
-![Prediction homologous](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_chimerax_prediction_homologous_seq.png)
-
-***
-
-![Prediction monomer](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_chimerax_prediction_colab_monomer.png)
 
 ***
 
@@ -54,18 +47,6 @@
 
 ***
 
-![Create 3D mask](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_3dmask.png)
-
-***
-
-![Local resolution](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_monores.png)
-
-***
-
-![Sharpening](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_localdeblur.png)
-
-***
-
 ![Rebuild](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_rebuild.png)
 
 ***
@@ -74,7 +55,6 @@
 
 ***
 
-![Dock and rebuild](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_dock_and_rebuild_2.png)
 
 
 
