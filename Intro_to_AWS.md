@@ -27,7 +27,7 @@
 
    * Fourth: **Join to the room indicated** clicking **Join room**
 
-    ![Join room](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_3.png)
+     ![Join room](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_shared_rooms_3.png)
 
 ***
 # Scipion intro
