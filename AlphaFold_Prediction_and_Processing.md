@@ -44,7 +44,7 @@
 
 ***
 
-6. *Extract a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
+6. **Extract a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
 
 ![Extract a chain](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_atomstruct_2.png)
 
