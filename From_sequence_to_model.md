@@ -6,6 +6,8 @@
 * Presentation 
   * [About the size of the MSA](https://github.com/I2PC/scipion-courses/blob/master/presentations/Size_of_MSA.zip)
 
+***
+
 Modeling workflow to get the first model of the alpha subunit of the human haemoglobin using a sequence homologous template (upper part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
 
 
