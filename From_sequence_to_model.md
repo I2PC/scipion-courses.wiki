@@ -3,6 +3,9 @@
    Basics in homology modeling: We need look for a template to provide the structure to borrow and build a MSA to stablish the best sequence correlation between template and target. 
   ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2.png) 
 
+* Presentation 
+  * [About the size of the MSA](https://github.com/I2PC/scipion-courses/blob/master/presentations/Size_of_MSA.zip)
+
 Modeling workflow to get the first model of the alpha subunit of the human haemoglobin using a sequence homologous template (upper part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
 
 
