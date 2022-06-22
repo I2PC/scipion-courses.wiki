@@ -37,37 +37,38 @@
 ![Prediction monomer](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_chimerax_prediction_colab_dimer.png)
 
 ***
-4. *Change the name of a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
+
+5. *Change the name of a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
 
 ![Change name of chain](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_atomstruct_1.png)
 
 ***
 
-5. *Extract a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
+6. *Extract a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
 
 ![Extract a chain](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_atomstruct_2.png)
 
 ***
 
-6. **Processing an AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/030-processModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a020-processPredictedProtocol.html)
+7. **Processing an AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/030-processModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a020-processPredictedProtocol.html)
 
 ![Process_prediction](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_process.png)
 
 ***
 
-7. **Docking an AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/040-dockModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a020-processPredictedProtocol.html)
+8. **Docking an AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/040-dockModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a020-processPredictedProtocol.html)
 
 ![Docking_prediction](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_docking.png)
 
 ***
 
-7. **Rebuild the docked AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/050-rebuildModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a040-rebuildPredictedModelProtocol.html)
+9. **Rebuild the docked AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/050-rebuildModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a040-rebuildPredictedModelProtocol.html)
 
 ![Rebuild](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_rebuild.png)
 
 ***
 
-8. **Dock and Rebuild the AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/060-dockAndRebuildModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a050-dockAndRebuildProtocol.html)
+10. **Dock and Rebuild the AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/060-dockAndRebuildModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a050-dockAndRebuildProtocol.html)
 
 ![Dock and rebuild](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_dock_and_rebuild_1.png)
 
