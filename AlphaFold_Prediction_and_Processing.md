@@ -38,7 +38,7 @@
 
 ***
 
-5. *Change the name of a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
+5. **Change the name of a chain**: For details look at atomstructutils operate protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a011-atomStructUtilsOperatorProtocol.html)
 
 ![Change name of chain](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_atomstruct_1.png)
 
