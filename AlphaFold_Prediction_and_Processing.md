@@ -57,7 +57,7 @@
 
 7. **Docking an AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/040-dockModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a020-processPredictedProtocol.html)
 
-![Docking_prediction](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/a030-dockPredictedModelProtocol.html)
+![Docking_prediction](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_docking.png)
 
 ***
 
