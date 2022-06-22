@@ -1,4 +1,4 @@
-* activate ccp4 commands: type in terminal -> ccp4
+* activate ccp4 commands: type in terminal -> source /home/ubuntu/scipion3/extraSoftware/CCP4/ccp4-8.0/bin/ccp4.setup-sh
 * open coot: type in terminal -> vglrun coot
 * load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
 * set sphere radius in which 3D map is shown: edit -> map parameters -> map radius -> 16
