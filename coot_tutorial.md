@@ -1,17 +1,24 @@
 * activate ccp4 commands: type in terminal -> source /home/ubuntu/scipion3/extraSoftware/CCP4/ccp4-8.0/bin/ccp4.setup-sh
-* open coot: type in terminal -> vglrun coot
+* open coot: type in terminal ->  coot
 * load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
-* set sphere radius in which 3D map is shown: edit -> map parameters -> map radius -> 16
-* change steps: general - smooth recentering- 10
-* verbose icos: general - refinement tool bar - icos and text
+* calculate map to sharpen/blur
+
+- set_show_intermediate_atoms_rama_markup(1)
+- set_show_intermediate_atoms_rota_markup(1)
+
+* Edit preference
+    * set sphere radius in which 3D map is shown: edit -> map parameters -> map radius -> 16
+    * change steps: general - smooth recentering- 10
+    * verbose icos: general - refinement tool bar - icos and text
 * Navigation:
    * Left-mouse Drag Rotate view
-   * Ctrl Left-Mouse Drag Translates view
-   * Shift Left-Mouse Label Atom
+   * Middle-mouse Centre on atom // shit
    * Right-Mouse Drag Zoom in and out
-   * Middle-mouse Centre on atom
    * Scroll-wheel Forward Increase map contour level
    * Scroll-wheel Backward Decrease map contour level
+   * Shift Left-Mouse Label Atom
+
+
 * Set background color to white (good for papers): Edit → Background Colour → White
 * Improve speed
    * Edit → Preferences…
