@@ -1,42 +1,46 @@
 ### Schedule and contents
 
-*June 22nd:
+*First Day:
 
-  *  9:30: Welcome and presentation of the course, dynamics and mentors. (R)
-  * 10:00: Introduction to model building in the context of cryo-EM and Scipion (M)
-  * 10:30: Introduction to Scipion (import data) and AWS (R)
-  * 11:30: Introduction to AlphaFold2 (Searching for prediction models) (M/R)
-  *
-  * 12:00: Break
-  *
-  * 12:15: Map preprocessing (R)
-  * 13:00: Searching models by homology (M)
-  * 13:30: Afternoon task proposal (M)
+[  *  Extra 90 min: Welcome and presentation of the course, dynamics and mentors, introduction to scipion and aws. (if we are the first ones)]
+  * 11:30:
+    * Introduction to model building in cryo-EM (th-M)
+    * How to get a first estimation of the model (homology, alphafold, modelangelo) (th-M)
+  * 12:15: 
+       * Presentation of the data used in the practical session
+       * Kahoot (R)
 
-*June 23rd:
+  * 12:45 min: Map preprocessing (p-R)
+  * 13:30: lunch
 
-  *  9:30: Review of contents and follow up of the afternoon task proposal. (M)
-  * 10:00: Kahoot (R)
-  * 10:15: Rigid fitting of initial models (M)
-  * 11:00: Flexible fitting (R-coot)
-  *
-  * 12:00: Break
-  *
-  * 12:15: Flexible fitting (continuation) and validation (M-phenix)
-  * 14:00: Afternoon task proposal
+  * 14:30:  getting a first estimate of the model  (th-M)
+  
+  * 16:00 coffee break 
+  * 16:30: Structure analysis: Structure comparison (M)
+  * 17:00: Rigid fitting of initial models (M)
+  * 18:00-30: End of the day
 
-*June 24th:
+*Secons day:
 
-  *  9:30: Review of contents and follow up of the afternoon task proposal. (M)
-  *  9:45: Presentation of the course questionnaire (R)
-  * 10:00: Kahoot (R)
+  *  9:30: Review of the previous day and kahoot. (M)
+  * 10:00: Flexible fitting I (R-coot)
+  * 11:00: Break
+  * 11:30: Flexible fitting (continuation) and validation (M-phenix)
+  * 13:30: lunch
+  * 14:30: Flexible fitting (continuation) and validation (cont) (M-phenix)
+  * 16:00: coffee break
+  * 16:30: Model building of the Beta sub-unit
+  * 18:00-30: end of the day
+
+*third day:
+
+  *  9:30: Review of the previous day and kahoot. (M)
+  * 10:00: Presentation of the course questionnaire (R)
   * 10:15: Building the model of the protein complex (M-join chains) 
-  *
-  * 11:15: Break
-  *
-  * 11:30: Structure analysis: Chain contacts (R)
-  * 12:00: Structure analysis: Structure comparison (M)
-  * 12:30: Submission of structures (R-EMDB report)
-  * 13:00: Summary (R-kahoot)
-  * 13:30: INSTRUCT short message and farewell
+  * 11:00: Coffee Break
+  * 11:30: Submission of structures (R-EMDB report)  *
+  * 12:00: Structure analysis: Chain contacts (R)
+  * 13:00: INSTRUCT short message and farewell
+  * 13:30: lunch and end of the day
+  
 
