@@ -20,20 +20,20 @@
 ### Agenda [Model Building Agenda](AgendaJune2023)
 
    ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
-  * June 22nd
+  * June 21st
    1. [How to access to the remote desktop](Intro_to_AWS)
    1. [Importing data in Scipion](Importing_things_in_Scipion)
    1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
    1. [Map Preprocessing](map_preprocessing_2)
    1. [Model prediction by sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
    1. [Afternoon task proposal 1](Afternoon_task_proposal_1)
-  * June 23rd
+  * June 22nd
    1. [Review (Kahoot)](http://kahoot.com)
    1. [Rigid Fitting of Initial Models](Rigid_fitting)
    1. [Flexible fitting](Flexible_fitting)
    1. [Validation](Validation)
    1. [Afternoon task proposal 2](Afternoon_task_proposal_2)
-  * June 24th 
+  * June 23rd
    1. [Review]() 
    1. [Summary (Kahoot)](http://kahoot.com)
    1. [Chain merge & symmetrization](Chain_merge_symmetrization)
@@ -70,9 +70,3 @@
         * [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf)
 
 * [Contacts AD type V (Zhou)](adv_zhou_contacts.pdf)
-
-
-
-
-
-  [Agenda](AgendaJune2023)
