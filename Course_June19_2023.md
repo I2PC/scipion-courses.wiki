@@ -1,3 +1,77 @@
-# flexibility
-# modelbuilding
+# Flexibility
+# Modelbuilding
+### Model Building Course Material
+
+* Presentation 
+  * [Introduction to Model Building presentation](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
+  * [Introduction to AlphaFold2](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_AlphaFold_modeling_2022.zip)
+  * Scipion model building tutorials:
+    1. [Model building by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
+    2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
+  * Specimens:
+    1. [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
+    2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) 
+
+* Practical working sessions: 
+  1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
+  2. [AlphaFold modeling workflow](alphafold_workflow)
+
+## Agenda [Model Building Agenda](Model-building-Agenda)
+
+   ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
+  * June 22nd
+   1. [How to access to the remote desktop](Intro_to_AWS)
+   1. [Importing data in Scipion](Importing_things_in_Scipion)
+   1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
+   1. [Map Preprocessing](map_preprocessing_2)
+   1. [Model prediction by sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
+   1. [Afternoon task proposal 1](Afternoon_task_proposal_1)
+  * June 23rd
+   1. [Review (Kahoot)](http://kahoot.com)
+   1. [Rigid Fitting of Initial Models](Rigid_fitting)
+   1. [Flexible fitting](Flexible_fitting)
+   1. [Validation](Validation)
+   1. [Afternoon task proposal 2](Afternoon_task_proposal_2)
+  * June 24th 
+   1. [Review]() 
+   1. [Summary (Kahoot)](http://kahoot.com)
+   1. [Chain merge & symmetrization](Chain_merge_symmetrization)
+   1. [Analysis: contacts](Analysis_contacts)
+   1. [Comparison validation scores PDB structure](Comparison_validation_scores)
+   1. [Submission](submission)
+   1. [Summary]()
+
+***
+
+### Data resources and IDs
+
+  * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
+  * Human haemoglobin 
+    * 3D map: [emd_3488.map](https://www.ebi.ac.uk/emdb/EMD-3488), available directory Data
+    * sequence:
+      * alpha subunit: UniProt ID [P69905](https://www.uniprot.org/uniprot/P69905) (Homologous sequences: P01958, P01948, P81023, P83134)
+      * beta subunit: UniProt ID [P68871](https://www.uniprot.org/uniprot/P68871) (Homologous sequences: P02062, P02057, G1U9Q8, P83133)
+    * PDB reference: [1pbx](http://www.ebi.ac.uk/pdbe/entry/pdb/1pbx) (antartic fish: Pagothenia bernacchii)
+
+  * Human ion channel-like protein TACAN
+    * 3D map: [emd-31482.map](https://www.ebi.ac.uk/emdb/EMD-31482), available directory Data
+    * sequence:
+      * UniProt ID [Q9BXJ8](https://www.uniprot.org/uniprot/Q9BXJ8)
+
+* [Coot Tutorial](coot_tutorial) 
+    * [3D map](coot_tutorial.mtz)
+    * [atomic model](coot_tutorial.pdb)
+
+* [ChimeraX Tutorial](https://www.cgl.ucsf.edu/chimerax/docs/quickstart/index.html) 
+
+* [EMDB submission  link](https://deposit-pdbe.wwpdb.org/deposition/) 
+    * [Haemoglobin in PDB: ID 5ni1](https://www.rcsb.org/structure/5NI1)
+        * [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf)
+
+* [Contacts AD type V (Zhou)](adv_zhou_contacts.pdf)
+
+
+
+
+
   [Agenda](AgendaJune2023)
