@@ -16,7 +16,7 @@
   1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
   1. [AlphaFold modeling workflow](alphafold_workflow)
   1. [ModelAngelo modeling workflow](modelangelo_workflow)
-## Agenda [Model Building Agenda](Model-building-Agenda)
+## Agenda [Model Building Agenda](AgendaJune2023)
 
    ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
   * June 22nd
