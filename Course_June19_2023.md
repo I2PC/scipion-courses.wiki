@@ -4,10 +4,10 @@
 
 * Presentation 
   * [Introduction to Model Building presentation](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
-  * [Introduction to AlphaFold2](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_AlphaFold_modeling_2022.zip)
   * Scipion model building tutorials:
-    1. [Model building by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
-    2. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
+    1. [Build initial model by Homology](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/index.html)
+    1. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
+    1. [Build initial model with ModelAngelo](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/ModelAngelo/index.html)
   * Specimens:
     1. [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
     2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) 
