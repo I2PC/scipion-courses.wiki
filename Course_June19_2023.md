@@ -23,12 +23,25 @@
 
    ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
   * June 21st
-   1. [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
-   1. [Importing data in Scipion](Importing_things_in_Scipion)
-   1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
-   1. [Prediction of atomic structures with ModelAngelo + Processing](ModelAngelo_Prediction_and_Processing)
-   1. [Map Preprocessing](map_preprocessing_2)
-   1. [Model prediction by sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model)
+
+*First Day:
+
+[  *  Extra 90 min: Welcome and presentation of the course, dynamics and mentors, introduction to scipion and aws. (if we are the first ones)]
+  * 11:30:
+    * Introduction to model building in cryo-EM (th-M)
+    * How to get a first estimation of the model (homology, alphafold, modelangelo) (th-M)
+  * 12:15: 
+       * Presentation of the data used in the practical session
+       * Kahoot (R)
+
+   * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
+   * 15:15: Introduction to the data used in the practical session/ Kahoot
+            1. [Importing data in Scipion](Importing_things_in_Scipion)
+   * 15:45: [Map preprocessing I](map_preprocessing_2)
+           * 16:00: Coffee break
+   * 16:30: Map preprocessing II
+   * 17:00: Getting a first stimate of the model by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model) and "de novo" ([AlphaFold](AlphaFold_Prediction_and_Processing) & [ModelAngelo](ModelAngelo_Prediction_and_Processing))
+   * 18:30: End of the day
    1. [Afternoon task proposal 1](Afternoon_task_proposal_1)
   * June 22nd
    1. [Review (Kahoot)](http://kahoot.com)
