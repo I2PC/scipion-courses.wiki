@@ -21,8 +21,8 @@
   1. [ModelAngelo modeling workflow](modelangelo_workflow)
 
 ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
-### Agenda [Model Building Agenda](AgendaJune2023)
- ## June 21st
+## Agenda [Model Building Agenda](AgendaJune2023)
+### June 21st
 
    * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
    * 15:15: Introduction to the data used in the practical session
