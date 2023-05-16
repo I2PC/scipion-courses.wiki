@@ -3,8 +3,8 @@
 ## Model Building
 ### Course Material
 
-* Presentation 
-  * [Introduction to Model Building presentation](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
+* Presentations 
+  * [Introduction to Model Building](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
   * [Introduction to AlphaFold2](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_AlphaFold_modeling_2022.zip)
   * [Introduction to ModelAngelo](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_AlphaFold_modeling_2022.zip)
   * Scipion model building tutorials:
