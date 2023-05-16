@@ -44,7 +44,7 @@
    * 14:30: [Flexible fitting (Phenix)](Flexible_fitting) and [Validation](Validation)
    * 15:30: [Review (Kahoot)](http://kahoot.com)
       * 16:00: Coffee break
-   * 16:30: Model building of human Haemoglobin beta subunit
+   * 16:30: [Model building of human Hgb alpha subunit](Model building of human Hgb alpha subunit)
    * 18:30:End of the day
 
    1. [Afternoon task proposal 2](Afternoon_task_proposal_2)
