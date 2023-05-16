@@ -47,19 +47,20 @@
    * 16:30: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit)
    * 18:30:End of the day
 
-   1. [Afternoon task proposal 2](Afternoon_task_proposal_2)
 ### June 23rd
 
    * 09:30: Presentation of course questionnaire
    * 09:45: Building the model of the whole protein
       * [Chain merge & symmetrization](Chain_merge_symmetrization)
    * 10:30: [Review (Kahoot)](http://kahoot.com)
-   1. [Review]() 
-   1. [Summary (Kahoot)](http://kahoot.com)
-   1. [Chain merge & symmetrization](Chain_merge_symmetrization)
-   1. [Analysis: contacts](Analysis_contacts)
-   1. [Comparison validation scores PDB structure](Comparison_validation_scores)
-   1. [Submission](submission)
+      * 11:00: Coffee break
+   * 11:30: [Submission of structures to EMDB](submission). Understanding the validation report.
+      * [Comparison validation scores PDB structure](Comparison_validation_scores)
+   * 12:00: [Structure analysis: chain contacts](Analysis_contacts)
+   * 13:00: INSTRUCT short message and farewell
+   * 13:30: Lunch and end of the day 
+
+
    1. [Summary]()
 
 ***
