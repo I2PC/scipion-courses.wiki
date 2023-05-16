@@ -22,7 +22,7 @@
 ### Agenda [Model Building Agenda](AgendaJune2023)
 
    ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
-  * June 21st
+  ## June 21st
 
    * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
    * 15:15: Introduction to the data used in the practical session
@@ -34,7 +34,7 @@
    * 17:00: Getting a first stimate of the model by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model) and "de novo" ([AlphaFold](AlphaFold_Prediction_and_Processing) & [ModelAngelo](ModelAngelo_Prediction_and_Processing))
    * 18:30: End of the day
    1. [Afternoon task proposal 1](Afternoon_task_proposal_1)
-  * June 22nd
+  ## June 22nd
    * 09:30: Structure analysis: Structure comparison
    * 10:15: [Rigid Fitting of Initial Models](Rigid_fitting)
       * 11:00: Coffee break
@@ -47,7 +47,7 @@
    * 18:30:End of the day
 
    1. [Afternoon task proposal 2](Afternoon_task_proposal_2)
-  * June 23rd
+  ## June 23rd
    * 09:30: Presentation of course questionnaire
    * 09:45: Building the model of the whole protein
       * [Chain merge & symmetrization](Chain_merge_symmetrization)
