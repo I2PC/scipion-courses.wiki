@@ -23,7 +23,7 @@
 
    ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
   * June 21st
-   1. [Introduction to model building in cryo-EM](Intro_to_AWS)
+   1. [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
    1. [Importing data in Scipion](Importing_things_in_Scipion)
    1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
    1. [Prediction of atomic structures with ModelAngelo + Processing](ModelAngelo_Prediction_and_Processing)
