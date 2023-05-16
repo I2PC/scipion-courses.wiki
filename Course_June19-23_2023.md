@@ -33,7 +33,7 @@
    * 16:30: [Map preprocessing II](map_preprocessing_2)
    * 17:00: Getting a first stimate of the model by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model) and "de novo" ([AlphaFold](AlphaFold_Prediction_and_Processing) & [ModelAngelo](ModelAngelo_Prediction_and_Processing))
    * 18:30: End of the day
-   1. [Afternoon task proposal 1](Afternoon_task_proposal_1)
+
 ### June 22nd
 
    * 09:30: Structure analysis: Structure comparison
