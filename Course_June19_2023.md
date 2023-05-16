@@ -25,8 +25,9 @@
   * June 21st
 
    * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
-   * 15:15: Introduction to the data used in the practical session/ Kahoot
+   * 15:15: Introduction to the data used in the practical session
       * [Importing data in Scipion](Importing_things_in_Scipion)
+      * [Review (Kahoot)](http://kahoot.com)
    * 15:45: [Map preprocessing I](map_preprocessing_2)
       * 16:00: Coffee break
    * 16:30: [Map preprocessing II](map_preprocessing_2)
@@ -34,12 +35,23 @@
    * 18:30: End of the day
    1. [Afternoon task proposal 1](Afternoon_task_proposal_1)
   * June 22nd
-   1. [Review (Kahoot)](http://kahoot.com)
-   1. [Rigid Fitting of Initial Models](Rigid_fitting)
-   1. [Flexible fitting](Flexible_fitting)
-   1. [Validation](Validation)
+   * 09:30: Structure analysis: Structure comparison
+   * 10:15: [Rigid Fitting of Initial Models](Rigid_fitting)
+      * 11:00: Coffee break
+   * 11:30: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
+      * 13:30: Lunch
+   * 14:30: [Flexible fitting (Phenix)](Flexible_fitting) and [Validation](Validation)
+   * 15:30: [Review (Kahoot)](http://kahoot.com)
+      * 16:00: Coffee break
+   * 16:30: Model building of human Haemoglobin beta subunit
+   * 18:30:End of the day
+
    1. [Afternoon task proposal 2](Afternoon_task_proposal_2)
   * June 23rd
+   * 09:30: Presentation of course questionnaire
+   * 09:45: Building the model of the whole protein
+      * [Chain merge & symmetrization](Chain_merge_symmetrization)
+   * 10:30: [Review (Kahoot)](http://kahoot.com)
    1. [Review]() 
    1. [Summary (Kahoot)](http://kahoot.com)
    1. [Chain merge & symmetrization](Chain_merge_symmetrization)
