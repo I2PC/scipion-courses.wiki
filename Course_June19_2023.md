@@ -26,9 +26,9 @@
 
    * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
    * 15:15: Introduction to the data used in the practical session/ Kahoot
-      1. [Importing data in Scipion](Importing_things_in_Scipion)
+      * [Importing data in Scipion](Importing_things_in_Scipion)
    * 15:45: [Map preprocessing I](map_preprocessing_2)
-      1. 16:00: Coffee break
+      * 16:00: Coffee break
    * 16:30: [Map preprocessing II](map_preprocessing_2)
    * 17:00: Getting a first stimate of the model by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model) and "de novo" ([AlphaFold](AlphaFold_Prediction_and_Processing) & [ModelAngelo](ModelAngelo_Prediction_and_Processing))
    * 18:30: End of the day
