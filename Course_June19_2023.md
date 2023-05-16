@@ -23,7 +23,7 @@
 
    ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
   * June 21st
-   1. [How to access to the remote desktop](Intro_to_AWS)
+   1. [Introduction to model building in cryo-EM](Intro_to_AWS)
    1. [Importing data in Scipion](Importing_things_in_Scipion)
    1. [Prediction of atomic structures with AlphaFold2 + Processing](AlphaFold_Prediction_and_Processing)
    1. [Prediction of atomic structures with ModelAngelo + Processing](ModelAngelo_Prediction_and_Processing)
@@ -48,7 +48,7 @@
 ***
 
 ### Data resources and IDs
-
+  * [How to access to the remote desktop](Intro_to_AWS)
   * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
   * Human haemoglobin 
     * 3D map: [emd_3488.map](https://www.ebi.ac.uk/emdb/EMD-3488), available directory Data
