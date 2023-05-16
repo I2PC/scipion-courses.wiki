@@ -1,1 +1,1 @@
-![Workflow:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_modelangelo.png) 
+![Workflow:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_modelangelo-1.png) 
