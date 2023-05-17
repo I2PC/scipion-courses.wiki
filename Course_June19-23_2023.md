@@ -8,7 +8,7 @@
 ### June 21st
 
    * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2023.zip)
-   * 15:15: Introduction to the data used in the practical session
+   * 15:15: Introduction to the data used in the practical session in [homology modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html) and [de novo modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
       * [Importing data in Scipion](Importing_things_in_Scipion)
       * [Review (Kahoot)](http://kahoot.com)
    * 15:45: [Map preprocessing I](map_preprocessing_2)
