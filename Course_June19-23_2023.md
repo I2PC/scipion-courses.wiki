@@ -7,7 +7,7 @@
 ## Model Building Agenda [Agenda](AgendaJune2023)
 ### June 21st
 
-   * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
+   * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2023.zip)
    * 15:15: Introduction to the data used in the practical session
       * [Importing data in Scipion](Importing_things_in_Scipion)
       * [Review (Kahoot)](http://kahoot.com)
@@ -50,7 +50,7 @@
 ### Course Material
 
 * Presentations 
-  * [Introduction to Model Building](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2022.zip)
+  * [Introduction to Model Building](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2023.zip)
   * [Introduction to AlphaFold2](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_AlphaFold_modeling_2022.zip)
   * [Introduction to ModelAngelo](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_AlphaFold_modeling_2022.zip)
   * Scipion model building tutorials:
