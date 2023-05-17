@@ -20,7 +20,7 @@
   1. [AlphaFold modeling workflow](alphafold_workflow)
   1. [ModelAngelo modeling workflow](modelangelo_workflow)
 
-![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_introduction.png)  
+![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_Summary.png)  
 ## Agenda [Model Building Agenda](AgendaJune2023)
 ### June 21st
 
