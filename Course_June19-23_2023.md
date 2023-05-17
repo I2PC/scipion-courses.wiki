@@ -9,6 +9,7 @@
 
    * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2023.zip)
    * 15:15: Introduction to the data used in the practical session in [homology modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html) and [de novo modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
+      * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
       * [Importing data in Scipion](Importing_things_in_Scipion)
       * [Review (Kahoot)](http://kahoot.com)
    * 15:45: [Map preprocessing I](map_preprocessing_2)
@@ -58,8 +59,8 @@
     1. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/index.html)
     1. [Build initial model with ModelAngelo](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/ModelAngelo/index.html)
   * Specimens:
-    1. [Human haemoglobin](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
-    2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) 
+    1. [Human haemoglobin](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
+    2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) 
 
 * Practical working sessions: 
   1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
