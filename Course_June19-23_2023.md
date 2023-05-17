@@ -10,7 +10,8 @@
    * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2023.zip)
    * 15:15: Introduction to the data used in the practical session in [homology modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html) and [de novo modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
       * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
-      * [Input data](Input_data)
+      * [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html)
+      * [Import map and sequence](import_map_and_sequence)
       * [Review (Kahoot)](http://kahoot.com)
    * 15:45: [Map preprocessing I](map_preprocessing_2)
       * 16:00: Coffee break
