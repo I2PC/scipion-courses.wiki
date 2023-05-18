@@ -13,7 +13,7 @@ Modeling workflow to perform the map preprocessing ([location in the general wor
 ***
 
 
-1. Step **1a**: Import human haemoglobin map (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html))
+1. Step **1a**: Import human haemoglobin map (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html))
 
 
 ![Import 3D map human haemoglobin (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png)
