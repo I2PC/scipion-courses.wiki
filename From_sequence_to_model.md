@@ -15,6 +15,14 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 
 ***
 
+Auxiliary information
+
+| Specimen     | PDB  | UniProt    | EMDB   |
+| ------------ |:-----| :----------| ------:| 
+| HEMOBLOGIN   | 1PBX | P69905     | 3488   |
+
+***
+
 1. Step **1b**: Import human haemoglobin alpha subunit sequence (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html))
 
 
