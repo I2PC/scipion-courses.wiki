@@ -20,25 +20,25 @@ Modeling workflow to perform the map preprocessing ([location in the general wor
 
 ***
 
-2. Step **2a**: Mask creation method (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a061-create3DMask.html))
+2. Step **2a**: Mask creation method (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a061-create3DMask.html))
 
 ![Mask creation (step 2.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_mask.png)
 
 ***
 
-3. Step **2b**: Local MonoRes method to compute local resolution (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a102-localMonoRes.html))
+3. Step **2b**: Local MonoRes method to compute local resolution (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a102-localMonoRes.html))
 
 ![Local MonoRes (step 2.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_monores.png)
 
 ***
 
-4. Step **2c**: Localdeblur sharpening method(details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a101-localDeblurSharpening.html))
+4. Step **2c**: Localdeblur sharpening method(details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a101-localDeblurSharpening.html))
 
 ![Local MonoRes (step 2.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_localdeblur.png)
 
 ***
 
-5. Steps **2d** and **4a**: Extraction of the map asymmetric unit (details in [modeling tutorial](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Homology/a070-extractUnitCell.html))
+5. Steps **2d** and **4a**: Extraction of the map asymmetric unit (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/050-volumeScenario.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a070-extractUnitCell.html))
 
 ![Extract asymmetric unit (step 2.d)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_extract_asym_2.png)
 
