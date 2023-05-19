@@ -1,11 +1,12 @@
-**1.- Get the initial model**
+**1.- Get the initial model looking for homologous proteins**
 
    Basics in homology modeling: We need look for a template to provide the structure to borrow and build a MSA to stablish the best sequence correlation between template and target. 
 
-  ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2.png) 
+  ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2a.png) 
 
-* Presentation 
-  * [About the size of the MSA](https://github.com/I2PC/scipion-courses/blob/master/presentations/Size_of_MSA.zip)
+  ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2b.png) 
+
+  ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2c.png) 
 
 ***
 
