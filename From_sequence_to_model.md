@@ -1,6 +1,7 @@
 **1.- Get the initial model**
 
    Basics in homology modeling: We need look for a template to provide the structure to borrow and build a MSA to stablish the best sequence correlation between template and target. 
+
   ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2.png) 
 
 * Presentation 
