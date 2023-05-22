@@ -8,7 +8,7 @@
    ![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_1.png) 
 
 * Specimen:
-  * [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
+  * [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
 
 ***
 
