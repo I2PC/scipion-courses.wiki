@@ -54,7 +54,7 @@ Once ChimeraX GUI is opened:
 
 5. Modeller menu to retrieve human Hgb alpha subunit models based on sequence homology (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
 
-![Modeller menu (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modeller.png)
+![Modeller menu (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_instruct_import_modeller.png)
 
 ***
 At this point wait for a while until the retrieved models appear.
