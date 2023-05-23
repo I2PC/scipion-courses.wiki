@@ -34,6 +34,8 @@
 
 4. **AlphaFold prediction of a dimer with ChimeraX Google Colab**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/tutorials/modelBuilding/Alphafold/020-initialModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/a010-alphafoldPredictionProtocol.html)
 
+* NOTE: A Google account is needed
+
 ![Prediction monomer](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_chimerax_prediction_colab_dimer.png)
 
 ***
