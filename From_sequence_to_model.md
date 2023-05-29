@@ -78,7 +78,8 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 8.- Save this new model #6 as the alpha subunit of the human Haemoglobin.                                        
 * #### scipionwrite #6 prefix Hgb_alpha_                              
 
-ALTERNATIVE
+ALTERNATIVE TO COMMANDS 1-8:
+
 * #### rename #3.2 id #4
 * #### select #4
 * #### select add #2/A:144
