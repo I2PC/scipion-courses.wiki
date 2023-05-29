@@ -65,18 +65,18 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 * #### rename #3.2 id #4 
 2.- Save chain A of the renamed model in tmp folder .                                            
 * #### save /tmp/chainA.cif format mmcif models #4  
-Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.                  
-#### open /tmp/chainA.cif                                           
-Borrow HEME group from template model #2. First select it.                                                                  
-#### select #2/A:144  
-Then save it in tmp folder.                                              
-#### save /tmp/HEME.cif format mmcif models #2 selectedOnly true 
-Open HEME group as model #5.   
-#### open /tmp/HEME.cif  
-Combine chain A and its respective HEME group (models #4 and #5 to generate model #6).                                          
-#### scipioncombine #4,5 
-Save this new model #6 as the alpha subunit of the human Haemoglobin.                                        
-#### scipionwrite #6 prefix Hgb_alpha_                              
+3.- Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.                  
+* #### open /tmp/chainA.cif                                           
+4.- Borrow HEME group from template model #2. First select it.                                                                  
+* #### select #2/A:144  
+5.- Then save it in tmp folder.                                              
+* #### save /tmp/HEME.cif format mmcif models #2 selectedOnly true 
+6.- Open HEME group as model #5.   
+* #### open /tmp/HEME.cif  
+7.- Combine chain A and its respective HEME group (models #4 and #5 to generate model #6).                                          
+* #### scipioncombine #4,5 
+8.- Save this new model #6 as the alpha subunit of the human Haemoglobin.                                        
+* #### scipionwrite #6 prefix Hgb_alpha_                              
 
 ALTERNATIVE
 * rename #3.2 id #4
