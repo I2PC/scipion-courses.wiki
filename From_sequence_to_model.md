@@ -60,14 +60,18 @@ Once ChimeraX GUI is opened:
 At this point wait for a while until the retrieved models appear.
 ***
 Once you have the retrieved models, select one of them, for instance #3.2. Complete the model with the HEME group from the atomic structure used as template, and save it in Scipion with the next command lines:
-*  rename #3.2 id #4
-*  save /tmp/chainA.cif format mmcif models #4 
-*  open /tmp/chainA.cif
-*  select #2/A:144
-*  save /tmp/HEME.cif format mmcif models #2 selectedOnly true
-*  open /tmp/HEME.cif
-*  scipioncombine #4,5
-*  scipionwrite #6 prefix Hgb_alpha_
+*  rename #3.2 id #4                                              ### Rename model #3.2 as #4
+*  save /tmp/chainA.cif format mmcif models #4                    ### Save chain A of the renamed model in tmp folder
+*  open /tmp/chainA.cif                                           ### Open saved chain A as model #4; hide the rest of
+                                                                      the models and observe that HEME group is still missing.
+                                                                  ### Borrow HEME group from template model #2
+*  select #2/A:144                                                ### First select it
+*  save /tmp/HEME.cif format mmcif models #2 selectedOnly true    ### Then save it in tmp folder
+*  open /tmp/HEME.cif                                             ### Open HEME group as model #5
+*  scipioncombine #4,5                                            ### Combine chain A and its respective HEME group 
+                                                                      (models #4 and #5 to generate model #6)
+*  scipionwrite #6 prefix Hgb_alpha_                              ### Save this new model #6 as the alpha subunit of
+                                                                      the human Haemoglobin
 
 ALTERNATIVE
 * rename #3.2 id #4
