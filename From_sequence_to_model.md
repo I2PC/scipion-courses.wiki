@@ -79,13 +79,14 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 * #### scipionwrite #6 prefix Hgb_alpha_                              
 
 ALTERNATIVE
-* rename #3.2 id #4
-* select #4
-* select add #2/A:144
-* delete ~ sel
-* scipioncombine #2,4 modelid 10
-* scipionwrite #10 prefix Hgb_alpha_
+* #### rename #3.2 id #4
+* #### select #4
+* #### select add #2/A:144
+* #### delete ~ sel
+* #### scipioncombine #2,4 modelid 10
+* #### scipionwrite #10 prefix Hgb_alpha_
 
+QUIZZ: Is the result identical to the previous one? Answer this question after running the next step of the workflow (**6c**).
 
 ***
 
