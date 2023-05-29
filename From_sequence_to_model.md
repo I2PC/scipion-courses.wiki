@@ -61,9 +61,9 @@ At this point wait for a while until the retrieved models appear.
 ***
 Once you have the retrieved models, select one of them, for instance #3.2. Complete the model with the HEME group from the atomic structure used as template, and save it in Scipion with the next command lines:
 
-Rename model #3.2 as #4.
+1.- Rename model #3.2 as #4.
 * #### rename #3.2 id #4 
-Save chain A of the renamed model in tmp folder .                                            
+2.- Save chain A of the renamed model in tmp folder .                                            
 * #### save /tmp/chainA.cif format mmcif models #4  
 Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.                  
 #### open /tmp/chainA.cif                                           
