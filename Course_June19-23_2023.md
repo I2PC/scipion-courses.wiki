@@ -67,7 +67,7 @@ TO REMOVE
 
 * Practical working sessions: 
   1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
-  1. [AlphaFold & ModelAngelo modeling workflow](alphafold_workflow)
+  1. [AlphaFold & ModelAngelo modeling workflow](alphafold_and_modelangelo_workflow)
 
 
 ### Data resources and IDs
