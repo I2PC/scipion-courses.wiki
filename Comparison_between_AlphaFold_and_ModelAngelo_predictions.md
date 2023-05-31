@@ -1,3 +1,10 @@
 * Protocols included in the AlphaFold & Modelangelo modeling [workflow](alphafold_modelangelo_workflow_1)
 
 ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison.png)
+
+
+6a. **Import the published atomic structure**: [7F3U](https://www.rcsb.org/structure/7F3U)
+For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a080-importAtomicStructure.html)
+
+![Import 7F3U](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_2.png)
+***
