@@ -30,10 +30,14 @@
 ***
 2b. **AlphaFold prediction of the HUMAN_TACAN protein dimer** using Google Colab and Chimera21 Jupiter notebook: 
 
-* NOTE: A Google account is needed
+* **NOTE: A Google account is needed**
 
 ![Prediction dimer](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_prediction_dimer_TACAN.png)
 
+
+You should see something like this:
+
+![Prediction dimer](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_prediction_dimer_TACAN_2.png)
 ***
 
 
