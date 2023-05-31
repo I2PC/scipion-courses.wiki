@@ -1,1 +1,16 @@
-* Protocols included in the Modelangelo modeling [workflow](alphafold_modelangelo_workflow_2)
+**Introduction to ModelAngelo workflow**
+
+* Presentation 
+  
+  * [Introduction to ModelAngelo ](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_ModelAngelo_2023.zip)
+
+
+   ![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_1.png) 
+
+* Specimen:
+  * [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
+
+***
+
+* Protocols included in the AlphaFold & Modelangelo modeling [workflow](alphafold_modelangelo_workflow_1)
+![](alphafold_modelangelo_workflow_2)
