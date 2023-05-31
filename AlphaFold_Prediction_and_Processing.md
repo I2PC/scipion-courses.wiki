@@ -24,6 +24,7 @@
 
 ***
 2a. Downloading of **AlphaFold prediction from** [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/): Monomer of HUMAN_TACAN protein.
+
 ![Prediction monomer](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_prediction_monomer_TACAN.png)
 
 ***
