@@ -13,4 +13,4 @@
 ***
 
 * Protocols included in the AlphaFold & Modelangelo modeling [workflow](alphafold_modelangelo_workflow_1)
-![](alphafold_modelangelo_workflow_2)
+![](Curso_Instruct_modelangelo_10.png)
