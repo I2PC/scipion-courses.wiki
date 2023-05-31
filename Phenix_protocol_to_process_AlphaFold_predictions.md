@@ -21,4 +21,4 @@
 
 ***
 
-**NOTE**: You may want to try also **Dock and Rebuild the AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/060-dockAndRebuildModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/a050-dockAndRebuildProtocol.html)
+**NOTE**: Maybe you want to try also **Dock and Rebuild the AlphaFold prediction model**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/060-dockAndRebuildModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/a050-dockAndRebuildProtocol.html)
