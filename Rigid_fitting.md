@@ -8,14 +8,14 @@ Modeling workflow to fit the first model of the alpha subunit of the human haemo
 ***
 
 
-1. Step **7a**: Fitting with Phenix dock in map protocol  (details in [modeling tutorial]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/080-rigidFit.html) and protocol [appendix]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a160-dockInMapProtocol.html))
+1. Step **7a**: Fitting with Phenix dock in map protocol  (details in [modeling tutorial]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/080-rigidFit.html) and protocol [appendix]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a160-dockInMapProtocol.html))
 
 
 ![Phenix dock in map (step 7.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_dockinmap.png)
 
 ***
 
-2. Step **8a**: Completing fitting (if needed) with ChimeraX rigid fit protocol (details in [modeling tutorial]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/080-rigidFit.html) and protocol [appendix]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a040-chimeraRigidFit.html))
+2. Step **8a**: Completing fitting (if needed) with ChimeraX rigid fit protocol (details in [modeling tutorial]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/080-rigidFit.html) and protocol [appendix]([https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a040-chimeraRigidFit.html))
 
 ![ChimeraX rigid fit (step 8.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_chimerarigidfit.png)
 
