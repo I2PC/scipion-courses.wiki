@@ -27,7 +27,7 @@
       * 11:00: Coffee break
    * 11:30: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
       * 13:30: Lunch
-   * 14:30: [Flexible fitting (Phenix)](Flexible_fitting) and [Validation](Validation)
+   * 14:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation)
    * 15:30: [Review (Kahoot)](http://kahoot.com)
       * 16:00: Coffee break
    * 16:30: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit)
