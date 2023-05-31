@@ -20,20 +20,12 @@
 ![Import sequence](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_sequence.png)
 
 ***
+2. **Getting AlphaFold predictions**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/tutorials/modelBuilding/Alphafold/020-initialModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/a010-alphafoldPredictionProtocol.html)
 
-2. **Import the atomic structure**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a080-importAtomicStructure.html)
+2a. Downloading of **AlphaFold prediction from** [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/): Monomer of HUMAN_TACAN protein.
+![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_prediction_monomer_TACAN.png)
 
-![Import structure](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_structure.png)
-
-***
-
-3. **Import the map**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/040-dockModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html)
-
-![Import map](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_volume.png)
-
-***
-
-4. **AlphaFold prediction of a dimer with ChimeraX Google Colab**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/tutorials/modelBuilding/Alphafold/020-initialModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/a010-alphafoldPredictionProtocol.html)
+of a dimer with ChimeraX Google Colab**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/tutorials/modelBuilding/Alphafold/020-initialModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/a010-alphafoldPredictionProtocol.html)
 
 * NOTE: A Google account is needed
 
