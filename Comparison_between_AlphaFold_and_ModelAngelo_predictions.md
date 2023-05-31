@@ -13,3 +13,23 @@ For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/re
 7a. **Comparison among the published structure 7F3U and AlphaFold and ModelAngelo predictions**: For details look at the [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html)
 
 ![Triple comparison](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_3.png)
+
+
+Recommended actions:
+1.- Align the AlphaFold prediction to the published structure:
+* #### mmaker #3 to #2
+2.- Make movements easier with:
+* #### ~cofr
+3.- Select the same part of the structure:
+* #### sel #2/B:320-334
+* #### sel #3/B:320-240
+* #### sel #4/Ae:225-240
+4.- At the end save session:
+* #### scipionss
+
+You should see something like this:
+
+![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_4.png)
+
+
+
