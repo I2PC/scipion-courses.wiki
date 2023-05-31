@@ -38,6 +38,8 @@
 You should see something like this:
 
 ![Prediction dimer](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_prediction_dimer_TACAN_2.png)
+
+This prediction can be compared [with the published structure and with the ModelAngelo prediction]( Comparison_between_AlphaFold_and_ModelAngelo_predictions)
 ***
 
 
