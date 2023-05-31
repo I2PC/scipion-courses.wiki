@@ -19,7 +19,7 @@
 
 1. **Import the sequence**: Protocol **1a** imports the sequence of TACAN protein. For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html)
 
-![Import sequence](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_sequence.png)
+![Import HUMAN_TACAN sequence](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_sequence.png)
 
 ***
 
