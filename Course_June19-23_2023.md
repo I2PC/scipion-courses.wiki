@@ -46,10 +46,6 @@
    * 13:00: INSTRUCT short message and farewell
    * 13:30: Lunch and end of the day 
 
-TO REMOVE
-   1. [Summary]()
-* [Importing data in Scipion](Importing_things_in_Scipion)
-
 ***
 ### Course Material
 
