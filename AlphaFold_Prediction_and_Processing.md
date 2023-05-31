@@ -13,6 +13,7 @@
 ***
 
 * Protocols included in the AlphaFold modeling [workflow](alphafold_modelangelo_workflow_1)
+![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_10.png)
 
 1. **Import the sequence**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html)
 
