@@ -31,5 +31,11 @@ You should see something like this:
 
 ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_4.png)
 
+***
+
+7. **Superposition of one structure to other**: For details look at the [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a150-superposePdbsProtocol.html)
+
+![Triple comparison](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_4.png)
+
 
 
