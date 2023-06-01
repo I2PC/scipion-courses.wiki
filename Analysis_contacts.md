@@ -1,5 +1,9 @@
 **Contact analysis of the human Hgb protein components**
 
+*** Contact servers:
+  * [pdbsum](https://www.ebi.ac.uk/thornton-srv/databases/pdbsum/), id=5ni1
+  * [pdbsum generate](http://www.ebi.ac.uk/thornton-srv/databases/pdbsum/Generate.html)
+  
 
 Steps **18a**, **19a**, **19b**, **20a** and **20b** of the modeling [workflow](general_workflow_comparison_analysis) allow to compute two types of contacts using as input the whole macromolecule, obtaining all contacts between any couple of proteins of the asymmetric unit, as well as contacts among proteins of the asymmetric unit and other neighbor asymmetric unit components. (For details look at **15.2. Publication of results** in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/121-submissionResults.html)).
 
