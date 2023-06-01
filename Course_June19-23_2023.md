@@ -43,7 +43,7 @@
       * [Chain merge & symmetrization](Chain_merge_symmetrization)
    * 10:30: [Review (Kahoot)](http://kahoot.com)
       * 11:00: Coffee break
-   * 11:30: [Submission of structures to EMDB](submission). Understanding the validation report.
+   * 11:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf)
       * [Comparison validation scores PDB structure](Comparison_validation_scores)
    * 12:00: [Structure analysis: chain contacts](Analysis_contacts)
    * 13:00: INSTRUCT short message and farewell
