@@ -22,7 +22,7 @@ Recommended actions:
 * #### ~cofr
 3.- Select the same part of the structure:
 * #### sel #2/B:320-334
-* #### sel #3/B:320-240
+* #### sel #3/B:320-334
 * #### sel #4/Ae:225-240
 4.- At the end save session:
 * #### scipionss
