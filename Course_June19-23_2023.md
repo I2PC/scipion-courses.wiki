@@ -24,7 +24,7 @@
 ### June 22nd
 
    * 09:30: Structure analysis: [Structure comparison](Comparison_between_AlphaFold_and_ModelAngelo_predictions)
-     #### TAKE HOME MESSAGE: Models are always wrong but some are useful.
+     #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
    * 10:15: [Rigid Fitting of Initial Models](Rigid_fitting)
       * 11:00: Coffee break
    * 11:30: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
