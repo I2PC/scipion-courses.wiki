@@ -28,6 +28,7 @@
    * 10:15: [Rigid Fitting of Initial Models](Rigid_fitting)
       * 11:00: Coffee break
    * 11:30: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
+      * [Coot Tutorial](coot_tutorial) 
       * 13:30: Lunch
    * 14:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation)
    * 15:30: [Review (Kahoot)](http://kahoot.com)
