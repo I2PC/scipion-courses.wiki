@@ -10,7 +10,7 @@
 
 ![Contacts 5ni1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_2.png) 
 
-  * Aminoacids interacting in different ways between chain A and B:
+  * Click in **Interface summary** to check aminoacids interacting in different ways among chains. Next image shows interactions between chains A and B:
 
 ![Contacts 5ni1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_3.png) 
 
