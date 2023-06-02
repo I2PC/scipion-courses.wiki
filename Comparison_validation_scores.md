@@ -15,11 +15,15 @@ Run the validation protocols detailed in [modeling tutorial](https://scipion-em.
 
 ***
 
-2. Step **31**: Import the map of EMDB ID EMD-3488 using the protocol **pwem-import volumes** according to the original map header coordinates ([appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html)):
+2. Step **1a**: Import the map of EMDB ID EMD-3488 using the protocol **pwem-import volumes** according to the original map header coordinates ([appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html)):
 
-![Importing map EMD-3488 (step 31)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_workflow_5ni1_31.png) 
+![Importing map EMD-3488 (step 1.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_vol.png) 
 
 ***
+
+3. Step **31**: Automatic fitting of map and structure with the protocol **phenix-dock in map** ([appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a160-dockInMapProtocol.html)):
+
+![Docking model to map (step 31)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_validation_workflow_5ni1_31.png) 
 
 3. Step **32**: Check that map and structure are fitted with the protocol **chimerax-rigid fit** ([appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html)):
 
