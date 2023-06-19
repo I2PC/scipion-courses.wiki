@@ -3,8 +3,8 @@
 * load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
 * calculate map to sharpen/blur
 
-- set_show_intermediate_atoms_rama_markup(1) (sphere)
-- set_show_intermediate_atoms_rota_markup(1) (polyhedral)
+- set_show_intermediate_atoms_rama_markup(1) (polyhedral)
+- set_show_intermediate_atoms_rota_markup(1) (sphere)
 - set_do_coot_probe_dots_during_refine(1) (dot)
 
 * Edit preference
