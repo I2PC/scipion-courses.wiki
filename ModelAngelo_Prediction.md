@@ -2,7 +2,7 @@
 
 * Presentation 
   
-  * [Introduction to ModelAngelo ](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_ModelAngelo_2023.zip)
+  * [Introduction to ModelAngelo ](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_ModelAngelo_2023.zip)
 
 
    ![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_1.png) 
