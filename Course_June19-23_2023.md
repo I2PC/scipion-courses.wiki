@@ -30,7 +30,7 @@
       * [Coot Tutorial](coot_tutorial) (R)
       * 13:30: Lunch
    * 14:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M)
-   * 15:30: [Review (Kahoot)](http://kahoot.com) (R)
+   * 15:30: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
       * 16:00: Coffee break
    * 16:30: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
    * 18:30:End of the day
@@ -40,7 +40,8 @@
    * 09:30: Presentation of course questionnaire 
    * 09:45: Building the model of the whole protein
       * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
-   * 10:30: [Review (Kahoot)](http://kahoot.com) (R)
+   * 10:30:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+
       * 11:00: Coffee break
    * 11:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (M)
       * [Comparison validation scores PDB structure](Comparison_validation_scores)
