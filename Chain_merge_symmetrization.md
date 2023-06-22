@@ -165,5 +165,46 @@ Non-bonded contacts
 Number of hydrogen bonds:          6
 
 Number of non-bonded contacts:    57
+
+
+List of atom-atom interactions across protein-protein interface
+---------------------------------------------------------------
+
+
+                 PDB code: 5ni1   Chains A }{ C
+                 ------------------------------
+
+
+
+Hydrogen bonds
+--------------
+
+       <----- A T O M   1 ----->       <----- A T O M   2 ----->
+
+       Atom Atom Res  Res              Atom Atom Res  Res
+        no. name name no.  Chain        no. name name no.  Chain  Distance
+  1.      1  N   VAL    1    A   <-->  3229  OG  SER  138    C      2.81
+  2.   1036  OG  SER  138    A   <-->  2195  N   VAL    1    C      2.82
+
+Non-bonded contacts
+-------------------
+
+       <----- A T O M   1 ----->       <----- A T O M   2 ----->
+
+       Atom Atom Res  Res              Atom Atom Res  Res
+        no. name name no.  Chain        no. name name no.  Chain  Distance
+  1.      1  N   VAL    1    A   <-->  3228  CB  SER  138    C      3.26
+  2.      1  N   VAL    1    A   <-->  3229  OG  SER  138    C      2.81
+  3.     20  CB  SER    3    A   <-->  3233  O   LYS  139    C      3.80
+  4.    958  NZ  LYS  127    A   <-->  3233  O   LYS  139    C      3.69
+  5.   1035  CB  SER  138    A   <-->  2195  N   VAL    1    C      3.26
+  6.   1036  OG  SER  138    A   <-->  2195  N   VAL    1    C      2.82
+  7.   1040  O   LYS  139    A   <-->  2214  CB  SER    3    C      3.80
+  8.   1040  O   LYS  139    A   <-->  3151  NZ  LYS  127    C      3.70
+
+Number of hydrogen bonds:          2
+
+Number of non-bonded contacts:     8
+
 ```
 
