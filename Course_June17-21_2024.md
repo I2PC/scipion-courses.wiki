@@ -19,13 +19,14 @@
      #### TAKE HOME MESSAGE: Use the structure of an homologous sequence if you have it, otherwise try ModelAngelo if your map's resolution is good enough, alternatively try to predict the structure with AlphaFold.
    * 16:00-16:30: Coffee break
    * 16:30-17:00: Continue with previous task.
-   * 17:00-18:00: Structure analysis: [Structure comparison](Comparison_between_AlphaFold_and_ModelAngelo_predictions) (M)
-     #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.   
+   * 17:00-17:30: Structure analysis: [Structure comparison](Comparison_between_AlphaFold_and_ModelAngelo_predictions) (M)
+     #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
+   * 17:30-18:00: [Rigid Fitting of Initial Models](https://github.com/I2PC/scipion-courses/wiki/Rigid_fitting) (R)
    * 18:00: End of the day
 
 ### June 18th
 
-   * 09:00-09:30: [Rigid Fitting of Initial Models](Rigid_fitting) (R)
+   * 09:00-09:30: Review yesterday's work (R)
    * 09:30-11:00: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
       * [Coot Tutorial](coot_tutorial) (R)
    * 11:00-11:30: Coffee break
