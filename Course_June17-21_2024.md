@@ -1,13 +1,13 @@
-## Flexibility
-
 ## Model Building
 
 ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_Summary.png)  
 
 ## Model Building Agenda 
-### June 21st
-
-   * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2023.zip) (M)
+### June 17th
+   * 09:00 - 09:15: Welcome
+   * 09:15 - 10:15: Introduction to the compute environment to be used in this course (aws/scipion) (P)
+   * 10:15 - 11:00: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2023.zip) (M)
+   * 11:00 - 11:30: coffee break
    * 15:15: Introduction to the data used in the practical session in [homology modeling](human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) and [de novo modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) (M)
       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
       * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (r)
@@ -20,7 +20,7 @@
      #### TAKE HOME MESSAGE: Use the structure of an homologous sequence if you have it, otherwise try ModelAngelo if your map's resolution is good enough, alternatively try to predict the structure with AlphaFold.
    * 18:30: End of the day
 
-### June 22nd
+### June 18th
 
    * 09:30: Structure analysis: [Structure comparison](Comparison_between_AlphaFold_and_ModelAngelo_predictions) (M)
      #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
