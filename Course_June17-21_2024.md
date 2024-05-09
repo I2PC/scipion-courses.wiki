@@ -1,0 +1,97 @@
+## Flexibility
+
+## Model Building
+
+![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_Summary.png)  
+
+## Model Building Agenda 
+### June 21st
+
+   * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2023.zip) (M)
+   * 15:15: Introduction to the data used in the practical session in [homology modeling](human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) and [de novo modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) (M)
+      * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+      * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (r)
+      * [Import map and sequence](import_map_and_sequence). [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html) (R)
+   * 15:45: [Map preprocessing I](map_preprocessing_2) (M)
+      * 16:00: Coffee break
+   * 16:30: [Map preprocessing II](map_preprocessing_2) (M)
+     #### TAKE HOME MESSAGE: Try to improve the visual aspect of your map in terms of connectivty and/or details before tracing it.
+   * 17:00: Getting a first estimate of the model "de novo" ([AlphaFold](AlphaFold_Prediction) & [ModelAngelo](ModelAngelo_Prediction)) and by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model). (R-R-M)
+     #### TAKE HOME MESSAGE: Use the structure of an homologous sequence if you have it, otherwise try ModelAngelo if your map's resolution is good enough, alternatively try to predict the structure with AlphaFold.
+   * 18:30: End of the day
+
+### June 22nd
+
+   * 09:30: Structure analysis: [Structure comparison](Comparison_between_AlphaFold_and_ModelAngelo_predictions) (M)
+     #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
+   * 10:15: [Rigid Fitting of Initial Models](Rigid_fitting) (R)
+      * 11:00: Coffee break
+   * 11:30: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
+      * [Coot Tutorial](coot_tutorial) (R)
+      * 13:30: Lunch
+   * 14:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M)
+   * 15:30: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+      * 16:00: Coffee break
+   * 16:30: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
+   * 18:30:End of the day
+
+### June 23rd
+
+   * 09:30: Presentation of course questionnaire 
+   * 09:45: Building the model of the whole protein
+      * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
+   * 10:30:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+
+      * 11:00: Coffee break
+   * 11:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (M)
+      * [Comparison validation scores PDB structure](Comparison_validation_scores)
+   * 12:00: [Structure analysis: chain contacts](Analysis_contacts) M
+   * 12:30: [Structural search](http://ekhidna2.biocenter.helsinki.fi/dali/)
+   * 13:00: Lunch and end of the day 
+
+***
+### Course Material
+
+* Presentations 
+  * [Introduction to Model Building](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_model_building_2023.zip)
+  * [Introduction to AlphaFold2](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_AlphaFold_2023.zip)
+  * [Introduction to ModelAngelo](https://github.com/I2PC/scipion-courses/blob/master/presentations/Presentation_ModelAngelo_2023.zip)
+  * Scipion model building tutorials:
+    1. [Build initial model by Homology](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/index.html)
+    1. [Build initial model with AlphaFold](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/index.html)
+    1. [Build initial model with ModelAngelo](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/ModelAngelo/index.html)
+  * Specimens:
+    1. [Human haemoglobin](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)
+    2. [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) 
+
+* Practical working sessions: 
+  1. [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow)
+  1. [AlphaFold & ModelAngelo modeling workflow](alphafold_and_modelangelo_workflow)
+
+
+### Data resources and IDs
+  * [How to access to the remote desktop](Intro_to_AWS)
+  * [BlastP (search for homologues)](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
+  * Human haemoglobin 
+    * 3D map: [emd_3488.map](https://www.ebi.ac.uk/emdb/EMD-3488), available directory Data
+    * sequence:
+      * alpha subunit: UniProt ID [P69905](https://www.uniprot.org/uniprot/P69905) (Homologous sequences: P01958, P01948, P81023, P83134)
+      * beta subunit: UniProt ID [P68871](https://www.uniprot.org/uniprot/P68871) (Homologous sequences: P02062, P02057, G1U9Q8, P83133)
+    * PDB reference: [1pbx](http://www.ebi.ac.uk/pdbe/entry/pdb/1pbx) (antartic fish: Pagothenia bernacchii)
+
+  * Human ion channel-like protein TACAN
+    * 3D map: [emd-31482.map](https://www.ebi.ac.uk/emdb/EMD-31482), available directory Data
+    * sequence:
+      * UniProt ID [Q9BXJ8](https://www.uniprot.org/uniprot/Q9BXJ8)
+
+* [Coot Tutorial](coot_tutorial) 
+    * [3D map](coot_tutorial.mtz)
+    * [atomic model](coot_tutorial.pdb)
+
+* [ChimeraX Tutorial](https://www.cgl.ucsf.edu/chimerax/docs/quickstart/index.html) 
+
+* [EMDB submission  link](https://deposit-pdbe.wwpdb.org/deposition/) 
+    * [Haemoglobin in PDB: ID 5ni1](https://www.rcsb.org/structure/5NI1)
+        * [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf)
+
+* [Contacts AD type V (Zhou)](adv_zhou_contacts.pdf)
