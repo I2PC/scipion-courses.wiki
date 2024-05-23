@@ -12,7 +12,7 @@
       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
       * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (r)
       * [Import map and sequence](import_map_and_sequence). [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html) (R)
-   * 13:00-13:30: [Map preprocessing I](map_preprocessing_deepenhanser) (M)
+   * 13:00-13:30: [Map preprocessing](map_preprocessing_2) (M)
      #### TAKE HOME MESSAGE: Try to improve the visual aspect of your map in terms of connectivity and/or details before tracing it.
    * 13:30-14:30: Lunch
    * 14:30-16:00: Getting a first estimate of the model "de novo" ([AlphaFold](AlphaFold_Prediction) & [ModelAngelo](ModelAngelo_Prediction)) and by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model). (R-R-M)
