@@ -1,12 +1,14 @@
-**Introduction to AlphaFold workflow**
+**Getting the initial model with AlphaFold**
+
+
+![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_1.png) 
 
 * Presentation 
   * [Alphafold 3](https://golgi.sandbox.google.com/about)
   * [Introduction to AlphaFold2 ](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_AlphaFold_2023.zip)
 
 
-   ![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_1.png) 
-
+   
 * Specimen:
   * [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
 
