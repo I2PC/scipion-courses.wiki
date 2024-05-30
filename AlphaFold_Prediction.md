@@ -17,7 +17,7 @@
 
    
 * When Alphafold 3 code is released we will access directly through the protocol of ChimeraX chimerax -alphafold prediction:
-
+   ![alphafold in chimerax](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_chimerax.png) 
 
 
 * NOTE: The initial processing of AlphaFold predictions can be accomplished with specific [Phenix protocols](Phenix_protocol_to_process_AlphaFold_predictions)
