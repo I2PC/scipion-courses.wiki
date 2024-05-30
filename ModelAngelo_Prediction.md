@@ -1,29 +1,23 @@
 **Getting the initial model with ModelAngelo**
 
-* Presentation 
-  
-  * [Introduction to ModelAngelo ](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_ModelAngelo_2023.zip)
-
-
-
 
 ![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_1.png) 
 
 * Presentation 
 
- * [Introduction to AlphaFold](https://github.com/I2PC/scipion-courses/blob/master/presentations/Introduction_to_AlphaFold_2024.zip)
+ * [Introduction to ModelAngelo](https://github.com/I2PC/scipion-courses/blob/master/presentations/Introduction_to_ModelAngelo_2024.zip)
 
-  * [Alphafold 3](https://golgi.sandbox.google.com/about)
+  * Complete the form to run ModelAngelo using as inputs map and sequence of the human hemoglobin alpha subunit:
 
-     * [Here](https://www.nature.com/articles/s41586-024-07487-w) you can find the advantages of AlphaFold 3 over previous versions
-     * Alphafold server [form](alphafold_form) completed
-     * Expected [results](alphafold_results)
+   ![Modelangelo_form](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modelangelo_form.png) 
+
+ * Expected results:
+
+   ![Modelangelo_form](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modelangelo_results.png) 
+
+
+ 
  
 
 
    
-* When Alphafold 3 code is released we will access directly through the protocol of ChimeraX chimerax -alphafold prediction:
-   ![alphafold in chimerax](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_chimerax.png) 
-
-
-* NOTE: The initial processing of AlphaFold predictions can be accomplished with specific [Phenix protocols](Phenix_protocol_to_process_AlphaFold_predictions)
