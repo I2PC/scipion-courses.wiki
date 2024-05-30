@@ -2,7 +2,7 @@
 
 ### Open the project:
 
-(https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/example_coot_1.png)  
+![example_coot_1:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/example_coot_1.png)  
 
 ### Open the protocol ccp4 -coot refinement (in blue):
 
