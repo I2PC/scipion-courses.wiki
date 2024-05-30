@@ -1,7 +1,7 @@
 **Introduction to AlphaFold workflow**
 
 * Presentation 
-  
+  * [Alphafold 3](https://golgi.sandbox.google.com/about)
   * [Introduction to AlphaFold2 ](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_AlphaFold_2023.zip)
 
 
