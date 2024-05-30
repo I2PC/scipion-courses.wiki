@@ -4,8 +4,11 @@
 ![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_1.png) 
 
 * Presentation 
+
+ * [Introduction to AlphaFold](https://github.com/I2PC/scipion-courses/blob/master/presentations/Introduction_to_AlphaFold_2023.zip)
+
   * [Alphafold 3](https://golgi.sandbox.google.com/about)
-  * [Introduction to AlphaFold2 ](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_AlphaFold_2023.zip)
+ 
 
 
    
