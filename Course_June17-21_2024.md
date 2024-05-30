@@ -7,6 +7,7 @@
    * 09:00 - 09:15: Welcome
    * 09:15 - 10:15: Introduction to the compute environment to be used in this course (aws/scipion) (P)
    * 10:15 - 11:00: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2023.zip) (M)
+      * Example 1: Try to model with [Coot](model_with_coot)
    * 11:00 - 11:30: coffee break
    * 11:30 - 13:00: Introduction to the [data](human_haemoglobin) used in the practical sessions (human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) (M)
       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
