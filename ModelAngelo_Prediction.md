@@ -11,7 +11,7 @@
 
    ![Modelangelo_form](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modelangelo_form.png) 
 
- * Expected results:
+ * Expected results (viewer of ChimeraX):
 
    ![Modelangelo_form](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modelangelo_results.png) 
 
