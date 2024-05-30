@@ -1,8 +1,8 @@
 Auxiliary information
 
-| Specimen     | UniProt   | EMDB   |
-| ------------ |:----------| ------:| 
-| HEMOBLOGIN   | P69905    | 3488   |
+| Specimen     | UniProt alpha subunit  | EMDB   |
+| ------------ |:-----------------------| ------:| 
+| HEMOBLOGIN   |         P69905         | 3488   |
 
 1. **Import a map**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html)
 
