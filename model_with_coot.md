@@ -1,9 +1,8 @@
 ## Example 1: Try to model with Coot
 
 ### Open the project:
-![Summary:]
 
-!(https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/example_coot_1.png)  
+(https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/example_coot_1.png)  
 
 ### Open the protocol ccp4 -coot refinement (in blue):
 
