@@ -10,7 +10,7 @@
   * [Alphafold 3](https://golgi.sandbox.google.com/about)
 
      * [Here](https://www.nature.com/articles/s41586-024-07487-w) you can find the advantages of AlphaFold 3 over previous versions
-     * Alphafold server [form](alphafold_form) completed
+     * Alphafold server [form](alphafold_form) completed with the alpha and beta subunits of the hemoglobin
      * Expected [results](alphafold_results)
  
 
