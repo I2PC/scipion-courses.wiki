@@ -8,6 +8,9 @@
  * [Introduction to AlphaFold](https://github.com/I2PC/scipion-courses/blob/master/presentations/Introduction_to_AlphaFold_2024.zip)
 
   * [Alphafold 3](https://golgi.sandbox.google.com/about)
+
+     * Alphafold server [form](alphafold_form) completed
+     * Expected [results](alphafold_results)
  
 
 
