@@ -1,46 +1,29 @@
-**Introduction to ModelAngelo workflow**
+**Getting the initial model with ModelAngelo**
 
 * Presentation 
   
   * [Introduction to ModelAngelo ](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_ModelAngelo_2023.zip)
 
 
-   ![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_1.png) 
-
-* Specimen:
-  * [Human ion channel-like protein TACAN](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html)
-
-***
-
-* Protocols included in the AlphaFold & Modelangelo modeling [workflow](alphafold_modelangelo_workflow_1)
-
-![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_modelangelo_10.png)
 
 
-1a. **Import the sequence**: Protocol **1a** imports the sequence of TACAN protein. For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html)
+![Summary of AlphaFold2 workflow](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_1.png) 
 
-![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_sequence.png)
+* Presentation 
 
-***
+ * [Introduction to AlphaFold](https://github.com/I2PC/scipion-courses/blob/master/presentations/Introduction_to_AlphaFold_2024.zip)
 
-3c. **Import the map**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a100-importvolume.html)
+  * [Alphafold 3](https://golgi.sandbox.google.com/about)
 
-![Import map](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_workflow_import_volume.png)
+     * [Here](https://www.nature.com/articles/s41586-024-07487-w) you can find the advantages of AlphaFold 3 over previous versions
+     * Alphafold server [form](alphafold_form) completed
+     * Expected [results](alphafold_results)
+ 
 
-***
 
-5. **ModelAngelo predictions of HUMAN_TACAN protein**: For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/ModelAngelo/020-initialModel.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/ModelAngelo/a010-modelAngeloPredictionProtocol.html)
+   
+* When Alphafold 3 code is released we will access directly through the protocol of ChimeraX chimerax -alphafold prediction:
+   ![alphafold in chimerax](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_chimerax.png) 
 
-***
 
-5a. **Using map and sequence as inputs**: 
-
-![ModelAngelo map and sequence](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_modelangelo_11.png)
-
-***
-
-5b. **Using map as input**: 
-
-![ModelAngelo map](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_modelangelo_12.png)
-
-***
+* NOTE: The initial processing of AlphaFold predictions can be accomplished with specific [Phenix protocols](Phenix_protocol_to_process_AlphaFold_predictions)
