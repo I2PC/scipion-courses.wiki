@@ -37,11 +37,11 @@ You should see something like this:
 
 2. **Superposition of AlphaFold prediction to 5NI1 structure**
 
-![AlphaFold vs. 5NI1](https://github.com/I2PC/scipion-courses/blob/master/images/protocol_superpose_pdbs.png)
+![AlphaFold vs. 5NI1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/protocol_superpose_pdbs.png)
 
 ***
 
 3. **Superposition Result, including RMSD before and after the superposition**
 
-![Result of superposing AlphaFold to 5NI1](https://github.com/I2PC/scipion-courses/blob/master/images/result_superpose_pdbs.png)
+![Result of superposing AlphaFold to 5NI1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/result_superpose_pdbs.png)
 
