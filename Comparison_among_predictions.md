@@ -29,17 +29,19 @@ You should see something like this:
 
 ***
 
-7. **Superposition of one structure to other**: For details look at the [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a150-superposePdbsProtocol.html)
+**Another way of superposing and comparing structures:**
+
+1. **Superposition of one structure to other**: For details look at the [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a150-superposePdbsProtocol.html)
 
 ***
 
-7b. **Superposition of ModelAngelo prediction to 7F3U structure**
+2. **Superposition of AlphaFold prediction to 5NI1 structure**
 
-![ModelAngelo vs. 7F3U](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_5.png)
+![AlphaFold vs. 5NI1](https://github.com/I2PC/scipion-courses/blob/master/images/protocol_superpose_pdbs.png)
 
 ***
 
-7c. **Superposition of AlphaFold prediction to 7F3U structure**
+3. **Superposition Result, including RMSD before and after the superposition**
 
-![AlphaFold vs. 7F3U](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_6.png)
+![Result of superposing AlphaFold to 5NI1](https://github.com/I2PC/scipion-courses/blob/master/images/result_superpose_pdbs.png)
 
