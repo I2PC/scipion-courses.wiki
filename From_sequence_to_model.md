@@ -64,7 +64,7 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 1.- Rename model #3.2 as #4.
 * #### rename #3.2 id #4 
 2.- Save chain A of the renamed model in tmp folder.
-* #### save /tmp/chainA.cif format cif models #4
+* #### save /tmp/chainA.cif format mmcif models #4
 3.- Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.
 * #### open /tmp/chainA.cif                                            
 4.- Borrow HEME group from template model #2. First select it.                                                              
