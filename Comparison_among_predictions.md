@@ -8,7 +8,7 @@ For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/re
 ***
 2. **Comparison among the published structure 5NI1 and AlphaFold, ModelAngelo and the homology modeling  predictions**: For details look at the [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html)
 
-!Compare structures with [ChimeraX- operate protocol](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/structure_comparison_protocol.png):
+Compare structures with [ChimeraX- operate protocol](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/structure_comparison_protocol.png):
 
 ![Triple comparison](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_3.png)
 
