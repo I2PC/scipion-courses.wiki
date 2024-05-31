@@ -14,8 +14,8 @@ Compare structures with ![ChimeraX- operate protocol](https://github.com/I2PC/sc
 
 
 Recommended actions:
-1.- Align the AlphaFold prediction to the published structure:
-* #### mmaker #3 to #2
+1.- Align any prediction to the published structure:
+* #### mmaker #put_here_modelId to #2/A
 2.- Make movements easier with:
 * #### ~cofr
 3.- Select the same part of the structure:
