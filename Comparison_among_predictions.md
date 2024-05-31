@@ -10,7 +10,7 @@ For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/re
 
 Compare structures with ![ChimeraX- operate protocol](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/structure_comparison_protocol.png):
 
-![Triple comparison](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_3.png)
+
 
 
 Recommended actions:
