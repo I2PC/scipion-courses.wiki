@@ -1,16 +1,14 @@
-* Protocols included in the AlphaFold & Modelangelo modeling [workflow](alphafold_modelangelo_workflow_1)
+* Here we are going to compare the different types of predictions by AlphaFold, Modelangelo and homology modeling with the submitted structure of the human hemoglobin  with PDB ID 5ni1
 
-![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison.png)
-
-
-6a. **Import the published atomic structure**: [7F3U](https://www.rcsb.org/structure/7F3U)
+1. **Import the published atomic structure**: [5ni1] (https://www.rcsb.org/structure/5ni1)
 For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a080-importAtomicStructure.html)
 
-![Import 7F3U](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_2.png)
+![Import 5ni1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/5ni1_structure.png)
 
 ***
+2. **Comparison among the published structure 5NI1 and AlphaFold, ModelAngelo and the homology modeling  predictions**: For details look at the [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html)
 
-7a. **Comparison among the published structure 7F3U and AlphaFold and ModelAngelo predictions**: For details look at the [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html)
+!Compare structures with [ChimeraX- operate protocol](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/structure_comparison_protocol):
 
 ![Triple comparison](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_3.png)
 
