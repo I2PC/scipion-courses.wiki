@@ -1,6 +1,6 @@
-* Here we are going to compare the different types of predictions by AlphaFold, Modelangelo and homology modeling with the submitted structure of the human hemoglobin  with PDB ID 5ni1
+* Here we are going to compare the different types of predictions by AlphaFold, Modelangelo and homology modeling with the submitted structure of the human hemoglobin  with PDB ID 5ni1.
 
-1. **Import the published atomic structure**: [5ni1] (https://www.rcsb.org/structure/5ni1)
+1. **Import the published atomic structure**: [5ni1](https://www.rcsb.org/structure/5ni1)
 For details look at the [Modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and the protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a080-importAtomicStructure.html)
 
 ![Import 5ni1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/5ni1_structure.png)
