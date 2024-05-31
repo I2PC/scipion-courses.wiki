@@ -40,7 +40,7 @@
       * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
    * 17:00-17:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (M)
       * [Comparison validation scores PDB structure](Comparison_validation_scores)
-   * 17:30: [Structure analysis: chain contacts](Analysis_contacts)  [Structural search](http://ekhidna2.biocenter.helsinki.fi/dali/) (M)
+   * 17:30: [Structure analysis: chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
    * 18:30:End of the day
 
    * XX:XX:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
