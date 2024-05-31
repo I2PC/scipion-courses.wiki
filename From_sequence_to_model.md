@@ -63,19 +63,18 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 
 1.- Rename model #3.2 as #4.
 * #### rename #3.2 id #4 
-2.- Save chain A of the renamed model in tmp folder .                                            
-* #### save /tmp/chainA.cif format mmcif models #4  
-3.- Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.                  
-* #### open /tmp/chainA.cif                                           
-4.- Borrow HEME group from template model #2. First select it.                                                                  
-* #### select #2/A:144  
-5.- Then save it in tmp folder.                                              
-* #### save /tmp/HEME.cif format mmcif models #2 selectedOnly true 
-6.- Open HEME group as model #5.   
-* #### open /tmp/HEME.cif  
-7.- Combine chain A and its respective HEME group (models #4 and #5 to generate model #6).                                          
-* #### scipioncombine #4,5 
-8.- Save this new model #6 as the alpha subunit of the human Haemoglobin.                                        
+2.- Rename model #4 as chainA.
+* #### rename #4 chainA                                            
+3.- Borrow HEME group from template model #2. First copy model #2.                                                                  
+* #### combine #2 modelid 5
+4.- Remove everything in model #5 except HEME group: 
+* #### sel #5/B; del sel
+* #### del #5/A:1-142; del sel
+5.- Rename model #5 to HEME
+* #### rename #5 HEME
+6.- Combine chain A and its respective HEME group (models #4 and #5 to generate model #6).                                          
+* #### scipioncombine #4,5 modelid 6
+7.- Save this new model #6 as the alpha subunit of the human Haemoglobin.                                        
 * #### scipionwrite #6 prefix Hgb_alpha_                              
 
 ALTERNATIVE TO COMMANDS 1-8:
