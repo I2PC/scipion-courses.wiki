@@ -25,7 +25,7 @@ Recommended actions:
 
 You should see something like this:
 
-![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_alphafold_modelangelo_comparison_4.png)
+![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/comparacion_estructuras.png)
 
 ***
 
