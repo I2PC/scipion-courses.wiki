@@ -39,18 +39,14 @@ Once you have opened the ChimeraX GUI, merge the chains A and B and save the fin
 
 Once you have opened the ChimeraX GUI, apply symmetry, rename chains and save the whole structure as a unique model writing in the command line:
 * sym #3 C2 copies true
-* save /tmp/chains_C_D.cif format mmcif models #4.2
-* open /tmp/chains_C_D.cif
-* Old ChimeraX versions
-  * setattr #5/A c chains_id C
-  * setattr #5/A r chains_id C
-  * setattr #5/B c chains_id D
-  * setattr #5/B r chains_id D
-* New version ChimeraX
-  * setattr #5/A  chain chain_id  C
-  * setattr #5/B  chain chain_id  D
-* scipioncombine #3,5
-* scipionwrite #6 prefix whole_model_
+***
+Now change the names of chains in model #4.2
+* sel #4.2/A 
+* changechains sel C
+* sel #4.2/B
+* changechains sel D
+* combine #4
+* scipionwrite #5 prefix whole_model_
 
 
 5. Step **15a**: Manual flexible fitting with CCP4 Coot, if needed, in the overlapping area between asymmetric units
