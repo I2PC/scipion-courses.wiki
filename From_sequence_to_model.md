@@ -74,7 +74,7 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 5.- Open HEME group as model #5.
 * #### open /tmp/HEME.cif
 6.- Combine chain A and its respective HEME group (models #4 and #5 to generate model #6).                                          
-* #### scipioncombine #4,5 modelid 6
+* #### scipioncombine #4,5 
 7.- Save this new model #6 as the alpha subunit of the human Haemoglobin.                                        
 * #### scipionwrite #6 prefix Hgb_alpha_                              
 
