@@ -16,7 +16,7 @@ Once you have the retrieved models, select one of them, for instance #3.2.
 Realize that in this case you are going to have HEME groups also:
 ![Modeller menu (step 6.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/chimerax_beta_subunit.png)
 
-Complete the model with the HEME group from the atomic structure used as template, and save it in Scipion with the next command lines:
+Delete the additional HEME group and save the model anyway:
 
 1.- Rename model #3.2 as #4.
 * #### rename #3.2 id #4 
@@ -24,13 +24,8 @@ Complete the model with the HEME group from the atomic structure used as templat
 * #### save /tmp/chainA.cif format mmcif models #4
 3.- Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.
 * #### open /tmp/chainA.cif                                            
-4.- Borrow HEME group from template model #2. First select it.                                                              
-* #### select #2/A:144
-5.- Then save it in tmp folder.
-* #### save /tmp/HEME.cif format mmcif models #2 selectedOnly true
-5.- Open HEME group as model #5.
-* #### open /tmp/HEME.cif
-6.- Combine chain A and its respective HEME group (models #4 and #5 to generate model #6).                                          
-* #### scipioncombine #4,5 modelid 6
-7.- Save this new model #6 as the alpha subunit of the human Haemoglobin.                                        
-* #### scipionwrite #6 prefix Hgb_alpha_                              
+4.- Select the extra HEME group and delete it.                                                              
+* #### select #4/A:148
+* #### del sel
+5.- Save this new model #4 as the beya subunit of the human Haemoglobin.                                        
+* #### scipionwrite #4 prefix Hgb_beta_                              
