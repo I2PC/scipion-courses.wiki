@@ -8,11 +8,6 @@ Once we have the refined atomic structure of the human Hgb alpha-subunit, the be
 
 ***
 ***
-5. Modeller menu to retrieve human Hgb alpha subunit models based on sequence homology (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
-
-![Modeller menu (step 6.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_instruct_import_modeller.png)
-
-***
 To get the homology model of the haemoglobin beta subunit follow the same steps applied to get the first model of the alpha subunit (Scipion protocol chimerax-model from template. Complete the small form to get access to Modeller:
 
 ![Modeller menu (step 6.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modeller_beta_subunit.png)
