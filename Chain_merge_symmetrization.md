@@ -48,6 +48,8 @@ Now change the names of chains in model #4.2
 * combine #4
 * scipionwrite #5 prefix whole_model_
 
+***
+
 
 5. Step **15a**: Manual flexible fitting with CCP4 Coot, if needed, in the overlapping area between asymmetric units
 
