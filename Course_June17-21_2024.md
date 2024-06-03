@@ -1,6 +1,6 @@
 ## Model Building
 
-![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/cartel_inicial.png)  
+![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/.png)  
 
 ## Model Building Agenda 
 ### June 17th
