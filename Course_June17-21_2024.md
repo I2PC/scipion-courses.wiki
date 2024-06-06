@@ -10,7 +10,7 @@
       * Example 1: Try to model with [Coot](model_with_coot)
    * 11:00 - 11:30: coffee break
    * 11:30 - 13:00: Introduction to the [data](human_haemoglobin) used in the practical sessions (human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) (M)
-      * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+      * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 000 - Scipion Model building )
       * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (r)
       * [Import map and sequence](import_map_and_sequence). [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html) (R)
    * 13:00-13:30: [Map preprocessing](map_preprocessing_2) (M)
