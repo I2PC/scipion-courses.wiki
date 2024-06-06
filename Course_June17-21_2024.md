@@ -43,7 +43,7 @@
    * 17:30: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
    * 18:30:End of the day
 
-   * XX:XX:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+   * XX:XX:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: Review Model Building)
 
 
 ***
