@@ -33,7 +33,7 @@
    * 11:00-11:30: Coffee break
    * 11:30-13:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M)
    * 13:30-14:30: Lunch
-   * 14:30-15:00: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+   * 14:30-15:00: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 0001 - revision)
    * 15:00-16:00: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
    * 16:00-16:30: Coffee break
    * 16:30-17:00 Building the model of the whole protein
