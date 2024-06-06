@@ -22,3 +22,4 @@
 
 * The ChimeraX GUI gives you also the option of downloading structures from the AFDB (AlphaFold Data Base) and ESMFold and predictions as well (Tools -> Structure prediction -> AlphaFold).
 * NOTE: The initial processing of AlphaFold predictions can be accomplished with specific [Phenix protocols](Phenix_protocol_to_process_AlphaFold_predictions)
+* NOTE: Backup link to [alphafold 2](https://colab.research.google.com/github/deepmind/alphafold/blob/main/notebooks/AlphaFold.ipynb)
