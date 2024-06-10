@@ -9,7 +9,7 @@
 
   * Complete the form to run ModelAngelo using as inputs map and sequence of the human hemoglobin alpha subunit:
 
-   ![Modelangelo_form](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modelangelo_.png) 
+   ![Modelangelo_form](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modelangelo_form.png) 
 
  * Expected results (viewer of ChimeraX):
 
