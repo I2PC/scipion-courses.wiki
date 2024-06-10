@@ -13,7 +13,8 @@
      * Alphafold server [form](alphafold_form) completed with the alpha and beta subunits of the hemoglobin
      * Expected [results](alphafold_results)
  
-
+* You can download AlphaFold predictions with SCIPION directly from the EBI AlphaFOld Database (AFDB): prediction:
+   ![alphafold in chimerax](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_EBI_download.png). 
 
    
 * When Alphafold 3 code is released we will access directly through the protocol of ChimeraX chimerax -alphafold prediction:
