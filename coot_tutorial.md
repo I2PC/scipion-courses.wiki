@@ -1,4 +1,4 @@
-* activate ccp4 commands: type in terminal -> source /home/ubuntu/scipion/extrasoftware/ccp4-8.0/bin/ccp4.setup-sh
+* activate ccp4 commands: type in terminal -> source /home/ubuntu/scipion_model_building/ExternalSoftware/ccp4/ccp4-8.0/bin/ccp4.setup-sh
 * open coot: type in terminal ->  coot
 * load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
 * calculate map to sharpen/blur
