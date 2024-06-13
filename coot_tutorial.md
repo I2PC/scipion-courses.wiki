@@ -1,6 +1,7 @@
 * activate ccp4 commands: type in terminal -> source /home/ubuntu/scipion_model_building/ExternalSoftware/ccp4/ccp4-8.0/bin/ccp4.setup-sh
 * open coot: type in terminal ->  coot
 * load data tutorial: calculate -> Load tutorial model and data (sometimes is in Extensions)
+* delete second map (display manager)
 * calculate map to sharpen/blur
 
 - set_show_intermediate_atoms_rama_markup(1) (polyhedral)
