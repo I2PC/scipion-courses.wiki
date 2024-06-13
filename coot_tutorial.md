@@ -24,7 +24,7 @@
 * Set background color to white (good for papers): Edit → Background Colour → White
 
 * Go To Residue: CTRL-G 23A (goes to residue 23 in chain A)
-* You can toggle spin and rock the view with: C%TRL-R
+* You can toggle spin and rock the view with: CTRL-R
 * Validate: 
    * Ramachandran (https://www.quora.com/What-is-a-Ramachandran-plot-1)
    * Density Fit
