@@ -38,8 +38,8 @@
    * 16:00-16:30: Coffee break
    * 16:30-17:00 Building the model of the whole protein
       * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
-   * 17:00-17:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (M)
-      * [Comparison validation scores PDB structure](Comparison_validation_scores)
+   * 17:00-17:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (R)
+      * [Comparison validation scores PDB structure](Comparison_validation_scores)(M)
    * 17:30: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
    * 18:30:End of the day
 
