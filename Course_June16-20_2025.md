@@ -3,14 +3,14 @@
 ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/cartel_inicial.png)  
 
 ## Model Building Agenda 
-### June 17th
-   * 09:00 - 09:15: Welcome
-   * 09:15 - 10:15: [Introduction to the compute environment to be used in this course](https://docs.google.com/presentation/d/1dtnn1laO140COy1OYBdnMbmvcB6mXpzsrPqD1N6hNOA/edit?usp=sharing) (aws/scipion) (P)
-   * 10:15 - 11:00: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2024_Presentation.pptx) (M)
-      * Example 1: Try to model with [Coot](model_with_coot)
+### June 18th
+   * 14:00 - 14:45: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2024_Presentation.pptx) (M)
+      * Example 1: Naive model with [Coot](model_with_coot)
+   * 14:45 - 15:15: Introduction to the [data](human_haemoglobin) used in the practical sessions (human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) (M)
+      * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 000 
+
    * 11:00 - 11:30: coffee break
-   * 11:30 - 13:00: Introduction to the [data](human_haemoglobin) used in the practical sessions (human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) (M)
-      * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 000 - Scipion Model building )
+- Scipion Model building )
       * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (r)
       * [Import map and sequence](import_map_and_sequence). [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html) (R)
    * 13:00-13:30: [Map preprocessing](map_preprocessing_2) (M)
