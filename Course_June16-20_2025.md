@@ -1,53 +1,50 @@
-## Flexibility
-
 ## Model Building
 
-![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_Summary.png)  
+![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/cartel_inicial.png)  
 
 ## Model Building Agenda 
-### June 21st
-
-   * 14:30: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2023.zip) (M)
-   * 15:15: Introduction to the data used in the practical session in [homology modeling](human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) and [de novo modeling](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Alphafold/011-problem2solve.html) (M)
-      * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
+### June 17th
+   * 09:00 - 09:15: Welcome
+   * 09:15 - 10:15: [Introduction to the compute environment to be used in this course](https://docs.google.com/presentation/d/1dtnn1laO140COy1OYBdnMbmvcB6mXpzsrPqD1N6hNOA/edit?usp=sharing) (aws/scipion) (P)
+   * 10:15 - 11:00: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2024_Presentation.pptx) (M)
+      * Example 1: Try to model with [Coot](model_with_coot)
+   * 11:00 - 11:30: coffee break
+   * 11:30 - 13:00: Introduction to the [data](human_haemoglobin) used in the practical sessions (human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) (M)
+      * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 000 - Scipion Model building )
       * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (r)
       * [Import map and sequence](import_map_and_sequence). [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html) (R)
-   * 15:45: [Map preprocessing I](map_preprocessing_2) (M)
-      * 16:00: Coffee break
-   * 16:30: [Map preprocessing II](map_preprocessing_2) (M)
-     #### TAKE HOME MESSAGE: Try to improve the visual aspect of your map in terms of connectivty and/or details before tracing it.
-   * 17:00: Getting a first estimate of the model "de novo" ([AlphaFold](AlphaFold_Prediction) & [ModelAngelo](ModelAngelo_Prediction)) and by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model). (R-R-M)
+   * 13:00-13:30: [Map preprocessing](map_preprocessing_2) (M)
+     #### TAKE HOME MESSAGE: Try to improve the visual aspect of your map in terms of connectivity and/or details before tracing it.
+   * 13:30-14:30: Lunch
+   * 14:30-16:00: Getting a first estimate of the model "de novo" ([AlphaFold](AlphaFold_Prediction) & [ModelAngelo](ModelAngelo_Prediction)) and by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model). (R-R-M)
      #### TAKE HOME MESSAGE: Use the structure of an homologous sequence if you have it, otherwise try ModelAngelo if your map's resolution is good enough, alternatively try to predict the structure with AlphaFold.
-   * 18:30: End of the day
-
-### June 22nd
-
-   * 09:30: Structure analysis: [Structure comparison](Comparison_between_AlphaFold_and_ModelAngelo_predictions) (M)
+   * 16:00-16:30: Coffee break
+   * 16:30-17:00: Continue with previous task.
+   * 17:00-17:30: Structure analysis: [Structure comparison](Comparison_among_predictions) (M)
      #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
-   * 10:15: [Rigid Fitting of Initial Models](Rigid_fitting) (R)
-      * 11:00: Coffee break
-   * 11:30: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
+   * 17:30-18:00: [Rigid Fitting of Initial Models](https://github.com/I2PC/scipion-courses/wiki/Rigid_fitting) (R)
+   * 18:00: End of the day
+
+### June 18th
+
+   * 09:00-09:30: Review yesterday's work (R)
+   * 09:30-11:00: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
       * [Coot Tutorial](coot_tutorial) (R)
-      * 13:30: Lunch
-   * 14:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M)
-   * 15:30: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
-      * 16:00: Coffee break
-   * 16:30: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
+   * 11:00-11:30: Coffee break
+   * 11:30-13:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M)
+   * 13:30-14:30: Lunch
+   * 14:30-15:00: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 0001 - revision)
+   * 15:00-16:00: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
+   * 16:00-16:30: Coffee break
+   * 16:30-17:00 Building the model of the whole protein
+      * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
+   * 17:00-17:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (R)
+      * [Comparison validation scores PDB structure](Comparison_validation_scores)(M)
+   * 17:30: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
    * 18:30:End of the day
 
-### June 23rd
+   * XX:XX:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: Review Model Building)
 
-   * 09:30: Presentation of course questionnaire 
-   * 09:45: Building the model of the whole protein
-      * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
-   * 10:30:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
-
-      * 11:00: Coffee break
-   * 11:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (M)
-      * [Comparison validation scores PDB structure](Comparison_validation_scores)
-   * 12:00: [Structure analysis: chain contacts](Analysis_contacts) M
-   * 12:30: [Structural search](http://ekhidna2.biocenter.helsinki.fi/dali/)
-   * 13:00: Lunch and end of the day 
 
 ***
 ### Course Material
