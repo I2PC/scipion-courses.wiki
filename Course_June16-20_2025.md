@@ -9,12 +9,10 @@
    * 14:45 - 15:15: Introduction to the [data](human_haemoglobin) used in the practical sessions (human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) (M)
       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R)
    * 15:15:15:45 
+        * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (R)
+        * [Import map and sequence](import_map_and_sequence). [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html) (R)
         * [Map preprocessing](map_preprocessing_2) (M)
-        * [Homology modeling workflow](https://github.com/I2PC/scipion-courses/wiki/General-workflow) (r)
 
-
-
-      * [Import map and sequence](import_map_and_sequence). [Input data](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/030-inputDataDescription.html) (R)
      #### TAKE HOME MESSAGE: Try to improve the visual aspect of your map in terms of connectivity and/or details before tracing it.
    * 13:30-14:30: Lunch
    * 11:00 - 11:30: coffee break
