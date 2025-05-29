@@ -22,19 +22,17 @@
    * 09:00-09:30: Review yesterday's work (R)
    * 09:30-10:15: Structure analysis: [Structure comparison](Comparison_among_predictions) (M)
      #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
-   * 17:30-18:00: [Rigid Fitting of Initial Models](https://github.com/I2PC/scipion-courses/wiki/Rigid_fitting) (R)
-
-### June 18th
-
-   * 09:00-09:30: Review yesterday's work (R)
-   * 09:30-11:00: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
-      * [Coot Tutorial](coot_tutorial) (R)
+   * 10:15-11:00: [Rigid Fitting of Initial Models](https://github.com/I2PC/scipion-courses/wiki/Rigid_fitting) (R)
    * 11:00-11:30: Coffee break
-   * 11:30-13:30: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M)
-   * 13:30-14:30: Lunch
-   * 14:30-15:00: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 0001 - revision)
-   * 15:00-16:00: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
+   * 11:30-13:00: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
+      * 11:30-12:15 [Coot Tutorial](coot_tutorial) (R)
+      * 12:15-13:00: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M)
+   * 13:00-14:00: Lunch Break
+      * 14:00-15:00: [Flexible fitting (Phenix & Refmac)](Flexible_fitting) and [Validation](Validation) (M-M) (cont)
+      * 15:00-15:30: Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: 0001 - revision)
+   * 15:30-16:00: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
    * 16:00-16:30: Coffee break
+   * 16:30-17:00: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M) (cont)
    * 16:30-17:00 Building the model of the whole protein
       * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
    * 17:00-17:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (R)
