@@ -94,3 +94,6 @@ QUIZZ: Is the result identical to the previous one? Answer this question after r
 6. Step **6c**: Recovering of previous ChimeraX session (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a030-chimeraRestoreSession.html))
 
 ![Recover session (step 6.c)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_recoversession.png)
+
+
+#### NOTE: homologous sequences can be obtained using [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
