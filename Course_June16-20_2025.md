@@ -44,7 +44,6 @@
    * 10:30-11:00: Course Questionnaire (R)
    * 11:00-11:30: Coffee break
    * 11:30-12:30: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
-   * 12:30-13:00: Instruct presentation
    * 13:00-14:00: Lunch 
    * 14:00:  End of the Course 
    * XX:XX:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: Review Model Building)
