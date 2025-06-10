@@ -15,7 +15,7 @@ Modeling workflow to built the structure of the asymmetric unit and the structur
 If you want to have HBA-refined and HBB_refined (red arrows 2 and 3, respectively) go for instructions to **Fig. 13.2** of the [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/110-unitcell.html).
 
 Once you have opened the ChimeraX GUI, merge the chains A and B and save the final asymmetric unit writing in the command line:
-* scipioncombine #3,4
+* combine #3,4
 * scipionwrite #5 prefix asymmetric_unit_model_
 ***
 2. Step **12a**: Manual [flexible fitting](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) with CCP4 Coot, if needed, in the overlapping area between chains A and B
