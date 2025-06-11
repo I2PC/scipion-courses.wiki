@@ -45,3 +45,7 @@ You should see something like this:
 
 ![Result of superposing AlphaFold to 5NI1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/result_superpose_pdbs.png)
 
+***
+**QUIZZ: What's wrong here?
+What can we do to solve it?
+
