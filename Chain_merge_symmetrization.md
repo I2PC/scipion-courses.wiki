@@ -17,6 +17,8 @@ If you want to have HBA-refined and HBB_refined (red arrows 2 and 3, respectivel
 Once you have opened the ChimeraX GUI, merge the chains A and B and save the final asymmetric unit writing in the command line:
 * combine #3,4
 * scipionwrite #5 prefix asymmetric_unit_model_
+
+* NOTE: Before saving with scipionwrite you might want to change the name of any chain (for example, chain C by chain B): setattr #5/C chain chain_id B 
 ***
 2. Step **12a**: Manual [flexible fitting](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) with CCP4 Coot, if needed, in the overlapping area between chains A and B
 
