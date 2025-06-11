@@ -24,8 +24,11 @@ Delete the additional HEME group and save the model anyway:
 * #### save /tmp/chainA.cif format mmcif models #4
 3.- Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.
 * #### open /tmp/chainA.cif                                            
-4.- Select the extra HEME group and delete it.                                                              
-* #### select #4/A:148
+4.- Select the extra HEME group in the template and delete the rest of the molecule:                                                           
+* #### select #2/A:148
+* #### invert (selection from menu)
 * #### del sel
-5.- Save this new model #4 as the beya subunit of the human Haemoglobin.                                        
-* #### scipionwrite #4 prefix Hgb_beta_                              
+6.- Combine models #2 (HEM) and #4 (chain B)                                       
+* #### combine #2,4 modelId 5
+6.- Save this new model #4 as the beta subunit of the human Haemoglobin.                                        
+* #### scipionwrite #5 prefix Hgb_beta_                              
