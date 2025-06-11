@@ -63,6 +63,14 @@ Once you have the retrieved models, select one of them, for instance #3.2. Compl
 
 1.- Rename model #3.2 as #4.
 * #### rename #3.2 id #4 
+
+Does model #4 have HEM group?
+
+If YES:
+2.- Save chain A with HEM group:
+* ### scipionwrite #4 prefix Hgb_alpha_
+
+If NOT:
 2.- Save chain A of the renamed model in tmp folder.
 * #### save /tmp/chainA.cif format mmcif models #4
 3.- Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.
