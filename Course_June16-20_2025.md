@@ -39,7 +39,7 @@
 
 ### June 20th
    * 09:30-09:45: Review yesterday's work (R)
-   * 9:45-10:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf) (R)
+   * 9:45-10:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://github.com/I2PC/scipion-courses/blob/master/other_additional_materials/5ni1_full_validation_anotated.pdf) (R)
       * [Comparison validation scores PDB structure](Comparison_validation_scores)(M)
    * 10:30-11:00: Course Questionnaire (R)
    * 11:00-11:30: Coffee break
