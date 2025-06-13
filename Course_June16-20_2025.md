@@ -21,7 +21,6 @@
 ### June 19th
    * 09:30-09:45: Review yesterday's work (R)
    * 09:45-10:30: Structure analysis: [Structure comparison](Comparison_among_predictions) (M)
-     #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
    * 10:30-11:00: [Rigid Fitting of Initial Models](https://github.com/I2PC/scipion-courses/wiki/Rigid_fitting) (R)
    * 11:00-11:30: Coffee break
    * 11:30-13:00: [Flexible fitting (Coot)](Flexible_fitting) and [Validation](Validation)
@@ -36,6 +35,7 @@
    * 17:00-18:00 Building the model of the whole protein
       * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
    * 18:00:End of the day
+     #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
 
 ### June 20th
    * 09:30-09:45: Review yesterday's work (R)
