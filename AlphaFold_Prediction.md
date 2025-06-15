@@ -12,7 +12,7 @@
      * [Here](https://www.nature.com/articles/s41586-024-07487-w) you can find the advantages of AlphaFold 3 over previous versions
      * Alphafold server [form](alphafold_form) completed with the alpha and beta subunits of the hemoglobin
      * Expected [results](alphafold_results)
-     * Models [displayed](chimerax_alphafold) with chimerax after running "matchmaker #!2-5 to #1"
+     * Models [displayed](chimerax_alphafold) with chimerax after running "matchmaker #!2-5 to #1"; alphafold colors running "color by bfactor palette alphafold"
  
 <!--
 * You can download AlphaFold predictions with SCIPION directly from the EBI AlphaFOld Database (AFDB): prediction:
