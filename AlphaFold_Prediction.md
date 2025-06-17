@@ -7,7 +7,7 @@
 
  * [Introduction to AlphaFold](https://github.com/I2PC/scipion-courses/blob/master/presentations/Introduction_to_AlphaFold_2024.zip)
 
-  * [Alphafold 3](https://alphafoldserver.com)
+  * [Alphafold 3](https://alphafoldserver.com) (access the server in AWS not in your computer)
 
      * [Here](https://www.nature.com/articles/s41586-024-07487-w) you can find the advantages of AlphaFold 3 over previous versions
      * Alphafold server [form](alphafold_form) completed with the alpha and beta subunits of the hemoglobin
