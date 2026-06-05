@@ -3,7 +3,7 @@
 ![Summary:](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/cartel_inicial.png)  
 
 ## Model Building Agenda 
-### June 18th
+### June 24th
    * 14:00 - 14:45: [General introduction to model building in cryo-EM](https://github.com/I2PC/scipion-courses/blob/master/presentations/I2PC-INSTRUCT_Course_Introduction_to_Model_building_2025.pptx) (M)
       * Example 1: Naive model with [Coot](model_with_coot) 
    * 14:45 - 15:15: Introduction to the [data](human_haemoglobin) used in the practical sessions (human_haemoglobin) (details [here](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/020-problem2solve.html)) (M)
@@ -18,7 +18,7 @@
      #### TAKE HOME MESSAGE: Use the structure of a good homologous sequence if you have it, otherwise try ModelAngelo if your map's resolution is good enough, alternatively try to predict the structure with AlphaFold. Remember to double check the model with the experimental data.
    * 18:00: End of the day
 
-### June 19th
+### June 25th
    * 09:30-09:45: Review yesterday's work (R)
    * 09:45-10:30: Structure analysis: [Structure comparison](Comparison_among_predictions) (M)
    * 10:30-11:00: [Rigid Fitting of Initial Models](https://github.com/I2PC/scipion-courses/wiki/Rigid_fitting) (R)
@@ -37,7 +37,7 @@
    * 18:00:End of the day
      #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
 
-### June 20th
+### June 26th
    * 09:30-09:45: Review yesterday's work (R)
    * 9:45-10:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://github.com/I2PC/scipion-courses/blob/master/other_additional_materials/5ni1_full_validation_anotated.pdf) (R)
       * [Comparison validation scores PDB structure](Comparison_validation_scores)(M)
