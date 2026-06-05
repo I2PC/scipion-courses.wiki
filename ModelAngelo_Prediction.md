@@ -15,6 +15,8 @@
 
    ![Modelangelo_form](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/modelangelo_results.png) 
 
+ * Challenge: repeat the protocol using as input both alpha and beta subunits
+
 
  
  
