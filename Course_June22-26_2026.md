@@ -14,9 +14,9 @@
         * [Map preprocessing](map_preprocessing_2) (M)
 #### TAKE HOME MESSAGE: Try to improve the visual aspect of your map in terms of connectivity and/or details before tracing it.
    * 16:00 - 16:30: coffee break
-   * 16:30 - 18:30: Getting a first estimate of the model "de novo" ([AlphaFold](AlphaFold_Prediction) & [ModelAngelo](ModelAngelo_Prediction)) and by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model). (R-R-M)
+   * 16:30 - 17:30: Getting a first estimate of the model "de novo" ([AlphaFold](AlphaFold_Prediction) & [ModelAngelo](ModelAngelo_Prediction)) and by [sequence homology](https://github.com/I2PC/scipion-courses/wiki/From_sequence_to_model). (R-R-M)
      #### TAKE HOME MESSAGE: Use the structure of a good homologous sequence if you have it, otherwise try ModelAngelo if your map's resolution is good enough, alternatively try to predict the structure with AlphaFold. Remember to double check the model with the experimental data.
-   * 18:00: End of the day
+   * 17:30: End of the day
 
 ### June 25th
    * 09:30-09:45: Review yesterday's work (R)
