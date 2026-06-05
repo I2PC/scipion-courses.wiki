@@ -32,9 +32,9 @@
    * 15:30-16:00: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M)
    * 16:00-16:30: Coffee break
    * 16:30-17:00: [Model building of human Hgb beta subunit](Model_building_of_human_Hgb_beta_subunit) (R-M) (cont)
-   * 17:00-18:00 Building the model of the whole protein
+   * 17:00-17:30 Building the model of the whole protein
       * [Chain merge & symmetrization](Chain_merge_symmetrization) (R)
-   * 18:00:End of the day
+   * 17:30:End of the day
      #### TAKE HOME MESSAGE: Models are always wrong... but some are useful.
 
 ### June 26th
