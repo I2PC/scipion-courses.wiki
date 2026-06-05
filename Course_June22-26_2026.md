@@ -39,11 +39,14 @@
 
 ### June 26th
    * 09:30-09:45: Review yesterday's work (R)
-   * 9:45-10:30: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://github.com/I2PC/scipion-courses/blob/master/other_additional_materials/5ni1_full_validation_anotated.pdf) (R)
+   * 9:45-10:00: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://github.com/I2PC/scipion-courses/blob/master/other_additional_materials/5ni1_full_validation_anotated.pdf) (R)
       * [Comparison validation scores PDB structure](Comparison_validation_scores)(M)
-   * 10:30-11:00: Course Questionnaire (R)
+   * 10:00-11:00: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
    * 11:00-11:30: Coffee break
-   * 11:30-12:30: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
+   * 11:30-13:00: New developments (M)
+     * Introduction to protein design
+     * Example with carbonara
+   * 13:00-13:00: Course Questionnaire (R)
    * 13:00-14:00: Lunch 
    * 14:00:  End of the Course 
    * XX:XX:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: Review Model Building)
