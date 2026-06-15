@@ -45,7 +45,7 @@
    * 11:00-11:30: Coffee break
    * 11:30-13:00: AI new developments (M)
      * Introduction to protein design
-     * Example with carbonara
+     * Example with [CARBonAra](carbonara)
    * 13:00-13:00: Course Questionnaire (R)
    * 13:00-14:00: Lunch 
    * 14:00:  End of the Course 
