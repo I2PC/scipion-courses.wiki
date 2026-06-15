@@ -38,7 +38,7 @@
 ****QUIZZ****: 
 
 Which other residues could replace His 45, 58 and 87?
-
+***
 4. Step **3**: Sampling sequence for the chain A atomic skeleton with CARBonAra and **sort the sequences by their AlphaFold scores** :
 ![CARBonAra sampling sequence (step 3)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/carbonara_form_2.png)
 ***
