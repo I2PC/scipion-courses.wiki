@@ -51,7 +51,11 @@ Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare
 
 ![Correction of atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_operate_form.png)
 
-****ChimeraX GUI****: Command lines:
+***
+![ChimeraX GUI](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_operate_commands.png)
+***
+
+****ChimeraX command lines****: 
 
 1.- Select the residue at position 0 in chain A of model #2:
 * #### sel #2/A:0
