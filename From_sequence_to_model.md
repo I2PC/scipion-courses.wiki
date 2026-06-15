@@ -9,13 +9,9 @@
   ![](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_homology_workflow_2c.png) 
 
 ***
+**Modeling workflow** to get the first model of the alpha subunit of the human haemoglobin using a sequence homologous template (upper part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
 
-Modeling workflow to get the first model of the alpha subunit of the human haemoglobin using a sequence homologous template (upper part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
-
-
-![From sequence to model section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_alpha_sub_upper.png)
-
-***
+ ![From sequence to model section](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/workflow_homology_modeling.png)
 
 Auxiliary information
 
@@ -24,6 +20,19 @@ Auxiliary information
 | HEMOBLOGIN   | 1PBX | P69905     | 3488   |
 
 ***
+
+**If you would like to do some practice on your own:**
+
+
+Modeling workflow to get the first model of the alpha subunit of the human haemoglobin using a sequence homologous template and **several sequences to improve the sequence alignment** (upper part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
+
+
+
+![From sequence to model section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_alpha_sub_upper.png)
+Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html))
+
+***
+
 
 1. Step **1b**: Import human haemoglobin alpha subunit sequence (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/040-importInputData.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html))
 
@@ -36,11 +45,20 @@ Auxiliary information
 
 ![Import atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_pdb.png)
 
+
 ***
-3. Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html))
+3. Step **5b**: Correction of the atomic structure sequence to be used as model template. Use of chimerax-operate protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html))
 
-![Import additional sequences (steps 5.b, 5.c, 5.d and 5.e)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_otherseqs.png)
+![Correction of atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_operate_form.png)
 
+1.- Select the residue at position 0 in chain A of model #2:
+* #### sel #2/A:0
+
+2.- Remove it:
+* ### del sel
+
+3.- Save the corrected structure:
+* ### scipionwrite #2 prefix deleted_X_
 ***
 
 4. Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
