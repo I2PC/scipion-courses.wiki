@@ -21,7 +21,7 @@ Auxiliary information
 
 ***
 
-**If you would like to do some practice on your own:**
+**If after completing this exercise you would like to do some practice on your own:**
 
 
 Modeling workflow to get the first model of the alpha subunit of the human haemoglobin using a sequence homologous template and **several sequences to improve the sequence alignment** (upper part of the [alpha subunit modeling workflow](alpha_subunit_modeling_workflow)):
