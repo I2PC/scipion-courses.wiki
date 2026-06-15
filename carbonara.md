@@ -37,4 +37,6 @@
 ***
 ****QUIZZ****: 
 
-Which other residues could replace His residues 45, 58 and 87?
+Which other residues could replace His 45, 58 and 87?
+
+4. Step **3**: Sampling sequence for the chain A atomic skeleton with CARBonAra and **sort the sequences by their pTM** :
