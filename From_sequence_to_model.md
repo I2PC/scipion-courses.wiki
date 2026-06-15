@@ -29,7 +29,7 @@ Modeling workflow to get the first model of the alpha subunit of the human haemo
 
 
 ![From sequence to model section](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_workflow_alpha_sub_upper.png)
-Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html))
+Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare your sequence alignment (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a090-importSequence.html)). Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
 
 ***
 
@@ -51,6 +51,8 @@ Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare
 
 ![Correction of atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_operate_form.png)
 
+****ChimeraX GUI****: Command lines:
+
 1.- Select the residue at position 0 in chain A of model #2:
 * #### sel #2/A:0
 
@@ -63,10 +65,10 @@ Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare
 
 4. Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
 
-![Model_from_template protocol (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_import_modelfromtemplate.png)
+![Model_from_template protocol (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_model_from_template_form.png)
 
 ***
-Once ChimeraX GUI is opened:
+Once ****ChimeraX GUI**** is opened:
 > Go to **Tools** -> **Sequence** -> **Modeller Comparative**
 ***
 
@@ -75,7 +77,7 @@ Once ChimeraX GUI is opened:
 ![Modeller menu (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_instruct_import_modeller.png)
 
 ***
-At this point wait for a while until the retrieved models appear.
+At this point ****wait for a while**** until the retrieved models appear.
 ***
 Once you have the retrieved models, select one of them, for instance #3.2. Complete the model with the HEME group from the atomic structure used as template, and save it in Scipion with the next command lines:
 
