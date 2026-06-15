@@ -43,7 +43,7 @@
       * [Comparison validation scores PDB structure](Comparison_validation_scores)(M)
    * 10:00-11:00: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
    * 11:00-11:30: Coffee break
-   * 11:30-13:00: New developments (M)
+   * 11:30-13:00: AI new developments (M)
      * Introduction to protein design
      * Example with carbonara
    * 13:00-13:00: Course Questionnaire (R)
