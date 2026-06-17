@@ -17,7 +17,7 @@ Auxiliary information
 
 | Specimen     | PDB  | UniProt    | EMDB   |
 | ------------ |:-----| :----------| ------:| 
-| HEMOBLOGIN   | 1PBX | P69905     | 3488   |
+| HEMOBLOGIN   | 1PBX (fish)| P69905 (human) | 3488 (human)|
 
 ***
 
