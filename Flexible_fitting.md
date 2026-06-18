@@ -25,13 +25,13 @@ Relevant information:
 
 ***
 
-2. Step **10a**: Automatic flexible fitting or refinement with Phenix Real space refine protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a140-realSpaceRefineProtocol.html))
+2. Step **10b**: Automatic flexible fitting or refinement with Phenix Real space refine protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a140-realSpaceRefineProtocol.html))
 
 ![Phenix Real space refinement (step 10.a)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_phenixRSR.png)
 
 ***
 
-3. Step **10b**: Automatic flexible fitting or refinement with CCP4 Refmac protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a060-ccp4Refmac.html))
+3. Step **10a**: Automatic flexible fitting or refinement with CCP4 Refmac protocol (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/090-flexibleFit.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a060-ccp4Refmac.html))
 
 ![Refmac refinement (step 10.b)](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_refmac.png)
 
