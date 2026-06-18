@@ -47,7 +47,7 @@ Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare
 
 
 ***
-3. Step **5b**: Correction of the atomic structure sequence to be used as model template. Use of chimerax-operate protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html))
+3. Step **5b**: Correction of the atomic structure sequence to be used as model template (not needed in chimera 1.7). Use of chimerax-operate protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html))
 
 ![Correction of atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_operate_form.png)
 
