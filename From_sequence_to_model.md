@@ -102,7 +102,7 @@ If NOT:
 3.- Open saved chain A as model #4; hide the rest of the models and observe that HEME group is still missing.
 * #### open /tmp/chainA.cif                                            
 4.- Borrow HEME group from template model #2. First select it.                                                              
-* #### select #2/A:144
+* #### select #2/A:144      (or B:/148)
 5.- Then save it in tmp folder.
 * #### save /tmp/HEME.cif format mmcif models #2 selectedOnly true
 5.- Open HEME group as model #5.
