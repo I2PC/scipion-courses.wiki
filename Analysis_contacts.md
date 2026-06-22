@@ -1,6 +1,6 @@
 **Chain contact analysis of the human Hgb protein components**
 
-***Contact server for PDB entries and user's atomic structures:***
+***COCaDA: Contact server for PDB entries and user's atomic structures:***
 
   * Web Server for Interactive Analysis of Protein Interatomic Contacts:
     [COCaDA](https://bioinfo.dcc.ufmg.br/cocada-web/public/).
