@@ -11,9 +11,8 @@
   * PDB entries: Explore
     ![Explore](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/explore_cocada.png)
 
-  * Running COCaDA web:
+  * Running COCaDA web:  Enter the PDB ID in the PDB search bar 
     ![Explore](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/run_cocada_web.png)
-    Introduce the PDB ID in the PDB search bar 
 
   * Results: 
     ![Results](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/results_5ni1_2.png)
@@ -26,40 +25,4 @@
     Write in the terminal: pymol 5NI1_contacts.pse
     ![pymol](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/pymol.png) 
 
-    ![Contacts 5ni1_3](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_3.png) 
-
-***Contact server to analyze your own structure:***
-
-  * [pdbsum generate](http://www.ebi.ac.uk/thornton-srv/databases/pdbsum/Generate.html)
-  
-    ![Contacts 5ni1_4](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_generate.png) 
-
-
-
-
-
-
-
-
-============================================================================
-
-
-
-  * [pdbsum](https://www.ebi.ac.uk/thornton-srv/databases/pdbsum/), id=5ni1
-
-    ![Contacts 5ni1_1](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server.png)
-
-  * Observe an schema of Hgb chains and interactions:
-
-    ![Contacts 5ni1_2](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_2.png) 
-
-  * Click in **Interface summary** to check aminoacids interacting in different ways among chains. Next image shows interactions between chains A and B:
-
-    ![Contacts 5ni1_3](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_3.png) 
-
-***Contact server to analyze your own structure:***
-
-  * [pdbsum generate](http://www.ebi.ac.uk/thornton-srv/databases/pdbsum/Generate.html)
-  
-    ![Contacts 5ni1_4](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_generate.png) 
-
+   
