@@ -13,6 +13,7 @@
 
   * Running COCaDA web:
     ![Explore](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/run_cocada_web.png)
+    Introduce the PDB ID in the PDB search bar 
 
   * Results: 
     ![Results](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/results_5ni1_2.png)
