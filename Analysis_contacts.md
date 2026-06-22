@@ -1,18 +1,29 @@
 **Chain contact analysis of the human Hgb protein components**
 
-***Contact server for PDB entries:***
+***Contact server for PDB entries and user's atomic structures:***
 
   * Web Server for Interactive Analysis of Protein Interatomic Contacts:
     [COCaDA](https://bioinfo.dcc.ufmg.br/cocada-web/public/).
     Check the [Documentation](https://bioinfo.dcc.ufmg.br/cocada-web/public/documentation) to start practicing.
 
-    ![COCaDA web inaction](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server.png)
+    ![Documentation](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/documentation_cocada.png)
 
-  * Observe an schema of Hgb chains and interactions:
+  * PDB entries: Explore
+    ![Explore](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/explore_cocada.png)
 
-    ![Contacts 5ni1_2](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_2.png) 
+  * Running COCaDA web:
+    ![Explore](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/run_cocada_web.png)
 
-  * Click in **Interface summary** to check aminoacids interacting in different ways among chains. Next image shows interactions between chains A and B:
+  * Results: 
+    ![Results](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/results_5ni1_2.png)
+
+  * Map of interactions between chains: 
+    ![Map](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/contact_map_for_project.png)
+
+  * Showing interactions in PYMOL: 
+
+    Write in the terminal: pymol 5NI1_contacts.pse
+    ![pymol](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/pymol.png) 
 
     ![Contacts 5ni1_3](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_Instruct_contacts_web_server_3.png) 
 
