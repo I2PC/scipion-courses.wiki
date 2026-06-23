@@ -14,6 +14,9 @@
      * Expected [results](alphafold_results)
      * Models [displayed](chimerax_alphafold) with chimerax after running "matchmaker #!2-5 to #1"; alphafold colors running "color by bfactor palette alphafold"
  
+
+
+![Import Alphafold results](https://github.com/I2PC/scipion-courses/blob/master/images/1000_import_alpha.png?raw=true)
 <!--
 * You can download AlphaFold predictions with SCIPION directly from the EBI AlphaFOld Database (AFDB): prediction:
    ![alphafold in chimerax](https://github.com/I2PC/scipion-courses/blob/master/images/Curso_2024/alphafold_EBI_download.png). 
