@@ -47,6 +47,7 @@ Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare
 
 
 ***
+<!--
 3. Step **5b**: Correction of the atomic structure sequence to be used as model template (not needed in chimera 1.7). Use of chimerax-operate protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a020-chimeraOperate.html))
 
 ![Correction of atomic structure (step 5.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_operate_form.png)
@@ -66,7 +67,7 @@ Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare
 3.- Save the corrected structure:
 * ### scipionwrite #2 prefix deleted_X_
 ***
-
+-->
 4. Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
 
 ![Model_from_template protocol (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_model_from_template_form.png)
