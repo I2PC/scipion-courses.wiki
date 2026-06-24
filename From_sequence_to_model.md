@@ -13,6 +13,8 @@
 
  ![From sequence to model section](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/workflow_homology_modeling.png)
 
+**IMPORTANT: Skeep step 5.b if you are using ChimeraX 1.7 (your case)**
+
 Auxiliary information
 
 | Specimen     | PDB  | UniProt    | EMDB   |
@@ -69,6 +71,8 @@ Steps **5b**, **5c**, **5d**  and **5e**: Import additional sequences to prepare
 ***
 -->
 4. Step **6a**: ChimeraX model_from_template protocol to get the first approximation to the atomic structure of the human Hgb alpha subunit (details in [modeling tutorial](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/070-movingFromSequence.html) and protocol [appendix](https://scipion-em.github.io/docs/release-3.0.0/docs/user/tutorials/modelBuilding/Homology/a110-modelFromTemplate.html))
+
+**IMPORTANT: If you are using ChimeraX 1.7 (your case), replace 5.b by 5.a**
 
 ![Model_from_template protocol (step 6.a)](https://github.com/I2PC/scipion-courses/blob/master/Images_course_2026/chimerax_model_from_template_form.png)
 
