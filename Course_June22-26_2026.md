@@ -39,7 +39,7 @@
 
 ### June 26th
    * 09:30-09:45: Review yesterday's work (R)
-   * 9:45-10:00: [Submission of structures to EMDB](submission). Understanding the validation report. [Haemoglobin PDB full validation report](https://github.com/I2PC/scipion-courses/blob/master/other_additional_materials/5ni1_full_validation_anotated.pdf) (R)
+   * 9:45-10:00: [Submission of structures to EMDB](submission). Understanding the validation report: [2026 UPDATED Haemoglobin PDB full validation report](https://github.com/I2PC/scipion-courses/blob/master/other_additional_materials/5ni1_full_validation_anotated_2026.pdf) [ANOTATED Haemoglobin PDB full validation report](https://github.com/I2PC/scipion-courses/blob/master/other_additional_materials/5ni1_full_validation_anotated.pdf) (R)
       * [Comparison validation scores PDB structure](Comparison_validation_scores)(M)
    * 10:00-11:00: Structure analysis: [chain contacts](Analysis_contacts)  Structural search with [DALI](http://ekhidna2.biocenter.helsinki.fi/dali/) Structural search with [FOLDSEEK](https://search.foldseek.com/search) (M)
    * 11:00-11:30: Coffee break
@@ -95,6 +95,6 @@
 
 * [EMDB submission  link](https://deposit-pdbe.wwpdb.org/deposition/) 
     * [Haemoglobin in PDB: ID 5ni1](https://www.rcsb.org/structure/5NI1)
-        * [Haemoglobin PDB full validation report](https://files.rcsb.org/pub/pdb/validation_reports/ni/5ni1/5ni1_full_validation.pdf)
+        * [Haemoglobin PDB full validation report](https://files.rcsb.org/validation/view/5ni1_full_validation.pdf)
 
 * [Contacts AD type V (Zhou)](adv_zhou_contacts.pdf)
