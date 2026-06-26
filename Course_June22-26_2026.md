@@ -46,7 +46,7 @@
    * 11:30-13:00: AI new developments (M)
      * Introduction to protein design
      * Example with [CARBonAra](carbonara)
-   * 13:00-13:00: Course Questionnaire (R)
+   * 13:00-13:00: [Course Questionnaire]( https://forms.gle/8UGgZBRxqJkbWcjP9) (R)
    * 13:00-14:00: Lunch 
    * 14:00:  End of the Course 
    * XX:XX:       * Review Kahoot [students](https://kahootparticipant.onrender.com/), [teacher](https://kahootclone-nnao.onrender.com/services/) (R: Review Model Building)
