@@ -5,9 +5,9 @@
 * calculate map to sharpen/blur
 
 ```
-set_show_intermediate_atoms_rama_markup(1) (polyhedral)
-set_show_intermediate_atoms_rota_markup(1) (sphere)
-set_do_coot_probe_dots_during_refine(1) (dot)
+set_show_intermediate_atoms_rama_markup(1)
+set_show_intermediate_atoms_rota_markup(1)
+set_do_coot_probe_dots_during_refine(1)
 ```
 * Edit preference
     * set sphere radius in which 3D map is shown: edit -> map parameters -> map radius -> 16
